@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponentClass Name="SYSTEMSYNOPTICMENUAPPCLASS" Guid="a711972c1-3aa4-438e-9eab-0259b22b6e92a" XsdVersion="8.8" ATA="310000" ComputeTime="3" Criticality="B" FloatingPointExceptionEnable="True" IDAL="B" MemoryBssSize="4194304" MemoryDataSize="524288" MemoryPersistentBssSize="65536" MemoryPersistentDataSize="65536" MemoryRoDataSize="65536" MemoryTextSize="1048576" PartitionId="68" PartitionType="APP_PARTITION" Period="100" RequiredMemorySize="8388608" SchedulePriority="0" TotalTime="3">
+  <A653SamplingPort Name="OP_SP_SYN_MENU_PEER_XTALK" Guid="a3efb2602-b9f6-45c2-9dec-59e426a390a2a" Direction="Source" MessageSize="124" Networks="Both" RefreshPeriod="100">
+    <A664Message Name="MSG_SYN_MENU_MCAST_PEER_XTALK" Guid="a5d4ac9fa-9649-401e-b39d-d8c48571696ba" EdeEnable="True" MessageOverhead="32" MessagePad="246" MessageSize="124" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="100">
+      <DS Name="FSS1" Guid="addcfbc5a-c007-495e-bcd0-35c92561dd17a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="ae855d5c8-c46d-4796-b6c6-a117313d0fdca" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="100" />
+        <DP Name="FSB2" Guid="a2bd1647a-4046-480a-a7fc-1566aaec2d53a" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="100" />
+        <DP Name="FSB3" Guid="a72dc40ed-c490-4fd8-a16d-928deb4a7ad7a" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="100" />
+        <DP Name="FSB4" Guid="a015619d7-c55c-4b33-b662-83201e2e7dc3a" BitOffsetWithinDS="0" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS_SYN_MENU_PCO_DATA" Guid="abd58a631-2a5b-413c-9dfd-237f8e2365f5a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="16" DsDataProtocolType="Parametric data">
+        <DP Name="SYNMenuInControl" Guid="a4abf3bf2-4ae2-4817-b1ae-53ea644a2f88a" BitOffsetWithinDS="0" DataFormatType="BOOL" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYNMenuControlInhibited" Guid="a7efd2d5e-a6cd-43fc-83cf-93d034239e7ca" BitOffsetWithinDS="1" DataFormatType="BOOL" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYNMenuPeerXTalkReceived" Guid="a550a008a-0306-4e25-9fe8-ec33694bcebfa" BitOffsetWithinDS="2" DataFormatType="BOOL" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYNMenuVersionDisagree" Guid="a09dbf3af-67ba-4781-b83c-ae983940814aa" BitOffsetWithinDS="3" DataFormatType="BOOL" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="PAD" Guid="af2415724-3bc2-4adc-bcaf-396163e90196a" BitOffsetWithinDS="32" DataFormatType="PAD" ParameterSize="28" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYNMenuHealthScore" Guid="a7d95151f-355a-4a28-9467-960855644d94a" BitOffsetWithinDS="64" DataFormatType="UINT" FuncRngMax="59" FuncRngMin="0" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYNMenuVersionNb" Guid="a738babc0-3e62-4efa-9662-77fd62e40999a" BitOffsetWithinDS="96" DataFormatType="UINT" FuncRngMax="10000" FuncRngMin="1" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS_SYN_SELECTED_PAGE_DATA" Guid="ad13b4e10-7116-438e-aeff-9d81aaa0eb85a" ByteOffsetFSF="5" ByteOffsetWithinMsg="24" DataSetSize="24" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_DU1SelectedPage" Guid="aabe476cd-3ce5-4564-b416-decce31a9949a" BitOffsetWithinDS="0" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU2SelectedPage" Guid="a0cee92b8-8b32-478f-802b-060839a836cfa" BitOffsetWithinDS="32" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU3SelectedPage" Guid="a23153ca9-18c0-40e8-972c-a1823bb9ec96a" BitOffsetWithinDS="64" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU4SelectedPage" Guid="a4a42d76d-3c5e-40a8-b9e0-150ee8c086e9a" BitOffsetWithinDS="96" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU5_L_SelectedPage" Guid="a476009a1-b6f7-4b85-844a-e2ad9d85538ea" BitOffsetWithinDS="128" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU5_R_SelectedPage" Guid="a82009458-8fb4-4b72-804d-b2a67f53e246a" BitOffsetWithinDS="160" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS_SYN_Last_SELECTED_PAGE_DATA" Guid="a14e3f0ab-1865-4153-a49d-f2dcbd8e6c81a" ByteOffsetFSF="6" ByteOffsetWithinMsg="48" DataSetSize="24" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_DU1LastSelectedPage" Guid="aab8faf2b-c7cd-4f43-a42a-1f792264f273a" BitOffsetWithinDS="0" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU2LastSelectedPage" Guid="ad3a1fae2-9ebf-44de-80fd-96d8b9566cb6a" BitOffsetWithinDS="32" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU3LastSelectedPage" Guid="a52cdcd80-74a8-413e-ae59-bfc5040d5ba9a" BitOffsetWithinDS="64" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU4LastSelectedPage" Guid="a8f7d5c8b-b007-4c33-b478-1f6d62bdcacfa" BitOffsetWithinDS="96" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU5_L_LastSelectedPage" Guid="aa65f2b4e-a080-42cc-b34c-a6de5f19f62ca" BitOffsetWithinDS="128" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU5_R_LastSelectedPage" Guid="ade8f3a6c-a2e9-49bf-b94a-bb5d4b574c8fa" BitOffsetWithinDS="160" CodedSet="0=NONE;1=STATUS;2=AIR;3=DOOR;4=ELEC;5=FCS;6=FUEL;7=HYD;8=AVIONIC;9=INFO;10=CBIC" DataFormatType="COD" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS_SYN_TIMER_DATA" Guid="a938f6645-36bd-4cda-ada1-6d6f53de9fafa" ByteOffsetFSF="7" ByteOffsetWithinMsg="72" DataSetSize="24" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_DU1Timer" Guid="a79216701-b3d0-4352-9cb7-d2f8102c7345a" BitOffsetWithinDS="0" DataFormatType="UINT" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU2Timer" Guid="afb9abfcf-6497-4d52-a5f8-c676641ff29ca" BitOffsetWithinDS="32" DataFormatType="UINT" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU3Timer" Guid="a115a3947-5b19-436c-ae13-a8b58f3a3a0ca" BitOffsetWithinDS="64" DataFormatType="UINT" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU4Timer" Guid="a6d1c2df2-454f-4950-a421-1823be301e4ea" BitOffsetWithinDS="96" DataFormatType="UINT" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU5_L_Timer" Guid="a43bd3398-62d5-4d9b-b85e-d8bbee2331c1a" BitOffsetWithinDS="128" DataFormatType="UINT" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU5_R_Timer" Guid="a14d6d9bb-fa0f-48ea-bf81-efef6165af33a" BitOffsetWithinDS="160" DataFormatType="UINT" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="FSS2" Guid="a09277a61-521f-49c2-9c42-e96ab826e356a" ByteOffsetWithinMsg="96" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a4bbea137-3348-4e23-a456-aa6e2fa816cea" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS_SYN_FLTCTRL_Status_DATA" Guid="a84213f37-c91b-4fe2-afb2-444f9477cd41a" ByteOffsetFSF="96" ByteOffsetWithinMsg="100" DataSetSize="24" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_DU1_FLTCTRL_Status" Guid="a43083618-5663-4f27-9c7e-2ac55de7a2d0a" BitOffsetWithinDS="0" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU2_FLTCTRL_Status" Guid="a14a69175-e170-4a9e-801d-df4b319fd83ba" BitOffsetWithinDS="32" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU3_FLTCTRL_Status" Guid="a04c8d604-8a7a-4f5f-808f-79919f9169fda" BitOffsetWithinDS="64" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU4_FLTCTRL_Status" Guid="aeaf46456-9a47-462d-a5c6-7b5f447ff6f7a" BitOffsetWithinDS="96" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU5_L_FLTCTRL_Status" Guid="af8477cd8-e8e1-4cf8-882d-3711f0df22faa" BitOffsetWithinDS="128" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="SYN_MENU_DU5_R_FLTCTRL_Status" Guid="a0bd08aa2-5392-4693-a7f5-8dd72af02ce8a" BitOffsetWithinDS="160" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653QueuingPort Name="OP_QP_IDU_LOB_A661_BLOCK" Guid="a7bd62cf5-f6a8-4495-a361-e243c2b9d378a" Direction="Source" MessageSize="1024" Networks="Both" QueueLength="2" RefreshPeriod="100">
+    <A664Message Name="MSG_SYN_MENU_IDU_LOB_A661_BLOCK" Guid="a911382fb-bbe1-48bc-b543-fd5257b65359a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1024" MsgDataProtocolType="ARINC 661-1 Unicast" TransmissionIntervalMinimum="100">
+      <DS Name="DS1" Guid="ace55171b-63f7-4292-8bfe-85ecb433580ba" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="1024" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_IDU_LOB_A661_BLOCK" Guid="a48a836f4-e53b-4f22-af6e-babf4a4f9d8fa" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="8192" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_IDU_LIB_A661_BLOCK" Guid="aeb5857a0-6525-4f31-aa6b-95f385bab71da" Direction="Source" MessageSize="1024" Networks="Both" QueueLength="2" RefreshPeriod="100">
+    <A664Message Name="MSG_SYN_MENU_IDU_LIB_A661_BLOCK" Guid="acb84aadb-ca58-4723-a5e0-d5a0ba6d59f9a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1024" MsgDataProtocolType="ARINC 661-1 Unicast" TransmissionIntervalMinimum="100">
+      <DS Name="DS1" Guid="a43976ad6-1bdf-43b4-9e6d-00cb734411e2a" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="1024" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_IDU_LIB_A661_BLOCK" Guid="a89bc815f-b443-4c51-ad5a-ea983f060e67a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="8192" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_IDU_RIB_A661_BLOCK" Guid="a1e9d787e-49bf-426f-bb53-fa37b8b4b5eaa" Direction="Source" MessageSize="1024" Networks="Both" QueueLength="2" RefreshPeriod="100">
+    <A664Message Name="MSG_SYN_MENU_IDU_RIB_A661_BLOCK" Guid="aaca5ebf9-5bdc-4928-84d1-6c38a562f170a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1024" MsgDataProtocolType="ARINC 661-1 Unicast" TransmissionIntervalMinimum="100">
+      <DS Name="DS1" Guid="aa8bf464a-bf6f-4c61-8021-80eec5f61424a" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="1024" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_IDU_RIB_A661_BLOCK" Guid="a3436adf3-e567-4506-805e-0151a9d5c132a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="8192" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_IDU_ROB_A661_BLOCK" Guid="a8d66a84c-04b9-4f1c-a22a-6e5e09af122ba" Direction="Source" MessageSize="1024" Networks="Both" QueueLength="2" RefreshPeriod="100">
+    <A664Message Name="MSG_SYN_MENU_IDU_ROB_A661_BLOCK" Guid="a7025c050-01ce-4960-b04c-6e00cfb1b241a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1024" MsgDataProtocolType="ARINC 661-1 Unicast" TransmissionIntervalMinimum="100">
+      <DS Name="DS1" Guid="aed7b2cf2-36fa-4905-bc81-ec247802224ba" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="1024" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_IDU_ROB_A661_BLOCK" Guid="a734cb168-5330-4c5c-a99c-691d25ff911da" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="8192" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_IDU_C_A661_BLOCK" Guid="aa371a934-535f-41af-ae4a-3448fc5178f4a" Direction="Source" MessageSize="1024" Networks="Both" QueueLength="2" RefreshPeriod="100">
+    <A664Message Name="MSG_SYN_MENU_IDU_C_A661_BLOCK" Guid="a0daa31ae-2efe-4878-84a5-5378b89e501ba" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1024" MsgDataProtocolType="ARINC 661-1 Unicast" TransmissionIntervalMinimum="100">
+      <DS Name="DS1" Guid="a43112d71-079e-44e3-bfdb-f97b0f62d3caa" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="1024" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_IDU_C_A661_BLOCK" Guid="ace7b6d96-0aae-414e-b584-d94fb7980244a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="8192" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="OP_SP_SYN_MENU_STATUS" Guid="a182016bb-bc77-4698-9983-4695c46468d0a" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="100">
+    <A664Message Name="MSG_SYN_MENU_MCAST_STATUS_DATA" Guid="a03822b66-020b-44f1-83f0-6a5ff31f6603a" EdeEnable="True" MessageOverhead="32" MessagePad="31" MessageSize="12" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="100">
+      <DS Name="FSS1" Guid="aa74f8f9c-da64-40f1-bc49-68156e1982bca" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a66079ca4-f327-46bb-98a1-3cb2eed9e30ea" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="SYN_MENU_STATUS" Guid="a37693e60-ef38-4e64-aade-6d513de53460a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_FAULT" Guid="a7dfc3e46-324d-4a51-abed-3b4e9d82e1a2a" BitOffsetWithinDS="0" DataFormatType="BOOL" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FROM_DMI_1_TO_SYN_MENU" Guid="a4eeebc19-67ec-4fcf-bce5-c74d82d5eab2a" Direction="Destination" MessageSize="108" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="DMI_1_DM_IDU_LOB_Available" Guid="a533ef784-64d5-43bc-ae9e-409c13b7eaa0a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_LIB_Available" Guid="a678ce4e0-0e36-41b6-a0fc-556cd555f15da" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_C_Available" Guid="a1a25a164-7916-427e-8220-0d14f6fc9492a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_RIB_Available" Guid="aa1d12bc9-99bc-485b-b4ed-5f0dee8b6f8ba" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_ROB_Available" Guid="aa928eaa0-93e8-47c1-9fe5-eed731a8935ca" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_LOB_Personality" Guid="a6364113c-f004-4c8d-9750-5d88daa18620a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_LIB_Personality" Guid="ac5352c91-48e5-4e84-8494-aec4569debe5a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_C_Personality" Guid="a7f887140-3c2d-42ee-9ae5-2734afdab010a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_RIB_Personality" Guid="a70e936b5-1804-4d50-bb97-27f997117caaa" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_1_DM_IDU_ROB_Personality" Guid="ada6796c3-dadf-4c8f-b857-869c8022a7c4a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FROM_DMI_3_TO_SYN_MENU" Guid="a333e4be0-bd83-475b-bc0e-f263869cbd9fa" Direction="Destination" MessageSize="108" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="DMI_3_DM_IDU_LOB_Available" Guid="aad6b3ab4-56c8-479d-b069-ec7999c261f6a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_LIB_Available" Guid="a3740ed94-a53e-4b1b-a273-c8f6f3711087a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_C_Available" Guid="a36940b0c-f45c-4dec-9050-f8f0ee12be65a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_RIB_Available" Guid="a95635c5f-9bee-49ed-b6eb-c0f7b9c8ca2ba" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_ROB_Available" Guid="ab13fc9ad-7110-4440-94a4-88cca1f121e8a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_LOB_Personality" Guid="ad328c75f-f983-4e54-b1d4-90cf7df031aea" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_LIB_Personality" Guid="a47def879-94c9-4359-9e32-5a07805b2df0a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_C_Personality" Guid="a27a7820a-b0c7-4db1-81f2-3973d533e9b4a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_RIB_Personality" Guid="a78718a4a-5d53-4957-b625-cde8b7436d92a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_3_DM_IDU_ROB_Personality" Guid="abfec69ce-e2c2-4659-b03c-42cad1798e13a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FROM_DMI_2_TO_SYN_MENU" Guid="a779346b1-a4a0-4bd7-9341-a712a81151e2a" Direction="Destination" MessageSize="108" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="DMI_2_DM_IDU_LOB_Available" Guid="a0259fdb3-33bb-4b04-83ec-6676d6ff5267a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_LIB_Available" Guid="abb3ad583-de9b-49b3-b3c3-93a801ea540ca" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_C_Available" Guid="acda6f90c-0487-4087-bdd0-ca802e1c6b39a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_RIB_Available" Guid="a20acd52b-4c43-4ca5-8329-49343a588f94a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_ROB_Available" Guid="ac87b6bc4-2cb4-4780-a8e4-b7765aef3d28a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_LOB_Personality" Guid="a3931668b-1db7-43d3-8e9d-ec8be5acfff7a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_LIB_Personality" Guid="a97892f1c-a841-4617-8b5c-1feb5e9135a1a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_C_Personality" Guid="aa69bfe25-a693-43e0-8d3e-f1d0846e425ba" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_RIB_Personality" Guid="ab662830b-5326-44ae-b52f-a1b5f15fac2da" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+    <RP Name="DMI_2_DM_IDU_ROB_Personality" Guid="adf8fa908-97fe-4843-85bf-50252dab64aaa" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="225" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_SYN_MENU_PEER_XTALK" Guid="a728a89c4-cfdf-4df1-bf44-064d0c823a67a" Direction="Destination" MessageSize="156" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="SYN_MENU_PeerInControl" Guid="ae1cfd67e-dc84-4b5c-9c43-4a874e7e62e6a" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="SYN_MENU_PeerControlInhibited" Guid="a26d63d6c-dccc-4a4a-b162-df575cda740ea" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="SYN_MENU_PeerXTalkReceived" Guid="a43cff3a2-c506-4391-a33b-aa0f1672e12ea" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="SYN_MENU_PeerHealthScore" Guid="a95f2e232-8c7a-4f77-8f06-bb66a740c55ca" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="SYN_MENU_PeerVersionNb" Guid="a87203000-6bab-476a-a1dc-d123fe2838d7a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="SYN_MENU_PeerVersionDisagree" Guid="a3d0b8ee8-0ca0-4925-acc2-26da93a958cca" DataFormatType="BOOL" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU1SelectedPage" Guid="a40a8ad82-9267-4fd6-a51f-c352c3ad64c6a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU2SelectedPage" Guid="a40af5f9b-dba1-4b2e-aab1-277655055fdda" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU3SelectedPage" Guid="a0c3cdfa2-99e2-4b9e-85bc-2cd9274373e3a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU4SelectedPage" Guid="af79ecccc-3cae-4cef-9cbb-08c541bf4379a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU5_L_SelectedPage" Guid="ae72d601c-753a-4d81-a890-bb7536aaabf5a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU5_R_SelectedPage" Guid="a37881a85-5bde-45bc-a89c-a115f144018ba" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU1LastSelectedPage" Guid="adfc3f399-9af2-46a1-8544-a91c0d26f058a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU2LastSelectedPage" Guid="a5802722e-cdae-41e4-a541-4c8848a769c7a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU3LastSelectedPage" Guid="ae2fa57c1-334f-43cb-95fc-9bf732e6c7b0a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU4LastSelectedPage" Guid="a7e42ec5d-bdd4-44c0-bf5d-f3af7f64a759a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU5_L_LastSelectedPage" Guid="aaa6552d5-3c87-43b5-82cc-ef6b25b96acda" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU5_R_LastSelectedPage" Guid="a95db2782-f713-4cca-b2ae-e26288072a8ea" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU1Timer" Guid="aa1d0431f-7f45-436a-ae82-5bcde2a18a9da" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU2Timer" Guid="ad9fd834a-b42f-4c9c-8630-edebeeac1f6ca" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU3Timer" Guid="a48593244-5aa3-4a29-ac84-9c6591e76db7a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU4Timer" Guid="acaac36c3-ac5a-457e-a986-f086dbb9e905a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU5_L_Timer" Guid="a66f01886-9c8f-47ea-8f32-f6f25df8c583a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU5_R_Timer" Guid="ad0c2ab28-8b9b-4a85-9789-f045fe3cb1f0a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU1_FLTCTRL_Status" Guid="a58598232-cd50-4bb0-8b2d-4003b00230c1a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU2_FLTCTRL_Status" Guid="aa6d5410c-673b-4e9d-b796-613dec8cda49a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU3_FLTCTRL_Status" Guid="aab241317-fde8-4d4b-b48d-da96a0a74ca5a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU4_FLTCTRL_Status" Guid="a74462550-276d-4a11-8cd2-9a33e5549864a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU5_L_FLTCTRL_Status" Guid="a7049cedc-c51a-417f-9df9-c724613adb1ba" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="IP_SYN_MENU_DU5_R_FLTCTRL_Status" Guid="afff971fb-56ed-4401-bce8-516ed97beaa0a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FDAS_1_GENERAL" Guid="a967a3d8b-e8b4-44bf-9744-f9369b62aae6a" Direction="Destination" MessageSize="56" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FDAS_1_FDASCommandedSynopticPage" Guid="a268721e3-84ed-49b7-91d3-2a29ea6b72d9a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FDAS_2_GENERAL" Guid="a3a968a68-8350-4d58-9d5f-a6ee861beb6ca" Direction="Destination" MessageSize="56" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FDAS_2_FDASCommandedSynopticPage" Guid="a76a02763-8f70-4c49-9595-a32df0fc9f6fa" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FDAS_3_GENERAL" Guid="aeef03db7-2407-4638-8f66-e7796d624d11a" Direction="Destination" MessageSize="56" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FDAS_3_FDASCommandedSynopticPage" Guid="aede59091-32d9-46c4-87f5-b7b2813f96d7a" DataFormatType="COD" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="IP_QP_IDU_LOB_A661_BLOCK" Guid="aeccbfc61-5607-4ce7-a402-6669bf142849a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="100">
+    <RP Name="IDU_LOB_A661_BLOCK" Guid="a841bb98c-0913-4a7c-95e5-3418617d864aa" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_IDU_LIB_A661_BLOCK" Guid="ab2912791-fbdd-4e7d-97b6-b5bfaec6d69ba" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="100">
+    <RP Name="IDU_LIB_A661_BLOCK" Guid="ac6e9ff4b-369f-468d-b49d-10b3cd3a97e6a" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_IDU_C_A661_BLOCK" Guid="af066acb8-8d15-4020-b8f0-753306115209a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="100">
+    <RP Name="IDU_C_A661_BLOCK" Guid="a3ace7dc0-08a2-494d-bdf5-c96c87d2720ea" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_IDU_RIB_A661_BLOCK" Guid="a7d739a8f-c791-48bc-be17-0076dda83ea6a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="100">
+    <RP Name="IDU_RIB_A661_BLOCK" Guid="a097f7d08-85dc-41b3-998f-838670313dd4a" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_IDU_ROB_A661_BLOCK" Guid="a1706cc42-2199-41c7-9d70-c6cb6fc71bfba" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="100">
+    <RP Name="IDU_ROB_A661_BLOCK" Guid="a47c1f258-b48e-4773-bfe6-e5ca2e11e33ba" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="CCR_REDUNDANCY_REPORT_RX" Guid="ac123742b-6abd-4f3e-87cb-ed74e0e4468fa" Direction="Destination" MessageSize="52" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="CCR_Degraded_Therm_Environment" Guid="a4ca35ec2-2616-4408-9a6b-01864a1a43f2a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="2560" />
+    <RP Name="CCR_Degraded_Power_Mode" Guid="a70ed8b12-1391-4d04-9bb5-9907e6b9bcbaa" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="2560" />
+    <RP Name="CCR_Power_Warning" Guid="a2c73a944-cca0-4a86-9a4d-3657e68b4661a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="2560" />
+    <RP Name="GPM_Current_RU_State" Guid="a37620b75-4a0b-43a9-b78d-cd1e42e57755a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="2560" />
+    <RP Name="Airframe_Type_Mismatch_Fault" Guid="ac1dacdcf-d9ed-4bd7-92c4-59e5d2be14b5a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="2560" />
+    <RP Name="GPM_Config_Fault" Guid="a16e99a16-bd3f-4a6c-940e-fbf16a773c2ea" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="2560" />
+    <RP Name="GPM_Cabinet_Position" Guid="acba236dc-311e-4212-8c85-a73e005a07eda" DataFormatType="COD" ParameterSize="8" SysLatencyWCLimit="2560" />
+    <RP Name="GPM_Module_Position" Guid="ab9470e70-8db5-4e9f-ab7a-67a93f3b3f53a" DataFormatType="COD" ParameterSize="8" SysLatencyWCLimit="2560" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="SYN_MENU_OMS_Cmd" Guid="ac8467f8a-9f54-4396-88ef-c6c954402598a" Direction="Destination" MessageSize="44" Networks="Both" QueueLength="2" SamplePeriod="100">
+    <RP Name="OMS_Command" Guid="aa15a8e10-6545-45f8-9b6d-2060c46685baa" DataFormatType="BLK" ParameterSize="96" SysLatencyWCLimit="500" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="SYN_MENU_OMS_Resp" Guid="a48c0e52f-98ec-499d-87e1-95974e15d659a" Direction="Source" MessageSize="128" Networks="Both" QueueLength="2" RefreshPeriod="500">
+    <A664Message Name="OMS_Response" Guid="aaa5a30f8-d6ff-48d2-aaca-bc7fda4c42bfa" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="128" MsgDataProtocolType="ARINC 624 Multicast" TransmissionIntervalMinimum="500">
+      <DS Name="DS_1" Guid="a5064fd30-3aa6-4664-85fd-88c11da8837aa" ByteOffsetWithinMsg="0" DataSetSize="128" DsDataProtocolType="Parametric data">
+        <DP Name="OMS_Response" Guid="a4671f9ce-40bd-45b8-917e-99f91944db54a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="1024" PublishedLatency="0" TransmissionIntervalMinimum="500" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="SYN_MENU_OMS_Stat" Guid="ac49d0ed0-c91b-4a1f-9e5a-861745ec1b49a" Direction="Source" MessageSize="28" Networks="Both" QueueLength="2" RefreshPeriod="2000">
+    <A664Message Name="SYN_MENU_OMS_Status" Guid="a690e76bc-81b0-4dd0-8cf6-fe7cfcc9a62ca" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="28" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="2000">
+      <DS Name="FSS_1" Guid="ac5adce94-0415-4400-b0a4-a6cc539bff87a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB_1" Guid="a9480c8b8-c574-4d07-b97c-cd0cf8ed9b58a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="2000" />
+        <DP Name="FSB_2" Guid="a2ee8bf1e-9b1f-4655-83f7-35306c818207a" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="2000" />
+        <DP Name="FSB_3" Guid="a602cf3ca-1822-403e-82fb-5dc9486c6d2da" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="2000" />
+        <DP Name="FSB_4" Guid="a75813f3d-cf57-4a97-a2c9-54b52902c617a" BitOffsetWithinDS="0" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="2000" />
+      </DS>
+      <DS Name="DS_1_SYN_MENU_Stat1" Guid="af6246671-d505-4c3a-aba1-ed9d6d412beea" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_Initiated_Test_Complete" Guid="adae96f0d-4f28-4a7e-ae4d-f4d0e4416537a" BitOffsetWithinDS="0" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2200" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Initiated_Test_Able_To_Test" Guid="aea194cf7-f907-4fd9-92f7-c94401b62949a" BitOffsetWithinDS="1" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2200" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Initiated_Test_In_Test" Guid="a022e84b5-7ef7-4643-b437-3379903b94e0a" BitOffsetWithinDS="2" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2200" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Spare1" Guid="aa151946f-2c2e-4238-88a0-3e8c47bc0dc8a" BitOffsetWithinDS="3" DataFormatType="SPAR" ParameterSize="29" PublishedLatency="2200" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+      </DS>
+      <DS Name="DS_2_SYN_MENU_Stat2" Guid="ab63fa182-68f3-4ba2-b065-7b5054f1db21a" ByteOffsetFSF="5" ByteOffsetWithinMsg="12" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Initiated_Test_Inhibit_Condition_1" Guid="a5ee5c2a2-8532-4e63-a770-b95b3e0c8810a" BitOffsetWithinDS="0" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_2" Guid="a0762bfa4-18f7-40be-945b-aa2b017bcbeda" BitOffsetWithinDS="1" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV3" Guid="a778d5b39-21a6-40fc-befd-fb0a7dec801aa" BitOffsetWithinDS="2" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV4" Guid="a10dd73d7-4d5c-4da9-848e-3980faf6adfca" BitOffsetWithinDS="3" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV5" Guid="a0eaed9d5-da20-42d2-a22c-0b7753364dbba" BitOffsetWithinDS="4" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV6" Guid="a086f7fd7-8620-4032-b243-e451d9a5eb0ea" BitOffsetWithinDS="5" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV7" Guid="ae6a6301f-7b03-491d-8648-fea206827a2aa" BitOffsetWithinDS="6" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV8" Guid="ad0c7fb6a-983e-4dd9-ad3d-149993cd0217a" BitOffsetWithinDS="7" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV9" Guid="afbd90023-9b5c-4208-991a-f74ed6c53e98a" BitOffsetWithinDS="8" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV10" Guid="a6bc1e2e6-6cce-4718-8e94-813696104c6aa" BitOffsetWithinDS="9" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV11" Guid="a36547383-4fd7-4b2d-95f9-c449cd58e45ba" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV12" Guid="ae0ff9831-8bc4-419c-86ca-5c53ca58acaba" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV13" Guid="a92614c45-a115-462d-9140-04ae94f40e59a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV14" Guid="a4c169038-a6ab-4b4b-a082-b035885e1608a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV15" Guid="a80d0710e-b8f0-4632-9078-743cdd7af081a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV16" Guid="a8360ba3e-bca1-44b2-b238-1342b9293487a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV17" Guid="abe76f061-3385-4ded-a19d-5176945f1fc0a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV18" Guid="a6d6d2891-1c63-480f-8715-b92c05805f6da" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV19" Guid="a76f797b0-270b-4826-87cb-711fa4f33e62a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV20" Guid="abdaf4e3b-d649-40d1-b76a-071cdba17757a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV21" Guid="aa86a603a-8152-48ed-9a4d-35b8618b36c5a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV22" Guid="ab9930d00-a046-44a8-b2ca-53d6abe5d19ea" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV23" Guid="aaedf7744-f718-4b2e-93a8-f87aa83fa44da" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV24" Guid="a314ab831-ad7d-4463-bd80-0e3d7a1f9659a" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV25" Guid="a9e89b10d-9a48-49a1-bd23-de6fcbb866b5a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV26" Guid="aea78cae5-c08e-4b29-847f-4077f47fb467a" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV27" Guid="a187a6e99-1793-44b7-95d9-eb4c6a97b6b1a" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV28" Guid="aa1d96baf-0879-41c2-aa9f-184645f840f4a" BitOffsetWithinDS="27" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV29" Guid="aac072fcb-a758-400a-8c46-5fccd5a0413aa" BitOffsetWithinDS="28" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV30" Guid="af08e87e9-bdee-42c2-8095-81e41582d847a" BitOffsetWithinDS="29" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV31" Guid="a08668897-47ce-42ef-bf44-4442d6c70a45a" BitOffsetWithinDS="30" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="Initiated_Test_Inhibit_Condition_RESV32" Guid="ab82852e0-8e67-41aa-b31d-15c09e505260a" BitOffsetWithinDS="31" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+      </DS>
+      <DS Name="DS_3_SYN_MENU_Stat3" Guid="a00fccda5-625a-44e5-a33e-e52f2b07e5a1a" ByteOffsetFSF="6" ByteOffsetWithinMsg="16" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="SYN_MENU_processing_FAULT" Guid="aa16a664c-45d1-4155-a456-3475931e14f8a" BitOffsetWithinDS="0" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_2" Guid="a8f2275f8-03fa-4e0d-8fc1-c0aa43ab04f4a" BitOffsetWithinDS="1" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_3" Guid="ab1fb8338-4138-4332-ae08-07a3b870e775a" BitOffsetWithinDS="2" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_4" Guid="a83b78dfd-6627-4a4e-909b-56ca556c5a45a" BitOffsetWithinDS="3" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_5" Guid="aa2a09cbf-c0ac-4ea1-8d5e-52d23e1104b4a" BitOffsetWithinDS="4" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_6" Guid="ae9ed2f0c-3e16-4509-82f6-33ba30d86df6a" BitOffsetWithinDS="5" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_7" Guid="a1b4eb386-f74e-46e5-b2d3-6a99c6ded0c4a" BitOffsetWithinDS="6" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_8" Guid="a13df8f0b-1847-42a9-9b74-060ac53cb32ca" BitOffsetWithinDS="7" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_9" Guid="aee9b003c-c735-4f03-9de0-8f3f0210c2a2a" BitOffsetWithinDS="8" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_10" Guid="afbebf01d-d404-438e-961f-eebf62067ca4a" BitOffsetWithinDS="9" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_11" Guid="ab2575aaf-6a68-432a-9dea-d4ce1a26c1b9a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_12" Guid="aac9bc229-cd69-4165-98fc-c9734f76851aa" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_13" Guid="ad29a2fdd-0fba-4749-9ed5-051f6556adc6a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_14" Guid="ac6e4c00f-3d66-4ed2-ae48-dc60cc3b4e48a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_15" Guid="ad623bd96-1e4c-44c4-b5f1-76156b27532ca" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_16" Guid="a047ae92a-be50-4ec0-ab92-2448f1c1fa05a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_17" Guid="a9548d891-7290-4f14-aed4-54f92fa9f0a9a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_18" Guid="ac179f866-6e0b-4a81-ad9a-4b65a4c5dcc3a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_19" Guid="aac837547-3abb-4de8-87c8-f015e89e6f9fa" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_20" Guid="a99be0be4-2101-445e-b456-6bd06df4e0ffa" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_21" Guid="aaf7d4b53-2e2c-4856-af74-a123ecc98aefa" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_22" Guid="ad81f25d3-d730-425d-86fa-1eeaea75e49ca" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_23" Guid="a2da8e3c2-97f0-44c1-a5bd-c596a5dee293a" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_24" Guid="aac09df21-f871-4397-9d28-aa2e27fb8609a" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_25" Guid="a71445b95-b253-4fb2-a463-af9701605a80a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_26" Guid="ade74a502-95ad-47e6-8dfe-c98fdf34ff40a" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_27" Guid="ad8a68158-a1d8-438b-a8e0-b01f50654728a" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_28" Guid="acccf3cfa-cda9-4128-aec0-464f37f31a33a" BitOffsetWithinDS="27" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_29" Guid="a67c87cd9-b66f-411e-a818-a5c15b2c810fa" BitOffsetWithinDS="28" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_30" Guid="a14ea786f-80fa-4ccb-9016-08c11debefffa" BitOffsetWithinDS="29" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_31" Guid="a59aefaad-4a41-4d0b-85c4-ec00562cf46ba" BitOffsetWithinDS="30" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat3_RESV_32" Guid="a9643aacd-9912-45c1-b329-9123120dfc57a" BitOffsetWithinDS="31" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+      </DS>
+      <DS Name="DS_4_SYN_MENU_Stat4" Guid="a06e72d7e-2b69-40f7-8462-db335915d30ca" ByteOffsetFSF="7" ByteOffsetWithinMsg="20" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="SYNMenu_Peer_PCO_Xtalk_Input_Inval" Guid="a3542ee90-fa26-4c2a-aac8-c3f7ab0a9034a" BitOffsetWithinDS="0" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_Peer_DU_SelectedPage_Input_Inval" Guid="a89e6a1f0-8212-45a4-b2e5-85a169455c0fa" BitOffsetWithinDS="1" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_Peer_DU_LastSelectedPage_Input_Inval" Guid="a222c1758-c615-491f-91ce-4d9903b36d71a" BitOffsetWithinDS="2" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_Timer_Input_Inval" Guid="a35a2a93d-b5e0-4438-aa1a-546c0f846de4a" BitOffsetWithinDS="3" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_FCS_Status_Input_Inval" Guid="a62ebedc0-edd4-473b-a4df-aed1564ef2f3a" BitOffsetWithinDS="4" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_IDU1_A661BLOCK_Input_Inval" Guid="a4c24b786-66a9-4530-b59c-0df1c2826002a" BitOffsetWithinDS="5" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_IDU2_A661BLOCK_Input_Inval" Guid="a9d45778a-05b5-423d-9a1d-e604ce177c69a" BitOffsetWithinDS="6" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_IDU3_A661BLOCK_Input_Inval" Guid="aab5e4961-1e4b-48a1-a884-eb2cd8daa411a" BitOffsetWithinDS="7" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_IDU4_A661BLOCK_Input_Inval" Guid="a504d5aee-cafb-46bf-ba19-61cc2e448bf6a" BitOffsetWithinDS="8" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_IDU5_A661BLOCK_Input_Inval" Guid="a5eed2878-9b0a-4e12-a7bb-0de4c55f62e8a" BitOffsetWithinDS="9" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_GPM_CabinetPosition_Input_Inval" Guid="a7c3c1974-d5bc-4195-a90c-ecefa689aaa6a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_GPM_ModulePosition_Input_Inval" Guid="ae91d54c5-3e15-4f68-b47a-14433bb2d105a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYNMenu_FDASCommandedPage_Input_Inval" Guid="a73a95bb3-4692-49eb-8404-e45027fd38cea" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_14" Guid="ad312fb5b-0d3d-4896-9cbc-5e3acdfaf901a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_15" Guid="a16947297-fe6f-478f-a81a-f1f089b81a43a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_16" Guid="ab5886bd9-c849-4721-8300-534d2f25d566a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_17" Guid="aff0728d1-630c-4288-9ade-4afdac432fe9a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_18" Guid="a189712ca-c28b-43fb-a690-9be6bb55d794a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_19" Guid="acc147c6a-a7e9-48bd-901a-42fe18c73cdba" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_20" Guid="a4696ae8e-1f8c-4de7-b112-23953c7eeabfa" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_21" Guid="a31bfe51e-ec63-4666-8064-f100f6d90513a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_22" Guid="a3bf3d5d1-b912-4813-924e-da53fd1d25a8a" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_23" Guid="adf270e68-db16-4f80-a695-04a4abc6d7dea" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_24" Guid="aca8f76c6-fed1-460b-a392-65f53fa36464a" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_25" Guid="a0f6c125e-81c1-416a-b896-9c2e6485c600a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_26" Guid="a3a2bb807-ba0d-448f-8eac-722b815370c7a" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_27" Guid="af7906eab-ace2-49df-9d59-282bd70b709aa" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_28" Guid="a7e7978aa-2a3f-4063-a049-4d7fe9157bcca" BitOffsetWithinDS="27" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_29" Guid="ad6257821-97e7-4649-a9a5-f82a2505e84fa" BitOffsetWithinDS="28" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_30" Guid="a176f80dc-3c32-4844-94e7-a8eebd002c09a" BitOffsetWithinDS="29" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_31" Guid="a0a42295e-f7a2-44a5-9271-f56f90952a90a" BitOffsetWithinDS="30" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_32" Guid="ab0f3d0f1-db58-4d55-846f-91dcf0846dcaa" BitOffsetWithinDS="31" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_33" Guid="a32675aa5-7c60-47f7-a5ba-303a2206af3ca" BitOffsetWithinDS="32" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_34" Guid="a5d5e6bb5-ec43-448f-9e61-b86cad3d76a5a" BitOffsetWithinDS="33" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_35" Guid="a3195f2ad-00c6-4f2a-8172-92ad10844832a" BitOffsetWithinDS="34" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_36" Guid="ac649aeea-ab4e-43a8-ab6a-b090f1fc2936a" BitOffsetWithinDS="35" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_37" Guid="a02196d79-8f9b-45df-beb8-c284f2bb36d5a" BitOffsetWithinDS="36" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_38" Guid="aa37fc716-5ee9-4cea-8802-373838f21577a" BitOffsetWithinDS="37" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_39" Guid="aff89e7d1-5b4d-46ee-a56a-2678c88c85e9a" BitOffsetWithinDS="38" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_40" Guid="ac845618a-d5ca-4887-969b-1c740bafe821a" BitOffsetWithinDS="39" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_41" Guid="ab2f48755-c9b8-4f71-9458-89d6fe0d4676a" BitOffsetWithinDS="40" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_42" Guid="aa945b6cd-68fe-4af7-93c0-6802ec4ff150a" BitOffsetWithinDS="41" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_43" Guid="a0a7f48f9-bce5-4505-8cbf-8bef917fec77a" BitOffsetWithinDS="42" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_44" Guid="a03432b3f-f0f2-493b-b98f-b9d192b55beea" BitOffsetWithinDS="43" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_45" Guid="a4895844d-7230-4770-a338-b5c0d9e65872a" BitOffsetWithinDS="44" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_46" Guid="a18a416d1-371c-42dd-8680-a3326b16b51da" BitOffsetWithinDS="45" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_47" Guid="adcd871ee-06f5-4f4d-b07d-a27de3f4b84ba" BitOffsetWithinDS="46" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_48" Guid="a4e8c49c4-c13a-4bee-9a8b-59da7c4a0031a" BitOffsetWithinDS="47" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_49" Guid="aa9705985-fc60-469c-a1db-8216034aef32a" BitOffsetWithinDS="48" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_50" Guid="a64c20390-a730-49f6-a52a-de181345e429a" BitOffsetWithinDS="49" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_51" Guid="a0a3766a6-e739-44fb-998a-a4a81753f15ba" BitOffsetWithinDS="50" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_52" Guid="a5fc1fe0f-5e8f-4bee-9829-c6d156d70086a" BitOffsetWithinDS="51" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_53" Guid="a8040788e-7160-48fa-8683-18c7950271ffa" BitOffsetWithinDS="52" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_54" Guid="aefb79258-1424-466c-a611-3d3f443e787da" BitOffsetWithinDS="53" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_55" Guid="ad4aff91f-96de-45ff-9c0f-6a180fc6d433a" BitOffsetWithinDS="54" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_56" Guid="adf7fa3fb-378f-4755-9cff-bc22d3388ef1a" BitOffsetWithinDS="55" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_57" Guid="a086b77b4-4244-41fb-9cb6-616fc6b7693ca" BitOffsetWithinDS="56" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_58" Guid="afad39b72-433b-414e-8b62-c333f7a934eaa" BitOffsetWithinDS="57" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_59" Guid="acf1fa0bf-8e34-48f2-99e0-b6a102790622a" BitOffsetWithinDS="58" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_60" Guid="a20fc4230-1730-49e1-a426-c9a3a4e19d55a" BitOffsetWithinDS="59" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_61" Guid="aedd1dc3d-9560-40af-84cc-422485066e35a" BitOffsetWithinDS="60" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_62" Guid="aa9e74b16-4b62-4436-88f1-a7a1f8d5c7fda" BitOffsetWithinDS="61" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_63" Guid="a8570f7f0-1712-4c15-bba7-0060b44d9ff1a" BitOffsetWithinDS="62" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+        <DP Name="SYN_MENU_Stat5_RESV_64" Guid="a8b0dffc8-57bf-41de-93a6-0ca248344ea2a" BitOffsetWithinDS="63" DataFormatType="DIS" OneState="1=true" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="2000" ZeroState="0=false" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="IP_QP_LGCU1_TX1_SYN_MENU" Guid="a086b7833-d34d-4f0e-8627-1fc2355bc954a" Direction="Destination" MessageSize="284" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="LGCU_1_AircraftHasWeightOnWheels" Guid="a69f3043f-e0ad-4291-b5a6-21c289e8bed0a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="700" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_QP_LGCU2_TX1_SYN_MENU" Guid="a3f369342-a89f-4522-b0df-7724cee11087a" Direction="Destination" MessageSize="56" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="LGCU_2_AircraftHasWeightOnWheels" Guid="af702d3a4-7618-4437-9bee-e24c64a346c2a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="700" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_QP_FMS_NAV_1_TO_SYN_MENU" Guid="afe97882e-4779-4c4e-9615-e928fb2ecf54a" Direction="Destination" MessageSize="112" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="L312_Ground_Speed_NAV_1" Guid="adc520763-9917-4e52-83f6-17fa5b278bdda" DataFormatType="OPAQUE" ParameterSize="32" SysLatencyWCLimit="350" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_QP_FMS_NAV_2_TO_SYN_MENU" Guid="ad73ea135-b49e-4160-811d-c11a42c50a90a" Direction="Destination" MessageSize="112" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="L312_Ground_Speed_NAV_2" Guid="ac0cddb88-97db-408d-895a-822d77149ec4a" DataFormatType="OPAQUE" ParameterSize="32" SysLatencyWCLimit="350" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FMS_CORE1_429_MIX_MSG" Guid="a470734a0-aaf8-4b55-b155-6679cb71ecf6a" Direction="Destination" MessageSize="196" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FMS_CORE_1_V1_Critical_Failure_Speed" Guid="a621d9ad0-d52c-4dd6-abaa-677cd94c55a8a" DataFormatType="BNR" ParameterSize="12" SysLatencyWCLimit="200" />
+    <RP Name="FMS_CORE_1_V2_Takeoff_Climb_Airspeed" Guid="a1eaa13c8-5f7f-48e9-a3f1-992e415c8a44a" DataFormatType="BNR" ParameterSize="12" SysLatencyWCLimit="200" />
+    <RP Name="FMS_CORE_1_VR_Rotation_Speed" Guid="a87685bd8-46aa-40c7-9958-f8a944d0dcf5a" DataFormatType="BNR" ParameterSize="12" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FMS_CORE2_429_MIX_MSG" Guid="a44cf6614-af47-48fc-88d3-0f2d90107cb7a" Direction="Destination" MessageSize="196" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FMS_CORE_2_V1_Critical_Failure_Speed" Guid="a16a9f5a1-1549-40dd-bcee-a7107bebcc43a" DataFormatType="BNR" ParameterSize="12" SysLatencyWCLimit="200" />
+    <RP Name="FMS_CORE_2_V2_Takeoff_Climb_Airspeed" Guid="a458c8c82-f04b-416d-bc08-25925b60bd2ca" DataFormatType="BNR" ParameterSize="12" SysLatencyWCLimit="200" />
+    <RP Name="FMS_CORE_2_VR_Rotation_Speed" Guid="a51610c06-4b7e-4f16-a2db-5c2b38b64f1ca" DataFormatType="BNR" ParameterSize="12" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FADEC_L_CHA_Discrete" Guid="a4bab92f6-aa84-4100-be09-507823f977faa" Direction="Destination" MessageSize="88" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FADEC_L_CHA_Engine_Running" Guid="abaeaaf3e-3c1d-4754-b669-d931dad32508a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="Local_Channel_in_Control_L_ChA" Guid="ad78b4743-6517-414d-804e-4ef4bb86057aa" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FADEC_L_CHA_FCSFMS" Guid="a59ec9232-8e14-4546-b622-f593f08dfed4a" Direction="Destination" MessageSize="164" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FADEC_L_CHA_Selected_TRA_Filtered" Guid="aca953b5a-7893-4ee5-bc5d-fc840cde430da" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FADEC_L_CHB_Discrete" Guid="a98474917-fd6f-46d0-b0c9-cdaf1f940005a" Direction="Destination" MessageSize="88" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FADEC_L_CHB_Engine_Running" Guid="a9cb62475-8b42-4b73-ad22-c2ee90c60922a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="Local_Channel_in_Control_L_ChB" Guid="a7a4998fd-d84f-45cb-a62b-0808694d3fcba" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FADEC_L_CHB_FCSFMS" Guid="a60bd121b-3160-4f6d-a887-5d809f3e1e49a" Direction="Destination" MessageSize="164" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FADEC_L_CHB_Selected_TRA_Filtered" Guid="a2c0a3b37-8537-481b-b9c1-3dcdc2d78fc5a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FADEC_R_CHA_Discrete" Guid="a101c9b1e-6896-43db-9c99-a952f4e6ad3fa" Direction="Destination" MessageSize="88" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FADEC_R_CHA_Engine_Running" Guid="a37d91e21-0d47-4033-85be-d7fb1414992aa" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="Local_Channel_in_Control_R_ChA" Guid="ab7956e53-6a25-4cc6-9321-d9c5bc548f75a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FADEC_R_CHA_FCSFMS" Guid="aba82e46f-3a44-4c30-9c9a-821752744eeca" Direction="Destination" MessageSize="164" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FADEC_R_CHA_Selected_TRA_Filtered" Guid="ae27e9421-1c42-4ffc-a722-48e223825dffa" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FADEC_R_CHB_Discrete" Guid="a9f879c80-c9d1-466c-a738-0586bd69bed2a" Direction="Destination" MessageSize="88" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FADEC_R_CHB_Engine_Running" Guid="a3ed4329a-4979-478c-b9b8-34a89a8be78ea" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+    <RP Name="Local_Channel_in_Control_R_ChB" Guid="a9b202621-2a18-45b3-acd1-c864ac6daccfa" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="IP_SP_FADEC_R_CHB_FCSFMS" Guid="aef4e63d2-f7a0-4861-8095-57d0bf44accda" Direction="Destination" MessageSize="164" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="FADEC_R_CHB_Selected_TRA_Filtered" Guid="a74a157d9-db94-4cc2-a2ba-c993ad6118c4a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="IP_QP_FCM_1_TO_SYN" Guid="a33ef64d5-f475-4deb-ace9-19e7e4d958e2a" Direction="Destination" MessageSize="396" Networks="Both" QueueLength="6" SamplePeriod="100">
+    <RP Name="FCM_1_Combined_Side_Stick_Pitch_Position" Guid="a67ba853c-7b2e-4be3-b390-6d605680b733a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+    <RP Name="FCM_1_Combined_Side_Stick_Roll_Position" Guid="a801270d0-c005-4244-80f8-77284dd041b4a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_FCM_2_TO_SYN" Guid="a5765fcba-e599-4133-a43a-eb29f6b87eada" Direction="Destination" MessageSize="396" Networks="Both" QueueLength="6" SamplePeriod="100">
+    <RP Name="FCM_2_Combined_Side_Stick_Pitch_Position" Guid="aad93dff0-e913-4edb-9cc6-c2257ae53707a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+    <RP Name="FCM_2_Combined_Side_Stick_Roll_Position" Guid="ac05658f2-cae1-499b-822b-0540bc719c40a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_FCM_3_TO_SYN" Guid="aa92a6ae8-a568-4709-a8bb-dd0727175ad6a" Direction="Destination" MessageSize="396" Networks="Both" QueueLength="6" SamplePeriod="100">
+    <RP Name="FCM_3_Combined_Side_Stick_Pitch_Position" Guid="a5cb2f25d-cf90-409b-a391-77dbe4a5d889a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+    <RP Name="FCM_3_Combined_Side_Stick_Roll_Position" Guid="a72c13eda-a849-4141-805e-a12562ff8273a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_FCM_1_TO_SYN_2" Guid="a20e14222-3c1e-4029-afa2-9ef76eb16e08a" Direction="Destination" MessageSize="196" Networks="Both" QueueLength="4" SamplePeriod="100">
+    <RP Name="FCM_1_pedal_position" Guid="ab3f03321-8ec4-4171-93df-96cf4d288787a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_FCM_2_TO_SYN_2" Guid="a41aab83d-5fc7-4cf9-9ebe-5da7c8216239a" Direction="Destination" MessageSize="196" Networks="Both" QueueLength="4" SamplePeriod="100">
+    <RP Name="FCM_2_pedal_position" Guid="a0e35ef0e-7f99-43db-8d64-11fd656a4b76a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_FCM_3_TO_SYN_2" Guid="aff6a8b2f-3086-41a3-bb20-10ab6fc438d0a" Direction="Destination" MessageSize="196" Networks="Both" QueueLength="4" SamplePeriod="100">
+    <RP Name="FCM_3_pedal_position" Guid="a97418a69-5614-41ea-9720-cd7dae4f7b30a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="IP_SP_OMS_Aircraft_Status" Guid="abe8af2b1-1f1a-45e0-8b4d-78ed54b93fe4a" Direction="Destination" MessageSize="100" Networks="Both" RefreshPeriod="2000" SamplePeriod="2000">
+    <RP Name="OMS_Flight_Leg" Guid="ac2130493-b3b5-4a44-b0f2-9017b654de33a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Phase" Guid="a95f79aac-fe04-4a9b-863f-fd891391a5e8a" DataFormatType="UBNR" ParameterSize="16" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_UTC_Days" Guid="a7c4b3f60-097d-4f9b-9ebf-a5bddba76e89a" DataFormatType="UBNR" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_UTC_Months" Guid="a4faf71ee-b48f-41f2-b2d9-d5c950c1afe0a" DataFormatType="UBNR" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_UTC_Years" Guid="a070d22fd-82ea-4761-aefa-73a00d50f036a" DataFormatType="UBNR" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_UTC_Seconds" Guid="ab1b85997-ef79-4dfc-9289-b5591f2cee64a" DataFormatType="UBNR" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_UTC_Minutes" Guid="ac1e7b251-6f4c-4c2f-9a99-3b1b7c349bf0a" DataFormatType="UBNR" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_UTC_Hours" Guid="a3994cebe-a280-41e9-b7c1-f4799a3a9474a" DataFormatType="UBNR" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_ICAO_Code" Guid="addd0f04d-b712-435d-95c9-0e7739ff9f2ca" DataFormatType="UINT" ParameterSize="24" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_2" Guid="a5c213c3a-98fd-49c8-acaa-9a3147ae2c2aa" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_1" Guid="a18382cb1-5a91-4891-b01f-5df925acbb9ba" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_String_Length_1" Guid="a2df82f69-cfe0-4c3a-8e8f-aa90287a2cb6a" DataFormatType="UINT" ParameterSize="16" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_6" Guid="a44ccea0b-cf71-4d50-b998-b881f20097f9a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_5" Guid="abd95516e-facd-4169-8fb6-6c39422cf244a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_4" Guid="afebdf078-79b5-4894-9d83-74269140aac9a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_3" Guid="aeb3ee97a-e416-49bf-ab89-5106e26b829fa" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_9" Guid="af763e99b-6d5b-4904-a8b1-1ca2d8a5fdbea" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_8" Guid="ab811a6e7-da01-43f2-bd71-64c3e583e140a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Reg_Num_Char_7" Guid="aba1556ab-86ff-4992-9740-728f2cf42ccfa" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Num_Char_2" Guid="a40d2f218-c0a3-4d07-96c0-56359fa2ba2da" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Num_Char_1" Guid="abcf6bc22-b290-4963-b6d9-97c6792e0afea" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_String_Length_2" Guid="a44a46e6d-dade-4b0c-8e55-f0b28c1a64fda" DataFormatType="UINT" ParameterSize="16" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Num_Char_6" Guid="a1de7642d-5869-4af0-b009-01827ad482f1a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Num_Char_5" Guid="a3d918e5e-40bf-4779-a0aa-dff2fef4d929a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Num_Char_4" Guid="ac20d5eca-664e-419e-9500-455b88b01afda" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Num_Char_3" Guid="ab31b2b96-138e-418a-80ab-6ed5f478c85ca" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Destination_Airport_Char_2" Guid="af33db5c2-5300-4f87-87b1-ad86cdcb0eaea" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Destination_Airport_Char_1" Guid="acb39f7ef-d27a-44c0-9302-ba46934ce24da" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Num_Char_8" Guid="aae4f2f0c-c87b-46f9-9ae4-4cc3784d47ffa" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Flight_Num_Char_7" Guid="ab89736c1-96a1-4e3a-a364-800567e84c94a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Departure_Airport_Char_2" Guid="ae8fd106d-a1d3-4fc6-b788-25c791799b15a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Departure_Airport_Char_1" Guid="a2dbdd429-e570-4dd6-9203-653e4c526b11a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Destination_Airport_Char_4" Guid="a4779b6b1-a895-4ddc-82f6-e617d0d4bf75a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Destination_Airport_Char_3" Guid="aa0afcdbf-2b9e-4217-b6ef-96563e1108c0a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Departure_Airport_Char_4" Guid="a5a99bc2a-49bf-47d1-b7bd-423b69a95989a" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Departure_Airport_Char_3" Guid="a1e06a2f1-60c3-423a-8dea-11bd11d51bbda" DataFormatType="ISO-5" ParameterSize="8" SysLatencyWCLimit="1100" />
+    <RP Name="OMS_Global_Abort_Flag" Guid="a0fb88d82-dbc8-4844-a1ff-9df8bfc2bd32a" DataFormatType="BOOL" ParameterSize="8" SysLatencyWCLimit="1100" />
+  </A653SamplingPort>
+</A653ApplicationComponentClass>

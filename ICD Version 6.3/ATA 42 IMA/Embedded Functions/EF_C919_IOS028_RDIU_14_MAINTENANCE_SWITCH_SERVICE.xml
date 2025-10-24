@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE" Guid="a9d501930-4db2-4ff6-9c66-4a9070b3da6ba" XsdVersion="8.8" Hardware="RDIU_14" UpdatePeriod="320">
+  <DesignConstant Name="DIS1_ZERO_NO" Guid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" DataFormatType="DIS" ParameterSize="1" />
+  <DesignConstant Name="DIS1_ONE_NO" Guid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" DataFormatType="DIS" ParameterSize="1" />
+  <DataInPort Name="IBIT_1" Guid="aa6051758-e3eb-494a-9aae-01b52820996aa" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="RGW02_NonA664_In.A664Msg_IMA_Msg1_2.DS1.Status" SrcGuid="a52f0d419-3f30-41f4-9bc2-eacf61a1c9cda" />
+  </DataInPort>
+  <DataInPort Name="IBIT_2" Guid="a10897333-b22f-446d-9b00-f3791ce3b01ca" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="RGW03_NonA664_In.A664Msg_IMA_Msg1_2.DS1.Status" SrcGuid="a87ebf4ad-c5f6-49ed-8565-df350b130619a" />
+  </DataInPort>
+  <DataInPort Name="NORM_1" Guid="a0250538f-e7a6-4ba5-94b6-125a01d632c7a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="RGW02_NonA664_In.A664Msg_IMA_Msg1_2.DS2.Status" SrcGuid="a54e09474-3a12-4bed-83d6-c489a496b301a" />
+  </DataInPort>
+  <DataInPort Name="NORM_2" Guid="a22b879a4-00bf-428e-b1d6-dd976b43e80fa" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="RGW03_NonA664_In.A664Msg_IMA_Msg1_2.DS2.Status" SrcGuid="a0e6a0802-cc91-4416-9bf7-cc61645c7777a" />
+  </DataInPort>
+  <DataInPort Name="DL_1" Guid="af840c722-557f-4ddb-82ab-bcca7cd4118ca" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="RGW02_NonA664_In.A664Msg_IMA_Msg1_2.DS3.Status" SrcGuid="a9a088927-e8b9-46f3-9c46-24d623c5bb4ea" />
+  </DataInPort>
+  <DataInPort Name="DL_2" Guid="a94cbe8ce-b398-45b0-8e12-9dc1bdc5c496a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="RGW03_NonA664_In.A664Msg_IMA_Msg1_2.DS3.Status" SrcGuid="a8cc38813-a03c-4e3c-a530-f2888a8aa610a" />
+  </DataInPort>
+  <DataOutPort Name="RDIU_Maint_Switch_Initiated_Test_Enable" Guid="a4185412a-b5ef-4fc8-8350-8ad015362077a" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.RDIU_Maint_Switch_IBIT_Consolidation.Output" SrcGuid="aa7e6ce11-b437-4f3f-8e11-9f800c8e6026a" />
+  </DataOutPort>
+  <DataOutPort Name="RDIU_Maint_Switch_Dataload_Enable" Guid="ab83add60-e6ef-4c00-b5fd-581603898a6aa" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.RDIU_Maint_Switch_DL_Consolidation.Output" SrcGuid="a9261aa0f-faf4-4d59-a93b-531b7c3acb15a" />
+  </DataOutPort>
+  <DataOutPort Name="Cockpit_Maint_Switch_Fault" Guid="a4a5ee254-6763-4a4a-a788-43aae2b60fdba" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Switch_Fault_OR_2.Output" SrcGuid="a8c969c2b-d3e0-4e90-9d63-bc3e096dc333a" />
+  </DataOutPort>
+  <TransFcn Name="Get_NORM_1_Validity" Guid="a9df1e884-f6ed-4878-8d38-9878da8a6fb3a" RIUTemplate="41039" SequenceNumber="1" TemplateInstance="41039_T01" UDC="FT Treatment=1;">
+    <DataInPort Name="Input" Guid="aa08c36ee-9204-44ad-88ba-0d037b76cd92a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.NORM_1" SrcGuid="a0250538f-e7a6-4ba5-94b6-125a01d632c7a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="afcaa97bb-5d58-44f5-ace0-ec657efc5f72a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_NORM_2_Validity" Guid="a0cebc9c4-b54e-4db8-baa0-6a224afd28d3a" RIUTemplate="41039" SequenceNumber="2" TemplateInstance="41039_T01" UDC="FT Treatment=1;">
+    <DataInPort Name="Input" Guid="ac40d1a7d-64f7-4687-b1ab-d281cae22092a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.NORM_2" SrcGuid="a22b879a4-00bf-428e-b1d6-dd976b43e80fa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="af4f555de-d957-451d-aaed-bfa6959b72c2a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_IBIT_1_Validity" Guid="ab91647be-0ba0-4f8c-9efb-55d3f9f9cb0da" RIUTemplate="41039" SequenceNumber="3" TemplateInstance="41039_T01" UDC="FT Treatment=1;">
+    <DataInPort Name="Input" Guid="acd7ef435-9512-461f-865e-614755eb1beda" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.IBIT_1" SrcGuid="aa6051758-e3eb-494a-9aae-01b52820996aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a6fb5d7b8-e233-441f-9c17-deb1f932ec31a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_IBIT_2_Validity" Guid="a46d26180-08f3-43ae-971b-b923d8b82561a" RIUTemplate="41039" SequenceNumber="4" TemplateInstance="41039_T01" UDC="FT Treatment=1;">
+    <DataInPort Name="Input" Guid="a5233284b-0291-4574-bdca-662b57caccb1a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.IBIT_2" SrcGuid="a10897333-b22f-446d-9b00-f3791ce3b01ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a5abf3db8-97b9-4ba7-a31e-7f7c73fa4b56a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_DL_1_Validity" Guid="ac809210f-4ab4-4549-b610-aa9da4c1e5dca" RIUTemplate="41039" SequenceNumber="5" TemplateInstance="41039_T01" UDC="FT Treatment=1;">
+    <DataInPort Name="Input" Guid="a94931de2-fe66-4e03-91ce-9861b12555d4a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DL_1" SrcGuid="af840c722-557f-4ddb-82ab-bcca7cd4118ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a5f5f3a54-7789-4ef9-936c-43c34a3fe389a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_DL_2_Validity" Guid="a196e03c9-bddf-48dc-b697-b372a861dfd8a" RIUTemplate="41039" SequenceNumber="6" TemplateInstance="41039_T01" UDC="FT Treatment=1;">
+    <DataInPort Name="Input" Guid="aaf2eed1a-37e9-4a51-a943-0d849e4e84d8a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DL_2" SrcGuid="a94cbe8ce-b398-45b0-8e12-9dc1bdc5c496a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a1934514e-7075-4dad-8373-7aaaa2e0cab5a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_CMS_Validity" Guid="a4662617f-fc14-4e04-be72-cbfcaed968d9a" RIUTemplate="41067" SequenceNumber="7" TemplateInstance="41067_T01" UDC="Logic=2;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a42f5eccd-0ca0-4150-b3a8-f107aa361978a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Get_NORM_1_Validity.Output" SrcGuid="afcaa97bb-5d58-44f5-ace0-ec657efc5f72a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="af808e4b7-e8e2-48cc-ab02-e80ce1d3231ba" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Get_NORM_2_Validity.Output" SrcGuid="af4f555de-d957-451d-aaed-bfa6959b72c2a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="aa97eba48-7076-4837-a60b-11d65a7621e8a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Get_IBIT_1_Validity.Output" SrcGuid="a6fb5d7b8-e233-441f-9c17-deb1f932ec31a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a594a82a6-1cde-41b8-84ac-5144c2d30376a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Get_IBIT_2_Validity.Output" SrcGuid="a5abf3db8-97b9-4ba7-a31e-7f7c73fa4b56a" />
+    </DataInPort>
+    <DataInPort Name="Input_5" Guid="ab49878e0-c6e3-4460-86ac-a4641fd04acaa" DataFormatType="DIS" ParameterSize="1" RIULabel="e">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Get_DL_1_Validity.Output" SrcGuid="a5f5f3a54-7789-4ef9-936c-43c34a3fe389a" />
+    </DataInPort>
+    <DataInPort Name="Input_6" Guid="a21b0df18-1e0c-46d2-9473-7e5b85c7e6c8a" DataFormatType="DIS" ParameterSize="1" RIULabel="f">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Get_DL_2_Validity.Output" SrcGuid="a1934514e-7075-4dad-8373-7aaaa2e0cab5a" />
+    </DataInPort>
+    <DataInPort Name="Input_7" Guid="ae3afb819-eb4f-44dc-82ec-ed9285ba8778a" DataFormatType="DIS" ParameterSize="1" RIULabel="g">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ONE_NO" SrcGuid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" />
+    </DataInPort>
+    <DataInPort Name="Input_8" Guid="aac77395b-209c-40b4-bdac-a36390eac26ba" DataFormatType="DIS" ParameterSize="1" RIULabel="h">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ONE_NO" SrcGuid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a48da8d50-145f-49cb-a1e6-1007715799a5a" DataFormatType="DIS" ParameterSize="1" RIULabel="i" />
+  </TransFcn>
+  <TransFcn Name="CMS_Validity" Guid="a29e419e4-ac21-44e3-9ea6-1fa2dd3f991ba" RIUTemplate="41004" SequenceNumber="8" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="ab26c529b-1540-4155-bc8b-50f056313eb5a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Get_CMS_Validity.Output" SrcGuid="a48da8d50-145f-49cb-a1e6-1007715799a5a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="afb39ea51-c5eb-4cc4-b8d1-7f0ff761619ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Set_NORM_1_Validity" Guid="ae3049b1a-ef73-4c58-bb75-0f00c8402242a" RIUTemplate="41043" SequenceNumber="9" TemplateInstance="41043_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Data" Guid="adf73d01d-6cd8-4e0f-9389-fb601cc95abaa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.NORM_1" SrcGuid="a0250538f-e7a6-4ba5-94b6-125a01d632c7a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="aa158f003-d207-4b71-a7b4-db18aa958b34a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ONE_NO" SrcGuid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a62eef955-de60-45bf-b66a-7a9b3c30e005a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Set_NORM_2_Validity" Guid="afc6201f6-99d7-4b06-9503-f2253b4b4949a" RIUTemplate="41043" SequenceNumber="10" TemplateInstance="41043_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Data" Guid="a657644a3-3fd7-4c1c-a91f-b4836b27d74da" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.NORM_2" SrcGuid="a22b879a4-00bf-428e-b1d6-dd976b43e80fa" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="adbdb6e51-7d73-4f54-9d98-78e10b84a7e3a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ONE_NO" SrcGuid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ae07d48c6-f023-4c04-8b13-7d80f72299f2a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Set_IBIT_1_Validity" Guid="a722bcd04-300b-4d7d-85b6-338a1d3ab7cba" RIUTemplate="41043" SequenceNumber="11" TemplateInstance="41043_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Data" Guid="a94726adc-6978-464d-9c59-3317f9f97c7ba" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.IBIT_1" SrcGuid="aa6051758-e3eb-494a-9aae-01b52820996aa" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="adedaef5b-0746-44ba-a853-e1cd40a845fca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ONE_NO" SrcGuid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a487c1d6f-0ac6-4e95-847d-7cd0e9e42dc5a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Set_IBIT_2_Validity" Guid="a5913b24d-709f-43b3-93a1-be6b35447269a" RIUTemplate="41043" SequenceNumber="12" TemplateInstance="41043_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Data" Guid="a3cb11bf6-93e1-4d03-817e-6ab95eeb4f6fa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.IBIT_2" SrcGuid="a10897333-b22f-446d-9b00-f3791ce3b01ca" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="a8dc9a5b9-f024-4f88-ab30-8f0ff6bc0061a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ONE_NO" SrcGuid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ab09a93a8-abad-4b86-9f71-8ea99023fd20a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Set_DL_1_Validity" Guid="a0aa1f43b-7da5-498c-a313-2aa76e24919da" RIUTemplate="41043" SequenceNumber="13" TemplateInstance="41043_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Data" Guid="a93644d42-b6c8-4e71-a612-17a2880ef344a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DL_1" SrcGuid="af840c722-557f-4ddb-82ab-bcca7cd4118ca" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="af836f9a4-2f55-473d-a982-2b91c9f016b6a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ONE_NO" SrcGuid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="af632a5f9-560d-4332-bddc-23f89910cd8ba" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Set_DL_2_Validity" Guid="a658a3ef2-904c-42ef-a2cf-1a9594b34550a" RIUTemplate="41043" SequenceNumber="14" TemplateInstance="41043_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Data" Guid="a2af675dd-aec8-4760-879a-c50cb4ae13dda" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DL_2" SrcGuid="a94cbe8ce-b398-45b0-8e12-9dc1bdc5c496a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="ae4876241-873e-4ae7-9329-ea703e662925a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ONE_NO" SrcGuid="a5353a25a-8fed-4bd7-bd22-dd8ebbab8cb1a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aa5189209-2820-4bde-8d5e-53761688a24da" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Compare_IBIT" Guid="a18ddd44f-8fbc-472c-a0d0-8cfbaa394c48a" RIUTemplate="41065" SequenceNumber="15" TemplateInstance="41065_T01" UDC="Hold Time=0;Acknowledge Time=0;Logic=2;">
+    <DataInPort Name="Input_1" Guid="a0f763ac7-e3f9-4557-a073-b35d9f425355a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_IBIT_1_Validity.Output" SrcGuid="a487c1d6f-0ac6-4e95-847d-7cd0e9e42dc5a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a44fe7c19-8b71-40ff-84bc-3228089b2b3fa" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_IBIT_2_Validity.Output" SrcGuid="ab09a93a8-abad-4b86-9f71-8ea99023fd20a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a7d96fd5c-023c-4db6-a3d2-734ea61f3a7aa" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Compare_NORM" Guid="a4bde0f09-f44a-43e4-bfc7-41334b375d43a" RIUTemplate="41065" SequenceNumber="16" TemplateInstance="41065_T01" UDC="Hold Time=0;Acknowledge Time=0;Logic=2;">
+    <DataInPort Name="Input_1" Guid="afebc33fd-9d5c-4439-bba6-a5a5f81843aba" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_NORM_1_Validity.Output" SrcGuid="a62eef955-de60-45bf-b66a-7a9b3c30e005a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a6b9de14f-c867-4726-8c43-3440e1520771a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_NORM_2_Validity.Output" SrcGuid="ae07d48c6-f023-4c04-8b13-7d80f72299f2a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="af322ff3e-fe15-45a5-915b-0d1b18f8a0d6a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Compare_DL" Guid="add98318c-cf21-4329-95fd-a704734dd2c3a" RIUTemplate="41065" SequenceNumber="17" TemplateInstance="41065_T01" UDC="Hold Time=0;Acknowledge Time=0;Logic=2;">
+    <DataInPort Name="Input_1" Guid="a04cf3ae9-3bb5-44f3-98d0-8a5955b3c738a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_DL_1_Validity.Output" SrcGuid="af632a5f9-560d-4332-bddc-23f89910cd8ba" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a1a28d45b-d160-461e-8000-c243e5e1e14ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_DL_2_Validity.Output" SrcGuid="aa5189209-2820-4bde-8d5e-53761688a24da" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a8e9f6a47-6652-4498-98da-09f0c0f40259a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="IBIT_FC" Guid="a72dbfbdf-7776-4ba9-b7ce-2af2d2b4a207a" RIUTemplate="41000" SequenceNumber="18" TemplateInstance="41000_T01" UDC="Hold time=0;Acknowledge time=0;Logic criteria=0x0006h;">
+    <DataInPort Name="Input_1" Guid="a5eca1baf-05f4-4303-ab63-d96e474c8703a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_IBIT_1_Validity.Output" SrcGuid="a487c1d6f-0ac6-4e95-847d-7cd0e9e42dc5a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="af8e3f38a-d400-4156-8f55-84160a89c9eda" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_IBIT_2_Validity.Output" SrcGuid="ab09a93a8-abad-4b86-9f71-8ea99023fd20a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="aad81e5b8-e870-4178-84fe-90b54394c01aa" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="ac61ce843-7c1a-455b-be02-8f55dbcf198fa" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a9fd341c8-e6bc-4d23-9d84-8e054ea103a3a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="NORM_FC" Guid="a18217620-fd1e-4828-8987-39d79c0ce88aa" RIUTemplate="41000" SequenceNumber="19" TemplateInstance="41000_T01" UDC="Hold time=0;Acknowledge time=0;Logic criteria=0x0006h;">
+    <DataInPort Name="Input_1" Guid="a2192b0c5-9999-493c-b226-56b0e6682d88a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_NORM_1_Validity.Output" SrcGuid="a62eef955-de60-45bf-b66a-7a9b3c30e005a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a64501531-6036-4879-8ba0-50de39e6cb7ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_NORM_2_Validity.Output" SrcGuid="ae07d48c6-f023-4c04-8b13-7d80f72299f2a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="ad3cd520b-ac86-4450-a581-83070740791ca" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a9296415a-077c-4a4d-8c87-95eca10e2138a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ab381c6b5-55fa-421b-b4cd-6688658f74a4a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="DL_FC" Guid="ae97c208b-e688-403b-aa55-30f191309fb0a" RIUTemplate="41000" SequenceNumber="20" TemplateInstance="41000_T01" UDC="Hold time=0;Acknowledge time=0;Logic criteria=0x0006h;">
+    <DataInPort Name="Input_1" Guid="ad6a1d45e-15a5-4b55-a13f-fb1f2c8bc9eaa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_DL_1_Validity.Output" SrcGuid="af632a5f9-560d-4332-bddc-23f89910cd8ba" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a4da0586f-6ff1-49d9-8659-a6394a382195a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Set_DL_2_Validity.Output" SrcGuid="aa5189209-2820-4bde-8d5e-53761688a24da" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a7a8b0efe-8185-4771-8dc2-ad7b540be263a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a8effe8c8-b929-462d-9290-46a31b701fefa" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ad8ebdd8b-22db-4a90-9da6-3b6d317bcb0aa" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="Combination_FC" Guid="adb6211e8-bcd0-44b3-be92-a9a9bd81a9f7a" RIUTemplate="41000" SequenceNumber="21" TemplateInstance="41000_T01" UDC="Hold time=0;Acknowledge time=0;Logic criteria=0x00E9h;">
+    <DataInPort Name="Input_1" Guid="a6d649c82-4d8a-43c2-9b1d-761abc0d1c5fa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Compare_DL.Output" SrcGuid="a8e9f6a47-6652-4498-98da-09f0c0f40259a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="aa17cd96d-b145-42a6-a3a8-5fae3d7d4ee0a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Compare_IBIT.Output" SrcGuid="a7d96fd5c-023c-4db6-a3d2-734ea61f3a7aa" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a2532d828-923a-4ac3-b732-01e1e4c7f0fba" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Compare_NORM.Output" SrcGuid="af322ff3e-fe15-45a5-915b-0d1b18f8a0d6a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a6601eae7-7dd6-40ae-9c36-89ac7c06b516a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a0e065571-ba94-413e-9269-48e921ca8281a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="Switch_Fault_OR_1" Guid="a598924a9-25b9-43ae-82d2-ff27fdcca545a" RIUTemplate="41000" SequenceNumber="22" TemplateInstance="41000_T01" UDC="Hold time=0;Acknowledge time=0;Logic criteria=0xFFFEh;">
+    <DataInPort Name="Input_1" Guid="a5202fd1b-1ec6-4483-927c-b12723315a74a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Combination_FC.Output" SrcGuid="a0e065571-ba94-413e-9269-48e921ca8281a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a37bc473b-af5c-4fa7-8bff-ad189cfa3d73a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.NORM_FC.Output" SrcGuid="ab381c6b5-55fa-421b-b4cd-6688658f74a4a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a99184bb8-6660-4dae-b8d1-8198fc0f1b5ba" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.IBIT_FC.Output" SrcGuid="a9fd341c8-e6bc-4d23-9d84-8e054ea103a3a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="aff85f1f3-3597-434f-8dc0-10c551b36773a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DL_FC.Output" SrcGuid="ad8ebdd8b-22db-4a90-9da6-3b6d317bcb0aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a7f30c260-09ab-40fe-acc2-f2f8d73de44fa" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="Switch_Fault_OR_2" Guid="a11164090-c086-46cd-ac8b-33b2024eb8c3a" RIUTemplate="41065" SequenceNumber="23" TemplateInstance="41065_T01" UDC="Hold Time=0;Acknowledge Time=0;Logic=1;">
+    <DataInPort Name="Input_1" Guid="a6ddd130d-16c1-4668-887b-196a1ed65d47a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Switch_Fault_OR_1.Output" SrcGuid="a7f30c260-09ab-40fe-acc2-f2f8d73de44fa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a7c166911-b25b-48e8-b4ed-f88ebc1bba16a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.CMS_Validity.Output" SrcGuid="afb39ea51-c5eb-4cc4-b8d1-7f0ff761619ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a8c969c2b-d3e0-4e90-9d63-bc3e096dc333a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="RDIU_Maint_Switch_IBIT_Consolidation" Guid="a6033fbe9-371f-4a05-9dad-9cb40f64c394a" RIUTemplate="41000" SequenceNumber="24" TemplateInstance="41000_T01" UDC="Hold time=0;Acknowledge time=0;Logic criteria=0x0002h;">
+    <DataInPort Name="Input_1" Guid="ac9688872-6f76-43e3-9f33-03b48793ddfca" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Compare_IBIT.Output" SrcGuid="a7d96fd5c-023c-4db6-a3d2-734ea61f3a7aa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a78a0f932-6641-4ff3-9a99-9aa5535ba45fa" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Switch_Fault_OR_2.Output" SrcGuid="a8c969c2b-d3e0-4e90-9d63-bc3e096dc333a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a2ba899e2-434d-4c55-9a9e-1fefa4f2fb84a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="afb90aeb8-d8c6-4080-9fc6-3c658d76f9ada" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aa7e6ce11-b437-4f3f-8e11-9f800c8e6026a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="RDIU_Maint_Switch_DL_Consolidation" Guid="adc4dca4b-bf01-474b-8629-d1c60efc3894a" RIUTemplate="41000" SequenceNumber="25" TemplateInstance="41000_T01" UDC="Hold time=0;Acknowledge time=0;Logic criteria=0x0002h;">
+    <DataInPort Name="Input_1" Guid="a0ff235a7-83a6-49cf-b2c5-b7d0e4c13749a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Compare_DL.Output" SrcGuid="a8e9f6a47-6652-4498-98da-09f0c0f40259a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a7f9c9435-9c60-4b00-9f31-1eba2ec6e2fea" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.Switch_Fault_OR_2.Output" SrcGuid="a8c969c2b-d3e0-4e90-9d63-bc3e096dc333a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a0f8821f9-2de9-449c-a7b4-d222df5efe13a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="aafecd202-8242-42d6-bf5e-2a7a59a2aee8a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS028_RDIU_14_MAINTENANCE_SWITCH_SERVICE.DIS1_ZERO_NO" SrcGuid="a81aa4320-dcbd-4319-b3bb-679d4b118b2ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a9261aa0f-faf4-4d59-a93b-531b7c3acb15a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+</EmbFcn>

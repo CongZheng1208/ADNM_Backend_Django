@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponent Name="OMSCockpitDisplayApp" Guid="a1ca6c917-083e-47de-b5a4-3bf50c588dbca" NameDef="OMSCockpitDisplayAppClass" GuidDef="a0D2E8E0D-2F58-42c3-B9A6-2B92DEF57616a" XsdVersion="8.8" Hardware="CCR_LEFT.GPM_L5" IpAddress="10.42.44.83" TotalTime="5">
+  <A653QueuingPort Name="IP_QP_OMS_A661_BLOCK" Guid="aad240ff7-0c91-4dc1-9590-a0df9e49edcba" NameDef="OMSCockpitDisplayAppClass.IP_QP_OMS_A661_BLOCK" GuidDef="afd6fc609-8694-42d9-acc2-baf0e8c14324a" PathName="VLPath0">
+    <RP Name="OMS_A661_BLOCK" Guid="adfea4536-0cdd-41d1-be06-24dfc693e187a" NameDef="OMSCockpitDisplayAppClass.OMS_A661_BLOCK" GuidDef="a2f19391f-67cd-40f1-a01d-696fc1a01e08a">
+      <Pub_Ref SrcName="HF_IDUCENTER.MSG_HDD_OMS_A661_BLOCK.DS1.OMS_A661_BLOCK" SrcGuid="ae30bd9cd-4542-49d3-a750-39c12a3068e7a" />
+    </RP>
+    <Dataflow_Ref SrcName="HF_IDUCENTER.OP_QP_OMS_A661_BLOCK" SrcGuid="a67ddf7a1-d44c-406b-9f70-61549c4f048ea" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_OMS_A661_BLOCK" Guid="a08cb95f7-ce80-4d06-beff-d3edbde0feb5a" NameDef="OMSCockpitDisplayAppClass.OP_QP_OMS_A661_BLOCK" GuidDef="ace229605-5fbb-483c-b060-2d55a2e70f47a">
+    <A664Message Name="MSG_HDD_DU5_A661_BLOCK" Guid="a3b1e397d-f886-4429-aa98-d847255c1577a" NameDef="OMSCockpitDisplayAppClass.MSG_HDD_DU5_A661_BLOCK" GuidDef="a65f5ff26-1307-4b50-ae9b-a2d6247f6608a" SubVLID="0" VLID="1041">
+      <DS Name="DS1" Guid="ad0127de1-7244-4b7c-9b6f-7fe0e667b46aa" NameDef="OMSCockpitDisplayAppClass.MSG_HDD_DU5_A661_BLOCK.DS1" GuidDef="a7c1a375a-9568-44d5-9801-47bc00cb446da">
+        <DP Name="MSG_OMS_HDD_DU5_A661_BLOCK" Guid="a45bb0cc7-60ee-453f-829e-05085170d531a" NameDef="OMSCockpitDisplayAppClass.MSG_HDD_DU5_A661_BLOCK.DS1.MSG_OMS_HDD_DU5_A661_BLOCK" GuidDef="a2da43c5c-0a21-41c7-aa62-64c285fc3b1aa" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_CDA_Status_AHMU" Guid="a2b2ed796-9364-42ac-ab26-a43952755663a" NameDef="OMSCockpitDisplayAppClass.A653_OUT_CDA_Status_AHMU" GuidDef="a449438c1-ebb2-41d5-9a09-cad2373048cca">
+    <A664Message Name="CDA_Status_to_AHMU" Guid="ac8d570f9-ff81-4508-b020-29ac238b8fa5a" NameDef="OMSCockpitDisplayAppClass.CDA_Status_to_AHMU" GuidDef="ab1f0b15f-f53d-478a-a20e-ab83d0ffce6ca" SubVLID="0" VLID="1042">
+      <DS Name="DS_1" Guid="aa5ed2c43-5ce2-4037-84c3-23397d5b9278a" NameDef="OMSCockpitDisplayAppClass.CDA_Status_to_AHMU.DS_1" GuidDef="a50a3168b-6101-471d-a01e-130be003f381a">
+        <DP Name="CDA_Status_message" Guid="a2004eda5-1cc1-4139-aabc-0851052ed53ba" NameDef="OMSCockpitDisplayAppClass.CDA_Status_to_AHMU.DS_1.CDA_Status_message" GuidDef="a72eb2786-abce-4642-856c-a6124744c04ba" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_AHMU_Status_CDA" Guid="af690737a-7a82-4cf4-acbe-710da8cc5c3fa" NameDef="OMSCockpitDisplayAppClass.A653_IN_AHMU_Status_CDA" GuidDef="adea89a44-5e41-4b19-b0c3-e2e3500cf1b6a" PathName="VLPath19">
+    <RP Name="AHMU_Status_To_CDA" Guid="a440613a4-64ef-4fd4-af6a-4989b06ca3cba" NameDef="OMSCockpitDisplayAppClass.AHMU_Status_To_CDA" GuidDef="af4531513-cf87-4d33-b24c-60087be5af0ba">
+      <Pub_Ref SrcName="HF_AHMUINSTANCE.AHMU_Status_to_CDA.DS_1.AHMU_Status_message" SrcGuid="ab4cb0e6c-fd20-45bc-a97f-3eb1f17c9d09a" />
+    </RP>
+    <Dataflow_Ref SrcName="HF_AHMUINSTANCE.poA653_OUT_AHMU_Status_CDA" SrcGuid="aea79b89d-dd75-4b96-94ba-31476a791296a" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_OMS_TFTP_SESSION_CDA" Guid="aeedfd269-b89f-4ad8-acf0-f4fbe03aa421a" NameDef="OMSCockpitDisplayAppClass.A653_IN_OMS_TFTP_SESSION_CDA" GuidDef="abbb59d9e-73b4-4eb9-be87-a1a06aeb03f3a" PathName="VLPath0">
+    <RP Name="TFTP_Server_Session_IN_CDA" Guid="a9b494891-bd51-406d-b44e-ccdeb3e05ab3a" NameDef="OMSCockpitDisplayAppClass.TFTP_Server_Session_IN_CDA" GuidDef="abbdfa1d6-9a82-45b5-9aee-b98cfbb85d9ba">
+      <Pub_Ref SrcName="HF_AHMUINSTANCE.TFTP_Session_Tx_Msg_CDA.DS1.TFTP_Session_CDA" SrcGuid="abb8957e0-3043-49ce-9c46-7121d8eaf7a9a" />
+    </RP>
+    <Ep_Ref SrcName="OMSCockpitDisplayApp.A653_OUT_TFTP_SESSION_OMS_CDA" SrcGuid="a1e762368-e191-4fb9-8c70-66b05d3a85ffa" />
+    <Dataflow_Ref SrcName="HF_AHMUINSTANCE.poTFTP_Session_CDA" SrcGuid="aa2b12948-9e6c-4544-a6fd-be05eab7ef08a" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_TFTP_SESSION_OMS_CDA" Guid="a1e762368-e191-4fb9-8c70-66b05d3a85ffa" NameDef="OMSCockpitDisplayAppClass.A653_OUT_TFTP_SESSION_OMS_CDA" GuidDef="a73b3f0dc-83c0-40f0-95c5-5cc3b73059f3a">
+    <A664Message Name="MSG_TFTP_Client_Session_Out_CDA" Guid="abbf6626a-9441-4862-8bd8-a5eaceae7e89a" NameDef="OMSCockpitDisplayAppClass.MSG_TFTP_Client_Session_Out_CDA" GuidDef="a12499a36-6f7b-4a15-b6ac-aa5822cb7b03a" SubVLID="0" VLID="1081">
+      <DS Name="DS_TFTP_Client" Guid="a686d4ab6-d176-4b8e-8d05-f949c8dae27aa" NameDef="OMSCockpitDisplayAppClass.MSG_TFTP_Client_Session_Out_CDA.DS_TFTP_Client" GuidDef="a5e09f4a4-fd95-42dd-b386-0952c79968e7a">
+        <DP Name="TFTP_Client_Session_OUT_CDA" Guid="ad0dfa3c2-71e5-4efd-b879-7e8c79543e78a" NameDef="OMSCockpitDisplayAppClass.MSG_TFTP_Client_Session_Out_CDA.DS_TFTP_Client.TFTP_Client_Session_OUT_CDA" GuidDef="ab6ad4ec6-8a3d-424c-8fc8-0993746e103ba" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_OMS_A661_BLOCK_LIB" Guid="a42aa5bbe-d2b7-4e11-8c9e-3d5c1a80e3fea" NameDef="OMSCockpitDisplayAppClass.IP_QP_OMS_A661_BLOCK_LIB" GuidDef="a9fa1b0d1-51ed-49f5-bef6-e15e1711f0a7a" PathName="VLPath0">
+    <RP Name="OMS_A661_BLOCK_LIB" Guid="a38bfe0cd-c99f-4850-bca6-2cfc594fa700a" NameDef="OMSCockpitDisplayAppClass.OMS_A661_BLOCK_LIB" GuidDef="a8939ec1a-650b-48b6-aea8-816df4dfdcaba">
+      <Pub_Ref SrcName="HF_IDULEFTINBOARD.MSG_HDD_OMS_A661_BLOCK.DS1.OMS_A661_BLOCK" SrcGuid="ac98c9bc8-f824-41d4-8f1c-b92a0fcce97ea" />
+    </RP>
+    <Dataflow_Ref SrcName="HF_IDULEFTINBOARD.OP_QP_OMS_A661_BLOCK" SrcGuid="a4a20c11f-0910-454b-b6de-02754581d52fa" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_OMS_A661_BLOCK_LIB" Guid="ac753e2d1-6862-4e04-bfaf-ab627646cfc4a" NameDef="OMSCockpitDisplayAppClass.OP_QP_OMS_A661_BLOCK_LIB" GuidDef="a7b15da1f-d2d2-424b-a885-0367d2da70eba">
+    <A664Message Name="MSG_A661_BLOCK_LIB" Guid="a15dd6fa8-1380-440e-9f6f-2660f06fdf2aa" NameDef="OMSCockpitDisplayAppClass.MSG_A661_BLOCK_LIB" GuidDef="ac5d97eb6-5b91-4bae-a5fb-340d5940edd6a" SubVLID="0" VLID="1067">
+      <DS Name="DS1" Guid="a5172d6ea-905d-46ba-a34a-b443c6123dd2a" NameDef="OMSCockpitDisplayAppClass.MSG_A661_BLOCK_LIB.DS1" GuidDef="a13b4cd6f-f32b-420f-9492-6b586e25d88da">
+        <DP Name="MSG_OMS_A661_BLOCK_LIB" Guid="a4dd802fa-7e97-4734-b9b9-b88b955c147ca" NameDef="OMSCockpitDisplayAppClass.MSG_A661_BLOCK_LIB.DS1.MSG_OMS_A661_BLOCK_LIB" GuidDef="acacdcd4b-7ae5-444a-876a-ed97a04effada" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_OMS_A661_BLOCK_RIB" Guid="a0e919e02-4d9f-47d7-850e-4fef0bc7cb64a" NameDef="OMSCockpitDisplayAppClass.IP_QP_OMS_A661_BLOCK_RIB" GuidDef="a9000f10f-1704-41c5-ad8d-870922774a31a" PathName="VLPath0">
+    <RP Name="OMS_A661_BLOCK_RIB" Guid="a1dae3b2b-70d9-44c8-a38e-2031901f3f5ba" NameDef="OMSCockpitDisplayAppClass.OMS_A661_BLOCK_RIB" GuidDef="a3922fa73-8fa2-44f3-b716-35655c70ae6ca">
+      <Pub_Ref SrcName="HF_IDURIGHTINBOARD.MSG_HDD_OMS_A661_BLOCK.DS1.OMS_A661_BLOCK" SrcGuid="a974d55cd-1500-4ae2-89d2-8e264966d412a" />
+    </RP>
+    <Dataflow_Ref SrcName="HF_IDURIGHTINBOARD.OP_QP_OMS_A661_BLOCK" SrcGuid="adedc3374-2110-4374-aa6b-a3356d404ef3a" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_OMS_A661_BLOCK_RIB" Guid="a3bc70d6c-9f2b-441a-a308-2dc29695cec4a" NameDef="OMSCockpitDisplayAppClass.OP_QP_OMS_A661_BLOCK_RIB" GuidDef="a8da9221d-d785-4824-a371-4167259f0afda">
+    <A664Message Name="MSG_A661_BLOCK_RIB" Guid="a5e0d4db6-0af0-4b57-b3b7-dd59de869c8da" NameDef="OMSCockpitDisplayAppClass.MSG_A661_BLOCK_RIB" GuidDef="a8299debc-9099-4099-acd2-2a2436273d1aa" SubVLID="0" VLID="1066">
+      <DS Name="DS1" Guid="a9614440d-0857-45a6-89c0-8cd00dadf5eda" NameDef="OMSCockpitDisplayAppClass.MSG_A661_BLOCK_RIB.DS1" GuidDef="ac4b283bd-4bc1-4383-8278-d6ffd124418ca">
+        <DP Name="MSG_OMS_A661_BLOCK_RIB" Guid="a5c70206f-56e2-4a55-b5f3-eb69b8b658f0a" NameDef="OMSCockpitDisplayAppClass.MSG_A661_BLOCK_RIB.DS1.MSG_OMS_A661_BLOCK_RIB" GuidDef="aa42e3761-7b1c-4d5f-8add-0f09c04b1496a" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_TFTP_SESSION_2" Guid="a9c64fe08-0072-4903-bd11-f864149ef9dea" NameDef="OMSCockpitDisplayAppClass.A653_IN_TFTP_SESSION_2" GuidDef="aca84f163-003c-49cc-a9e2-ea12f3d4b24ca" PathName="VLPath0">
+    <RP Name="TFTP_Server_Session_IN_CDA_2" Guid="a174d3e35-559a-4064-b035-656853197fbfa" NameDef="OMSCockpitDisplayAppClass.TFTP_Server_Session_IN_CDA_2" GuidDef="a3e32d8f0-ff2e-4882-8736-d8828b44cd37a">
+      <Pub_Ref SrcName="HF_AHMUINSTANCE.TFTP_Session_Tx_Msg_CDA_2.DS1.TFTP_Session_CDA_2" SrcGuid="a334752ae-9258-41ff-95cb-1ab5ea396a20a" />
+    </RP>
+    <Ep_Ref SrcName="OMSCockpitDisplayApp.A653_OUT_TFTP_SESSION_2" SrcGuid="af0ae87aa-16ad-4dfc-84e3-0b9b80b0bf8ea" />
+    <Dataflow_Ref SrcName="HF_AHMUINSTANCE.poTFTP_Session_CDA_2" SrcGuid="a5887ea0f-5bdc-4a3a-b862-25668ee768f5a" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_TFTP_SESSION_2" Guid="af0ae87aa-16ad-4dfc-84e3-0b9b80b0bf8ea" NameDef="OMSCockpitDisplayAppClass.A653_OUT_TFTP_SESSION_2" GuidDef="a6164a360-13a8-4ddb-bb90-6fff32b6785da">
+    <A664Message Name="MSG_TFTP_Client_Session_Out_CDA_2" Guid="a7a985df9-8808-44fe-9ce5-f1c458961df1a" NameDef="OMSCockpitDisplayAppClass.MSG_TFTP_Client_Session_Out_CDA_2" GuidDef="a654f3b06-f145-42cb-8dd8-6de1d1e3f2b9a" SubVLID="0" VLID="1082">
+      <DS Name="DS1" Guid="a0a5f9289-a0b2-4753-ba1b-1d0ba0735352a" NameDef="OMSCockpitDisplayAppClass.MSG_TFTP_Client_Session_Out_CDA_2.DS1" GuidDef="ae2f1e625-3607-41fd-8f73-7f605c920d47a">
+        <DP Name="TFTP_Client_Session_OUT_CDA_2" Guid="ae58abac1-0ba3-40c2-9685-0b7f6522573da" NameDef="OMSCockpitDisplayAppClass.MSG_TFTP_Client_Session_Out_CDA_2.DS1.TFTP_Client_Session_OUT_CDA_2" GuidDef="af680fb14-20c9-40f1-bfcf-e1f9beb9e660a" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+</A653ApplicationComponent>

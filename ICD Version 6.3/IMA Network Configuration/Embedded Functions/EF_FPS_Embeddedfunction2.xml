@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_FPS_Embeddedfunction2" Guid="a025a2d2d-9d17-46c8-8072-0d54484048b1a" XsdVersion="8.8" ChangeAuthority="UnknownOwner" Hardware="RDIU_15" UpdatePeriod="80">
+  <DesignConstant Name="DIS1_ZERO_NO" Guid="a872c4c79-439e-4fbf-b018-741aed83bebda" DataFormatType="DIS" ParameterSize="1" />
+  <DataInPort Name="IHDC_B1_272_25" Guid="ad120d09d-02d3-43e4-a88d-f4493260b5cca" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="HF_IHDC.po429_TxA_Msg.L272_Overheat_Detection_Failures.APU_DISCHARGE_UNATTENDED" SrcGuid="ab2e6359a-200e-4075-b4c6-8218769e173fa" />
+  </DataInPort>
+  <DataOutPort Name="APU_DISCHARGE_UNATTENDED_B1" Guid="a84aec9c5-cdb8-40f1-bd17-33a8a774f910a" DataFormatType="COD" ParameterSize="8">
+    <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.INSTANCE_2.Output" SrcGuid="a7401335d-a998-496c-be2d-d81d89baa017a" />
+  </DataOutPort>
+  <TransFcn Name="INSTANCE_1" Guid="ad37c16ee-6ba4-44f3-bfd8-d5ec294f1c3aa" RIUTemplate="41004" SequenceNumber="1" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a12cfd94e-3d0a-4d50-9c0e-0f6271788699a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.IHDC_B1_272_25" SrcGuid="ad120d09d-02d3-43e4-a88d-f4493260b5cca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="afa30f6f6-6d15-4e78-af81-26cdc08b7954a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_2" Guid="ad34bf44f-0ca7-4284-bc60-e1f5898421fea" RIUTemplate="41051" SequenceNumber="2" TemplateInstance="41051_T01">
+    <DataInPort Name="Input_1" Guid="aad45ddd5-9110-4104-ba61-2ffb97fdb04ba" DataFormatType="DIS" ParameterSize="1" RIULabel="a01">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.INSTANCE_1.Output" SrcGuid="afa30f6f6-6d15-4e78-af81-26cdc08b7954a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="aa2b2a255-5814-46a3-ad18-24990a29e946a" DataFormatType="DIS" ParameterSize="1" RIULabel="a02">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.IHDC_B1_272_25" SrcGuid="ad120d09d-02d3-43e4-a88d-f4493260b5cca" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="ac9f5dd72-f9d1-4b6f-81b6-8540061c03bba" DataFormatType="DIS" ParameterSize="1" RIULabel="a03">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.INSTANCE_1.Output" SrcGuid="afa30f6f6-6d15-4e78-af81-26cdc08b7954a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="ac5176d8d-5718-49d9-b11d-6bf5b5223be2a" DataFormatType="DIS" ParameterSize="1" RIULabel="a04">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.IHDC_B1_272_25" SrcGuid="ad120d09d-02d3-43e4-a88d-f4493260b5cca" />
+    </DataInPort>
+    <DataInPort Name="Input_5" Guid="ad0974471-1bf1-4725-8bd4-bab4000400c7a" DataFormatType="DIS" ParameterSize="1" RIULabel="a05">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.DIS1_ZERO_NO" SrcGuid="a872c4c79-439e-4fbf-b018-741aed83bebda" />
+    </DataInPort>
+    <DataInPort Name="Input_6" Guid="a05580e34-c6bb-4786-8e06-65273faee554a" DataFormatType="DIS" ParameterSize="1" RIULabel="a06">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.DIS1_ZERO_NO" SrcGuid="a872c4c79-439e-4fbf-b018-741aed83bebda" />
+    </DataInPort>
+    <DataInPort Name="Input_7" Guid="a1e1bb210-eb93-4a43-ace9-37e3f0a5088ea" DataFormatType="DIS" ParameterSize="1" RIULabel="a07">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.DIS1_ZERO_NO" SrcGuid="a872c4c79-439e-4fbf-b018-741aed83bebda" />
+    </DataInPort>
+    <DataInPort Name="Input_8" Guid="a0cd6178b-dc44-44cc-b07f-618d42f436bda" DataFormatType="DIS" ParameterSize="1" RIULabel="a08">
+      <Trans_Ref SrcName="EF_FPS_Embeddedfunction2.DIS1_ZERO_NO" SrcGuid="a872c4c79-439e-4fbf-b018-741aed83bebda" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a7401335d-a998-496c-be2d-d81d89baa017a" DataFormatType="COD" ParameterSize="8" RIULabel="b" />
+  </TransFcn>
+</EmbFcn>

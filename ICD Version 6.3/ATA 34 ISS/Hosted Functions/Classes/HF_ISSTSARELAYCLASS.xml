@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<HostedFunctionClass Name="HF_ISSTSARELAYCLASS" Guid="a60b03e3a-657a-4eaf-a33a-ec99fa33cdf1a" XsdVersion="8.8" ATA="3446xx">
+  <AnalogPort Name="poDISC_TSA_RELAY" Guid="a3656aec4-087d-4b04-8e3e-df9208a74ceba" Direction="Source" RefreshPeriod="200" RIUTemplate="40022" UDC="Confirmation period=1;Status inversion=1">
+    <AnalogDiscreteParameter Name="TSARelay_Indicator" Guid="a4085e937-ceb9-4762-9b89-518eade58cf8a" HighState="ISS-D active(OPEN)" LowState="ISS active(GROUND)" PublishedLatency="62.5">
+      <DP Name="Status" Guid="a27fa260f-f28b-40ec-a07d-8ceb21631e94a" BitOffsetWithinDS="0" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+    </AnalogDiscreteParameter>
+  </AnalogPort>
+  <AnalogPort Name="piDISC_TSA_RLY_Control" Guid="a71143964-7d3e-4c39-a241-4a412fd48719a" Direction="Destination" RIUTemplate="40012" SamplePeriod="1000" UDC="Command inversion=1">
+    <RP Name="DISC_TSA_RLY_Control" Guid="a2c684eee-741d-4e0e-8220-f0eeebafc844a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="350" />
+  </AnalogPort>
+</HostedFunctionClass>

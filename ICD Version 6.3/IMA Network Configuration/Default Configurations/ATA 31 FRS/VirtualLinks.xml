@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<VirtualLinks XsdVersion="8.8">
+  <VirtualLink Name="VL00124" Guid="a5ed918c5-9dc9-4512-9ecd-48fbf7f20a7ba" AesJitter="0.2016" BAG="2.5" BAGLimit="2.5" EdeEnable="False" EdeSubscriberIndex="84" ID="124" MaxFrameSize="1083" MaxMessagePeriod="25" MinFrameSize="84" MTU="1063" Networks="Both" Priority="Low" TTO="0" TTP="0">
+    <ComPortRx Name="HF_AHMUINSTANCE$piDL_Session_1H_Rx1_Port_FwdEAFRRxUni" Guid="aa223f806-d48e-4fb0-9695-9ae3b46b4fc7a" BufferSize="264" ID="67630" Mode="QUEUING" Network="A" UdpDstId="63166">
+      <Port_Ref Name="HF_AHMUINSTANCE.piDL_Session_1H_Rx1_Port_FwdEAFR" Guid="a613a8f33-1d9c-4b5a-9338-0ab57f600852a" />
+      <TxPort_Ref Name="VL00124.TX_PAYLOAD_MSG_615ATx" Guid="a1be34f9e-5df1-476e-be60-3b4f0fb57767a" />
+    </ComPortRx>
+    <ComPortRx Name="HF_AHMUINSTANCE$piDL_Session_1H_WKS_Port_FwdEAFRRxUni" Guid="a8aedb102-3d74-44f6-b47c-758d1bb69b93a" BufferSize="288" ID="67633" Mode="QUEUING" Network="A" UdpDstId="59">
+      <Port_Ref Name="HF_AHMUINSTANCE.piDL_Session_1H_WKS_Port_FwdEAFR" Guid="a46d24a14-6e83-42e3-885a-c357faa32386a" />
+      <TxPort_Ref Name="VL00124.TX_PAYLOAD_MSG_615ATx" Guid="a1be34f9e-5df1-476e-be60-3b4f0fb57767a" />
+      <TxPort_Ref Name="VL00124.TX_STATUS_MSG_615ATx" Guid="a23e6e41a-8e07-4b36-acb7-80d086750244a" />
+    </ComPortRx>
+    <ComPortRx Name="HF_AHMUINSTANCE$piDL_Status_1H_Rx2_Port_FwdEAFRRxUni" Guid="ab81b82e9-c63a-49c8-a86e-da411fb765aea" BufferSize="8184" ID="67640" Mode="QUEUING" Network="A" UdpDstId="63165">
+      <Port_Ref Name="HF_AHMUINSTANCE.piDL_Status_1H_Rx2_Port_FwdEAFR" Guid="aab1635b0-5ed6-4123-8e0b-18a4a7546ab1a" />
+      <TxPort_Ref Name="VL00124.TX_STATUS_MSG_615ATx" Guid="a23e6e41a-8e07-4b36-acb7-80d086750244a" />
+    </ComPortRx>
+    <ComPortTx Name="TX_PAYLOAD_MSG_615ATx" Guid="a1be34f9e-5df1-476e-be60-3b4f0fb57767a" ID="68126" IPDestAddrFormat="UNICAST" PortType="SAP_UDP" SubVLID="2" UdpSrcId="60955">
+      <Port_Ref Name="HF_FWDEAFR.HFQ_OOMS_DATALOAD_TX_1" Guid="a7cbed656-8b9c-4b78-828b-9675c8b40336a" />
+    </ComPortTx>
+    <ComPortTx Name="TX_STATUS_MSG_615ATx" Guid="a23e6e41a-8e07-4b36-acb7-80d086750244a" ID="68128" IPDestAddrFormat="UNICAST" PortType="SAP_UDP" SubVLID="0" UdpSrcId="60953">
+      <Port_Ref Name="HF_FWDEAFR.HFQ_OOMS_DATALOAD_TX_2" Guid="a8da6bf7b-5341-4ae8-9442-ab36f3e69f18a" />
+    </ComPortTx>
+    <SubVL Name="SubVL0" Guid="a015d22fe-2254-4330-bb79-0496b7f8a49fa" BufferSize="32800" MaxMsgSize="8196" SubVLID="0" />
+    <SubVL Name="SubVL2" Guid="a4cfba62a-cd98-4d00-88d8-bfb0e91665aba" BufferSize="1680" MaxMsgSize="280" SubVLID="2" />
+    <VLPath Name="VLPath0" Guid="aca07b923-bd4d-4a08-a35a-f433c817564aa" ActualPath="FWDEAFR.A,ARS_1A.5;ARS_1A.6,HARDWARE_AHMUINSTANCE.A" ActualPathAlt="FWDEAFR.A,ARS_1A.5;ARS_1A.6,HARDWARE_AHMUINSTANCE.A" Destination="HF_AHMUINSTANCE.piDL_Session_1H_Rx1_Port_FwdEAFR,HF_AHMUINSTANCE.piDL_Session_1H_WKS_Port_FwdEAFR,HF_AHMUINSTANCE.piDL_Session_1H_WKS_Port_FwdEAFR,HF_AHMUINSTANCE.piDL_Status_1H_Rx2_Port_FwdEAFR" MaxPhysLatency="100" MaxSkew="17.6" PhysicalLatency="17.29" PhysJitter="17.27" />
+    <VLPath Name="VLPath1" Guid="a26423ef7-ae17-45f2-9e76-ee59a30e0a25a" ActualPath="FWDEAFR.B,ARS_1B.5;ARS_1B.6,HARDWARE_AHMUINSTANCE.B" ActualPathAlt="FWDEAFR.B,ARS_1B.5;ARS_1B.6,HARDWARE_AHMUINSTANCE.B" Destination="HF_AHMUINSTANCE.piDL_Session_1H_Rx1_Port_FwdEAFR,HF_AHMUINSTANCE.piDL_Session_1H_WKS_Port_FwdEAFR,HF_AHMUINSTANCE.piDL_Session_1H_WKS_Port_FwdEAFR,HF_AHMUINSTANCE.piDL_Status_1H_Rx2_Port_FwdEAFR" MaxPhysLatency="100" MaxSkew="17.6" PhysicalLatency="17.24" PhysJitter="17.27" />
+  </VirtualLink>
+  <VirtualLink Name="VL00125" Guid="a6c046490-be30-4624-975b-55e460c529e2a" AesJitter="0.2016" BAG="2.5" BAGLimit="2.5" EdeEnable="False" EdeSubscriberIndex="85" ID="125" MaxFrameSize="1083" MaxMessagePeriod="25" MinFrameSize="84" MTU="1063" Networks="Both" Priority="Low" TTO="0" TTP="0">
+    <ComPortRx Name="HF_AHMUINSTANCE$piDL_Session_2H_Rx1_Port_AftEAFRRxUni" Guid="ada59cc7a-b2f7-4e24-a7f4-e413679d5815a" BufferSize="264" ID="67638" Mode="QUEUING" Network="A" UdpDstId="63301">
+      <Port_Ref Name="HF_AHMUINSTANCE.piDL_Session_2H_Rx1_Port_AftEAFR" Guid="aa20d6f44-72b7-4322-9eb9-3b519f10d082a" />
+      <TxPort_Ref Name="VL00125.TX_PAYLOAD_MSG_615ATx" Guid="a630f1a24-ccb2-4810-bca9-13766501b64fa" />
+    </ComPortRx>
+    <ComPortRx Name="HF_AHMUINSTANCE$piDL_Session_2H_WKS_Port_AftEAFRRxUni" Guid="a09c649bf-3b22-4161-9176-5bdc34043840a" BufferSize="288" ID="67639" Mode="QUEUING" Network="A" UdpDstId="59">
+      <Port_Ref Name="HF_AHMUINSTANCE.piDL_Session_2H_WKS_Port_AftEAFR" Guid="aed70ff76-7c3b-4d52-ace8-6b4761dcfffaa" />
+      <TxPort_Ref Name="VL00125.TX_PAYLOAD_MSG_615ATx" Guid="a630f1a24-ccb2-4810-bca9-13766501b64fa" />
+      <TxPort_Ref Name="VL00125.TX_STATUS_MSG_615ATx" Guid="a332921d2-c3ec-4ebe-a1c7-2e105f1a8da0a" />
+    </ComPortRx>
+    <ComPortRx Name="HF_AHMUINSTANCE$piDL_Status_2H_Rx2_Port_AftEAFRRxUni" Guid="a3f3033a6-f1a8-45a3-aa35-8ef219612ffda" BufferSize="8184" ID="67647" Mode="QUEUING" Network="A" UdpDstId="63300">
+      <Port_Ref Name="HF_AHMUINSTANCE.piDL_Status_2H_Rx2_Port_AftEAFR" Guid="a98decdc9-fe57-4228-88af-50ff36056124a" />
+      <TxPort_Ref Name="VL00125.TX_STATUS_MSG_615ATx" Guid="a332921d2-c3ec-4ebe-a1c7-2e105f1a8da0a" />
+    </ComPortRx>
+    <ComPortTx Name="TX_PAYLOAD_MSG_615ATx" Guid="a630f1a24-ccb2-4810-bca9-13766501b64fa" ID="65560" IPDestAddrFormat="UNICAST" PortType="SAP_UDP" SubVLID="2" UdpSrcId="60954">
+      <Port_Ref Name="HF_AFTEAFR.HFQ_OOMS_DATALOAD_TX_1" Guid="a442256a6-7d14-4466-bc87-fe216e13f733a" />
+    </ComPortTx>
+    <ComPortTx Name="TX_STATUS_MSG_615ATx" Guid="a332921d2-c3ec-4ebe-a1c7-2e105f1a8da0a" ID="65561" IPDestAddrFormat="UNICAST" PortType="SAP_UDP" SubVLID="0" UdpSrcId="60952">
+      <Port_Ref Name="HF_AFTEAFR.HFQ_OOMS_DATALOAD_TX_2" Guid="a2da3d520-f30f-42cf-bb72-e14f6c5dced4a" />
+    </ComPortTx>
+    <SubVL Name="SubVL0" Guid="a978fec5c-7412-4d24-979b-7fb94f4eb126a" BufferSize="32800" MaxMsgSize="8196" SubVLID="0" />
+    <SubVL Name="SubVL2" Guid="ad6047e28-82e8-435a-aaee-6c0c0ec15a76a" BufferSize="1680" MaxMsgSize="280" SubVLID="2" />
+    <VLPath Name="VLPath0" Guid="abce1cc98-78d5-48ca-a5d0-34460409630fa" ActualPath="AFTEAFR.A,ARS_2A.7;ARS_2A.24,ARS_1A.24;ARS_1A.6,HARDWARE_AHMUINSTANCE.A" ActualPathAlt="AFTEAFR.A,ARS_2A.7;ARS_2A.24,ARS_1A.24;ARS_1A.6,HARDWARE_AHMUINSTANCE.A" Destination="HF_AHMUINSTANCE.piDL_Session_2H_WKS_Port_AftEAFR,HF_AHMUINSTANCE.piDL_Session_2H_Rx1_Port_AftEAFR,HF_AHMUINSTANCE.piDL_Status_2H_Rx2_Port_AftEAFR,HF_AHMUINSTANCE.piDL_Session_2H_WKS_Port_AftEAFR" MaxPhysLatency="100" MaxSkew="20.0" PhysicalLatency="19.64" PhysJitter="19.61" />
+    <VLPath Name="VLPath1" Guid="a36f64937-b4c6-4de1-bf3d-52d330a1c0d3a" ActualPath="AFTEAFR.B,ARS_2B.7;ARS_2B.24,ARS_1B.24;ARS_1B.6,HARDWARE_AHMUINSTANCE.B" ActualPathAlt="AFTEAFR.B,ARS_2B.7;ARS_2B.24,ARS_1B.24;ARS_1B.6,HARDWARE_AHMUINSTANCE.B" Destination="HF_AHMUINSTANCE.piDL_Session_2H_WKS_Port_AftEAFR,HF_AHMUINSTANCE.piDL_Session_2H_Rx1_Port_AftEAFR,HF_AHMUINSTANCE.piDL_Status_2H_Rx2_Port_AftEAFR,HF_AHMUINSTANCE.piDL_Session_2H_WKS_Port_AftEAFR" MaxPhysLatency="100" MaxSkew="20.0" PhysicalLatency="19.59" PhysJitter="19.61" />
+  </VirtualLink>
+</VirtualLinks>

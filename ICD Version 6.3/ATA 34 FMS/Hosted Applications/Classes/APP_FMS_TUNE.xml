@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponentClass Name="APP_FMS_TUNE" Guid="a303d3595-f9de-4b06-9f0f-998d77ccf182a" XsdVersion="8.8" ATA="34XXXX" ComputeTime="7" Criticality="B" MemoryBssSize="7340032" MemoryDataSize="393216" MemoryPersistentBssSize="16384" MemoryPersistentDataSize="0" MemoryRoDataSize="524288" MemoryTextSize="5636096" PartitionId="105" PartitionType="APP_PARTITION" Period="50" RequiredMemorySize="19333120" SchedulePriority="0">
+  <A653SamplingPort Name="A653_IN_CCR_REDUNDANCY_RPT" Guid="a92819964-b591-4a2b-a265-1d159a703baba" Direction="Destination" MessageSize="52" Networks="Both" RefreshPeriod="500" SamplePeriod="100">
+    <RP Name="CCR_Power_Warning_CCR" Guid="a85e08ffc-ea84-405d-bde2-f654f89cca6aa" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="GPM_Cabinet_Position_CCR" Guid="ab3d8fa7f-b3e5-4e74-a087-d959193b58f7a" DataFormatType="COD" ParameterSize="8" SysLatencyWCLimit="500" />
+    <RP Name="GPM_Module_Position_CCR" Guid="a49df89cf-8c25-41a5-bf5f-a8f322339c00a" DataFormatType="COD" ParameterSize="8" SysLatencyWCLimit="500" />
+    <RP Name="GPM_Current_RU_State" Guid="ad9f2df12-4876-4fce-a9b4-a4ec06ffcc21a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="CCR_Degraded_Therm_Environment" Guid="aa40ad314-c80a-40f6-95e6-9357b1084fb5a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="CCR_Degraded_Power_Mode" Guid="a03da4e0c-3c02-4573-9de3-de2e2e011110a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="Airframe_Type_Mismatch_Fault" Guid="a688d5d0b-96a0-4646-8044-b73065977806a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="GPM_Config_Fault" Guid="a4f1d11ff-5faa-44e1-af1c-3366a4bbaa11a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_IN_FMS_STATUS" Guid="ae2a58668-5a9a-4b16-a468-4d5998d95738a" Direction="Destination" MessageSize="544" Networks="Both" QueueLength="3" SamplePeriod="100">
+    <RP Name="FMS_Status" Guid="abd90ffc8-7534-49d0-9181-e311fafbfca2a" DataFormatType="OPAQUE" ParameterSize="4096" SysLatencyWCLimit="500" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_DME_1" Guid="a3ea90cb6-fe17-4149-81cc-96e33ede44e2a" Direction="Destination" MessageSize="112" Networks="Both" QueueLength="7" SamplePeriod="200">
+    <RP Name="DME_1_Freq_Distance_Wd" Guid="a458a34e1-7347-41ab-9d87-0ed7e4b6204da" DataFormatType="BLK" ParameterSize="288" SysLatencyWCLimit="350" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_DME_2" Guid="a16f76bff-9530-41b8-8fc6-72c6ece420f8a" Direction="Destination" MessageSize="112" Networks="Both" QueueLength="7" SamplePeriod="200">
+    <RP Name="DME_2_Freq_Distance_Wd" Guid="ac1736a1e-35ae-4fb1-9447-1686500cfc8ca" DataFormatType="BLK" ParameterSize="288" SysLatencyWCLimit="350" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_A661_BLOCK_DU1" Guid="a0de31d02-74da-4c5f-b1ac-8626682408eda" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="50">
+    <RP Name="FMS_1_TUNING_A661_BLOCK_DU1" Guid="a3b444805-93e0-4a3e-ae13-7f13cbb39a0da" BitOffsetWithinMsg="0" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="250" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_A661_BLOCK_DU2" Guid="a5ab7c4d0-f13c-4a82-9e3f-0f5e88eb8028a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="50">
+    <RP Name="FMS_1_TUNING_A661_BLOCK_DU2" Guid="a94b5fe1a-0f43-4f7c-bb45-82b472257c5ea" BitOffsetWithinMsg="0" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="250" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_A661_BLOCK_DU3" Guid="a6fe5cfa9-a315-4c8b-b058-9ab41b9a89c5a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="50">
+    <RP Name="FMS_1_TUNING_A661_BLOCK_DU3" Guid="a46e76e2d-353e-47e4-bc8a-fa3d96d44d53a" BitOffsetWithinMsg="0" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="250" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_A661_BLOCK_DU4" Guid="a1cc6833e-c8d2-4d1d-a09b-72662c750d0fa" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="50">
+    <RP Name="FMS_1_TUNING_A661_BLOCK_DU4" Guid="a4d308b3f-5b88-4446-a57a-38a7a1b47e9da" BitOffsetWithinMsg="0" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="250" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_A661_BLOCK_DU5" Guid="aa7a1880b-601a-423e-96e0-937032a275c4a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="50">
+    <RP Name="FMS_1_TUNING_A661_BLOCK_DU5" Guid="a950a06ee-fb12-46fc-a539-71abfc859ecaa" BitOffsetWithinMsg="0" DataFormatType="BLK" ParameterSize="8192" SysLatencyWCLimit="250" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_CORE_STATE_Onside" Guid="a8f6700c1-efd1-4312-983b-5069d2b10d6aa" Direction="Destination" MessageSize="2080" Networks="Both" QueueLength="3" SamplePeriod="100">
+    <RP Name="Core_State_Onside" Guid="a2c5fd524-e16d-4165-aea8-fa917f39f366a" DataFormatType="OPAQUE" ParameterSize="16384" SysLatencyWCLimit="350" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_FMS_MESSAGES_TUNE" Guid="af3986967-d896-4f57-8b4f-746598a328d3a" Direction="Source" MessageSize="300" Networks="Both" QueueLength="2" RefreshPeriod="200">
+    <A664Message Name="MSG_FMS_Messages_TUNE" Guid="a7897b955-3e2c-490d-901f-548a942b896fa" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="300" MsgDataProtocolType="Other" TransmissionIntervalMinimum="200">
+      <DS Name="DS_FMS_Messages_Tune" Guid="ac856e636-b180-45ca-88af-e6f2eb4fc3aba" ByteOffsetWithinMsg="0" DataSetSize="300" DsDataProtocolType="Parametric data">
+        <DP Name="FMS_Messages_Tune" Guid="ae8167498-4875-4047-894c-b8c496416762a" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="2400" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_TUNING_STATE" Guid="a8d422936-f118-4a5e-a043-abbcdc375798a" Direction="Source" MessageSize="1458" Networks="Both" QueueLength="1" RefreshPeriod="200">
+    <A664Message Name="MSG_Tuning_State" Guid="af157e8c3-dcac-4207-96b0-0652f19c6056a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1458" MsgDataProtocolType="Other" TransmissionIntervalMinimum="200">
+      <DS Name="DS_Tuning_State" Guid="ae2313acf-806a-4372-bd3f-92bf5197238aa" ByteOffsetWithinMsg="0" DataSetSize="1458" DsDataProtocolType="Parametric data">
+        <DP Name="Tuning_State" Guid="a6413a0c4-0558-4aa5-ba83-c8e23c67c841a" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="11664" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_OUT_TUNING_OUTPUT_1" Guid="aa6926f89-0895-4aa1-bc2c-75569fb314e5a" Direction="Source" MessageSize="40" Networks="Both" RefreshPeriod="200">
+    <A664Message Name="ARINC429_MIX_MSG_TUNE_1" Guid="a50aa1869-8394-4c01-bdd8-29493d17639ba" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="40" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1_TUNE" Guid="ad6a87cb9-a3d4-4a44-93ba-0591c5876ea3a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1_TUNE" Guid="a80da4b30-9fe0-4e99-9730-b1a5c23236ffa" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS1_TUNE" Guid="a124629db-5c7f-481a-b5bb-d52b1f631a65a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="32" DsDataProtocolType="Parametric data">
+        <A429Word Name="L032_ADF_Freq" Guid="a70fa43d7-4993-4465-a4bb-c92a352fb732a" BitOffsetWithinDS="0">
+          <DP Name="LABEL" Guid="af5dad05e-de50-4bb7-a22c-245f23c783dea" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="32" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="ae52b2f04-d232-4b2e-b712-1794001a2920a" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=ADF1;2=NotUsed;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="BFO" Guid="a942c65d9-da2b-48a7-8abe-80d8bc81ce72a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="BFO_ON" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="BFO_OFF" />
+          <DP Name="ANT" Guid="a21219425-657c-4433-9b70-460240a17feea" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="ANT_Mode" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="ADF_Mode" />
+          <DP Name="Pad" Guid="ae6ed5552-c659-4bf3-8bc7-623ec0226618a" BitOffsetWithinDS="12" DataFormatType="PAD" OneState="ANT_Mode" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="ADF_Mode" />
+          <DP Name="HalfOfKHz" Guid="a9aec89b8-a6c4-46b6-9413-4a6c699124bfa" BitOffsetWithinDS="13" DataFormatType="UBNR" LsbRes=".5" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="kHz" />
+          <DP Name="OnesOfKHz" Guid="acbc45aaf-ec26-4965-9774-ac541045479fa" BitOffsetWithinDS="14" DataFormatType="BCD" Multiplier="1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TensOfKHz" Guid="ae91c8383-bd89-4198-85fc-213ff34acedba" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier="10" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="HundredsOfKHz" Guid="a2dc7476d-dcb9-475f-8433-c249bcc74b56a" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="100" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="ThousandsOfKHz" Guid="a3d155857-eeba-4a00-9ddb-c9d0509d9135a" BitOffsetWithinDS="26" DataFormatType="BCD" Multiplier="1000" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SSM" Guid="a9ccc0b8a-f0b1-4951-8545-a2d6a8ae1680a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Parity" Guid="ab6efc7fe-1da9-469b-81a1-378bdbef2478a" Notes="odd" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L034_VOR_Freq" Guid="a0bcbbc45-7494-413f-b666-fd7a65d393cca" BitOffsetWithinDS="32">
+          <DP Name="LABEL" Guid="a8d454519-2d74-4918-ac70-a94b774bc0bba" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="34" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="a83de0844-9eb4-49d0-a94d-a31fa8dd3c8aa" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=VOR1;2=NotUsed;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="MB_Sensitivity" Guid="a302a47d1-724e-4f5a-a15d-7235bdcfe828a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="High" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="Low" />
+          <DP Name="Tuning_Source" Guid="a8d3fea15-e7d5-435d-b2ef-d40ed5b02b4ca" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="Auto_FMS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="Manual" />
+          <DP Name="PAD" Guid="aea27ff74-7ab5-4a2e-90a2-1db8354d07b4a" BitOffsetWithinDS="12" DataFormatType="PAD" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="ILS_VOR" Guid="aec6caf25-7447-4cf7-a99a-a37a65eb1f1ca" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="ILS_Frequencies" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="VOR_Frequencies" />
+          <DP Name="HundredthsOfMHz" Guid="a68a8126c-8642-4544-95e6-ecfead09f75aa" BitOffsetWithinDS="14" DataFormatType="BCD" Multiplier=".01" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TenthsOfMHz" Guid="a1f5883ac-eb8b-4de8-9c91-5fac61359b3ba" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier=".1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="OnesOfMHz" Guid="a1797e68c-f32b-41a8-9eb4-83b8a4891839a" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TensOfMHz" Guid="aecbc9ba0-3636-40d3-be26-404556c4997da" BitOffsetWithinDS="26" DataFormatType="BCD" Multiplier="10" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SSM" Guid="a4bef596d-0e42-44a4-96ec-35e006df6758a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Parity" Guid="ac573af9b-0597-49cb-b7be-b987b9659a3ca" Notes="odd" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L033_Landing_System_ModeFreq" Guid="a5132a387-2aab-4602-a78a-690ec09cd826a" Notes="Operational range is 108.00 MHz through 117.95 MHz per ARINC 710-10 for an ILS, 20000 through 39999 for GLS GBAS and 40000-99999 for GLS SBAS. Label can either be BCD or BNR depending on selected mode. " BitOffsetWithinDS="64">
+          <DP Name="LABEL" Guid="af1d18071-ddfe-4417-a682-13fcf95ffe1ba" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="33" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="a02e4bbe5-bff4-4367-bfdc-b251a0dc483ea" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=ILS/GLS1;2=NotUsed;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Selected_Mode" Guid="a8893a22b-0108-40a1-b3a8-d92f3a1af9a3a" BitOffsetWithinDS="10" DataFormatType="OPAQUE" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Frequency_Channel" Guid="ad74e2a0c-feec-4340-8584-8015de1ab488a" Notes="ILS(BCD) 0.01..40.0 MHz; GLS(BNR) 1..16384; See ARINC 755-4 Attachment 4-3A, Label 033" BitOffsetWithinDS="14" DataFormatType="OPAQUE" ParameterSize="15" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SSM" Guid="ad64bb519-2d91-4cb6-a581-7ec50ee71937a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Parity" Guid="a36eddce1-1c13-4984-8678-c920cb8aa1d7a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L035_DME_Frequency" Guid="a4554f62b-dc6d-4ffc-bfcc-bbe6df299242a" BitOffsetWithinDS="96">
+          <DP Name="LABEL" Guid="aab683ef8-a93f-4784-a7e0-472a8b6faceda" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="35" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="ab8483c05-3b28-4b7d-916c-f9b26e27c7b9a" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=DME1;2=NotUsed;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="DME_Mode" Guid="af6965d29-2a02-4d88-ba7d-f25cdc790b35a" BitOffsetWithinDS="10" CodedSet="0=STANDBY;1=DIRFREQ1;2=DIRFREQ2;3=DIRFREQ3;4=DIRFREQ4;5=DIRFREQ5;6=FREESCAN;7=SPARE" DataFormatType="COD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Nav_Mode" Guid="a53c02e5d-28f3-4a30-a310-ca197cda2a27a" BitOffsetWithinDS="13" CodedSet="0=VORVHFCOMFrequency;1=ILSFrequency;2=MLSFrequency;3=Spare" DataFormatType="COD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Display_ON_OFF" Guid="a0cdb0c35-b575-4cf6-849d-562f16597f4da" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Display_On" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="0=Display_Off" />
+          <DP Name="Ident_ON_OFF" Guid="a41c305ce-5772-42dd-a29e-f7dafa5f5aa0a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Ident_On" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="0=Ident_Off" />
+          <DP Name="FiveHundrethsOfMhz" Guid="a8dc7b26e-3c88-4172-be7c-660af01ad56aa" Notes="Bit no. 18 is only used in VOR/ILS and VHF COM frequencies which are limited to 0.01 MHz and 0.05 MHz in the hundredths of MHz decade." BitOffsetWithinDS="17" DataFormatType="UBNR" LsbRes="0.05" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TenthsOfMhz" Guid="a0d786d8e-69ed-48ea-aed6-67ff198a8acba" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier=".1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="OnesOfMhzMHz" Guid="af9a0d796-c5e8-4fa9-8b0d-773430f9d3b6a" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TensOfMHz" Guid="aa1bb8f4d-97ad-4b48-9722-1f4965809cd3a" BitOffsetWithinDS="26" DataFormatType="BCD" Multiplier="10" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SSM" Guid="a72e86eb4-b42a-458b-8ae6-35c6888864eba" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Parity" Guid="aa28cd33b-01ae-4d4b-a311-61698294d14ba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L100_Selected_Course_1" Guid="adb8e8173-5aa2-4991-8a3f-aaa498548020a" Notes="This is the selected course value on the NAV tuning page for VOR-1." BitOffsetWithinDS="128">
+          <DP Name="LABEL" Guid="a31786b66-2837-4a11-8d71-49d17a7ec466a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="100" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="a70df70cf-b4fe-4207-8e01-b17ba16a49d3a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PAD" Guid="a3f23e492-11f2-42a5-a57f-f4a757fdedcda" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="6" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Selected_Course_1" Guid="a81bf1b14-7d9e-4898-ace8-d58e02098712a" BitOffsetWithinDS="16" DataFormatType="BNR" FullScaleRngMax="179.9560547" FullScaleRngMin="-180" FuncRngMax="179.9560547" FuncRngMin="-180" LsbRes="0.043945313" ParameterSize="13" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="SSM" Guid="a1b62fb66-03a8-4e3f-9d07-b096eef9c5c3a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PARITY" Guid="ade87a538-2046-48aa-b80e-d0ee8299ce6ba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L105_Selected_Runway_Heading_BNR" Guid="a4a4691cb-f62e-40d0-8f69-ce75bbbfd016a" BitOffsetWithinDS="160">
+          <DP Name="LABEL" Guid="a1e20233a-6907-44e7-91b2-e7a6bb8ea89ca" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="105" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="acd084812-6895-4e44-b762-58129d15733ca" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=ILS/GLS1;2=NotUsed;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PAD" Guid="a896386ef-b501-4e69-a274-284ec85c7503a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Runway_Heading" Guid="a85bc4f48-02d9-4057-951d-2361118b09eaa" BitOffsetWithinDS="17" DataFormatType="BNR" FullScaleRngMax="179.912109" FullScaleRngMin="-180" FuncRngMax="179.912109 " FuncRngMin="-180" LsbRes="0.087890625" ParameterSize="12" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="SSM" Guid="aa2516c25-3e5a-4e64-bd7c-34dec1c93964a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PARITY" Guid="a8045963d-987d-4177-8676-0fff2d99f712a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L017_Selected_Runway_Heading_BCD" Guid="a1f7b048f-14e4-48c9-b945-cba37d72e016a" Notes="Operationl range is 0 to 359.9 per ARINC 743B." BitOffsetWithinDS="192">
+          <DP Name="LABEL" Guid="a2803e78d-d49c-4361-a505-168d23e8b52ea" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="17" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="a13fdb963-0fcd-47af-b028-bfc261bb8c5aa" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=ILS/GLS1;2=NotUsed;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PAD" Guid="af54a5d24-5ef3-400f-9cbc-00190e85d413a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Front_Course_1" Guid="a37bb04eb-56b4-4eef-b215-198d10a0ae62a" BitOffsetWithinDS="14" DataFormatType="BCD" Multiplier=".1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="Front_Course_2" Guid="a62102119-581a-4fe7-989d-a12f8fe152bea" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier="1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="Front_Course_3" Guid="a1fbc697b-a462-4edb-897f-08356f9f1b64a" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="10" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="Front_Course_4" Guid="aec6d0e6f-99f4-47f5-a728-24bc040357afa" BitOffsetWithinDS="26" DataFormatType="BCD" Multiplier="100" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="SSM" Guid="ab022b3db-d4ce-4abc-8f03-555c6c44cc7da" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PARITY" Guid="af1e5e602-15c1-4a61-9be7-bde3f2a6c2a3a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <DP Name="SPARE1" Guid="afc685465-9b9e-4315-abf0-a9f35689c044a" BitOffsetWithinDS="224" DataFormatType="SPAR" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653_OUT_TUNING_OUTPUT_2" Guid="a10c3f312-d605-46ed-a2b2-127b1b5e391ca" Direction="Source" MessageSize="40" Networks="Both" RefreshPeriod="200">
+    <A664Message Name="ARINC429_MIX_MSG_TUNE_2" Guid="ad65cc226-6d34-4cc9-af18-23d080bffacda" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="40" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1_TUNE" Guid="ab01e700e-f870-4fd6-92fa-597a66db0650a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1_TUNE" Guid="a0fe1d4c0-df00-4247-a2e5-5db2a60775bea" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS1_TUNE" Guid="adc8db929-2d00-469e-9ac0-d51c3b4bcdcea" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="32" DsDataProtocolType="Parametric data">
+        <A429Word Name="L032_ADF_Freq" Guid="a34bcc508-1094-488d-97e6-80a153539841a" BitOffsetWithinDS="0">
+          <DP Name="LABEL" Guid="adefc0ad4-2561-40e1-a2bc-9be98841cbd9a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="32" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="a936ca086-2d13-4b00-9b17-a3e2d8fe0064a" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=NotUsed;2=ADF2;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="BFO" Guid="aba10ab0a-08dc-4075-baeb-807c744a158ea" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="BFO_ON" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="BFO_OFF" />
+          <DP Name="ANT" Guid="adc4457c8-06f3-4b4c-af62-09f1231f38a2a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="ANT_Mode" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="ADF_Mode" />
+          <DP Name="Pad" Guid="a9d927d75-bdab-4c47-a72f-30dbf5f6402ea" BitOffsetWithinDS="12" DataFormatType="PAD" OneState="ANT_Mode" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="ADF_Mode" />
+          <DP Name="HalfOfKHz" Guid="a9d7858d8-d5b9-4517-9522-e5eb93b25e29a" BitOffsetWithinDS="13" DataFormatType="UBNR" LsbRes=".5" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="kHz" />
+          <DP Name="OnesOfKHz" Guid="a7c4c9901-4acf-44d6-99eb-e935dfa02ea0a" BitOffsetWithinDS="14" DataFormatType="BCD" Multiplier="1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TensOfKHz" Guid="a7f808c35-86a8-4dfc-a40f-72fa26298d99a" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier="10" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="HundredsOfKHz" Guid="a8f40e3a5-7279-4f28-b520-91c5223d664ea" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="100" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="ThousandsOfKHz" Guid="a9f0a0422-bc07-4aa6-8b0f-f6c6067ce3dea" BitOffsetWithinDS="26" DataFormatType="BCD" Multiplier="1000" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SSM" Guid="a0bc01cab-3d6f-4e74-b84c-2138c3a16dcca" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Parity" Guid="a8045875a-39c0-4a73-bf4d-18a3259385dfa" Notes="odd" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L034_VOR_Freq" Guid="ac231848a-c9c7-44e9-8427-85beca580f72a" BitOffsetWithinDS="32">
+          <DP Name="LABEL" Guid="a55bc0b6b-d3bd-4136-a902-23f15d6c499fa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="34" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="afa818dc7-d313-43d0-9958-995e13ad8ba7a" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=NotUsed;2=VOR2;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="MB_Sensitivity" Guid="a1cdb3613-1e15-47b3-a4d2-acbc80c4db7fa" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="High" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="Low" />
+          <DP Name="Tuning_Source" Guid="a5d18de30-3f3f-47dd-9465-1acec646f66da" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="Auto_FMS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="Manual" />
+          <DP Name="PAD" Guid="a636bab02-bdd9-4439-b382-56737f5353cda" BitOffsetWithinDS="12" DataFormatType="PAD" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="ILS_VOR" Guid="a98661e54-7dd2-4ad7-bb9e-a54df32645eca" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="ILS_Frequencies" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="VOR_Frequencies" />
+          <DP Name="HundredthsOfMHz" Guid="a1f319bd1-f240-4d84-8277-70508cacc296a" BitOffsetWithinDS="14" DataFormatType="BCD" Multiplier=".01" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TenthsOfMHz" Guid="aa60dcada-2f2d-4754-9d48-87882b444b48a" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier=".1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="OnesOfMHz" Guid="a741bca08-c409-4696-9a84-91e058c2f1b6a" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TensOfMHz" Guid="a32fd35ce-603a-46af-9482-195f7a97a59ca" BitOffsetWithinDS="26" DataFormatType="BCD" Multiplier="10" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SSM" Guid="a139a5278-8bba-4106-b0ce-f65bc206c3c3a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Parity" Guid="a8c6c5f16-5ba7-419b-b8bf-37f01c1df6d3a" Notes="odd" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L033_Landing_System_ModeFreq" Guid="a94134423-b68d-42f2-9969-6389e41b3ef4a" Notes="Operational range is 108.00 MHz through 117.95 MHz per ARINC 710-10 for an ILS, 20000 through 39999 for GLS GBAS and 40000-99999 for GLS SBAS. Label can either be BCD or BNR depending on selected mode. " BitOffsetWithinDS="64">
+          <DP Name="LABEL" Guid="a250eb3ee-011e-4b9c-8aed-a1a3484f7486a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="33" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="aff5f116e-1e1c-4365-9213-4182f013f2a3a" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=NotUsed;2=ILS/GLS2;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Selected_Mode" Guid="a331fa2e7-1168-46c7-93f8-c869cea067b9a" BitOffsetWithinDS="10" DataFormatType="OPAQUE" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Frequency_Channel" Guid="adfb136a3-d317-489e-99bd-9dc7e6d1428ba" Notes="ILS(BCD) 0.01..40.0 MHz; GLS(BNR) 1..16384; See ARINC 755-4 Attachment 4-3A, Label 033" BitOffsetWithinDS="14" DataFormatType="OPAQUE" ParameterSize="15" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SSM" Guid="af0a7a44c-f3b5-4094-90d5-94a83b9f1eb2a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Parity" Guid="a6807362f-8f6a-4304-9a30-cae08461cd84a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L035_DME_Frequency" Guid="acc909a24-165d-43f0-8d3c-5605e50e9116a" BitOffsetWithinDS="96">
+          <DP Name="LABEL" Guid="a449d52ee-21ab-42a2-8616-1cbe27525784a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="35" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="a4c74853c-cbe6-4a54-aa74-e08f9ca9f69ca" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=NotUsed;2=DME2;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="DME_Mode" Guid="a9d0ae5b7-753d-44ee-81c4-1bab9eda86fda" BitOffsetWithinDS="10" CodedSet="0=STANDBY;1=DIRFREQ1;2=DIRFREQ2;3=DIRFREQ3;4=DIRFREQ4;5=DIRFREQ5;6=FREESCAN;7=SPARE" DataFormatType="COD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Nav_Mode" Guid="a267b6fd4-a4f0-4b0b-960f-20168ac9e34da" BitOffsetWithinDS="13" CodedSet="0=VORVHFCOMFrequency;1=ILSFrequency;2=MLSFrequency;3=Spare" DataFormatType="COD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Display_ON_OFF" Guid="affb3644c-dcfd-499d-b974-494a8d508ba8a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Display_On" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="0=Display_Off" />
+          <DP Name="Ident_ON_OFF" Guid="a95624046-17df-457d-b5c9-116f4c29aef2a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Ident_On" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" ZeroState="0=Ident_Off" />
+          <DP Name="FiveHundrethsOfMhz" Guid="a3f369b06-bae4-43d5-bf9d-cf7ee338176ca" Notes="Bit no. 18 is only used in VOR/ILS and VHF COM frequencies which are limited to 0.01 MHz and 0.05 MHz in the hundredths of MHz decade." BitOffsetWithinDS="17" DataFormatType="UBNR" LsbRes="0.05" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TenthsOfMhz" Guid="a0646e7e6-361d-4fc5-854c-2df2e49a1189a" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier=".1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="OnesOfMhzMHz" Guid="a97a49d34-5d3b-49aa-b80b-c82d0f805e0ca" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="TensOfMHz" Guid="aa15daea7-05af-4e8b-9235-5a661f198faca" BitOffsetWithinDS="26" DataFormatType="BCD" Multiplier="10" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SSM" Guid="af0ded0c5-4e8a-44c0-bb65-b9b7e89bf6d6a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Parity" Guid="ad1a6679f-4b23-4989-8a64-74efe921cad1a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L100_Selected_Course_2" Guid="a6d725e5c-2427-49c3-9de9-b5c5b4893047a" Notes="This is the selected course value on the NAV tuning page for VOR-2." BitOffsetWithinDS="128">
+          <DP Name="LABEL" Guid="a28ea77ca-93ec-4c40-ac63-ac64dfe2d034a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="100" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="af9abebbc-4489-412a-aa44-3ccb20c38b7da" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PAD" Guid="af3c597ff-c5c7-4c28-aa05-4379727af7fda" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="6" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Selected_Course_2" Guid="ae2b4d836-fbb7-4090-a89b-f76c08a6bd46a" BitOffsetWithinDS="16" DataFormatType="BNR" FullScaleRngMax="179.9560547" FullScaleRngMin="-180" FuncRngMax="179.9560547" FuncRngMin="-180" LsbRes="0.043945313" ParameterSize="13" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="SSM" Guid="a758174c7-2173-4052-bd83-896746e21bfca" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PARITY" Guid="a5430a169-7ef9-4870-a7b9-a8e39c9f6d28a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L105_Selected_Runway_Heading_BNR" Guid="ad6022126-67fd-4415-b887-3f4681d33f0ba" BitOffsetWithinDS="160">
+          <DP Name="LABEL" Guid="a28353ada-267d-45a8-b373-c17d1c31b063a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="105" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="a043cceda-5b21-4e1c-a07c-029db6c49943a" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=NotUsed;2=ILS/GLS2;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PAD" Guid="a3fd838cc-816f-449e-9630-21f0d662d9d4a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Runway_Heading" Guid="aa7a9a9f4-213c-4d2c-bfed-ce8990adf34da" BitOffsetWithinDS="17" DataFormatType="BNR" FullScaleRngMax="179.912109" FullScaleRngMin="-180" FuncRngMax="179.912109 " FuncRngMin="-180" LsbRes="0.087890625" ParameterSize="12" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="SSM" Guid="a6703bd8a-bdbf-4bfd-b992-a85b4639c4b6a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PARITY" Guid="a9a31609e-3b1d-42ce-84c3-84171c0c0f3ba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <A429Word Name="L017_Selected_Runway_Heading_BCD" Guid="a506b6330-5393-4ee5-af3a-ea9d6ad41548a" Notes="Operationl range is 0 to 359.9 per ARINC 743B." BitOffsetWithinDS="192">
+          <DP Name="LABEL" Guid="aa8850ea7-edf1-4221-a991-0e5e206f2378a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="17" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="SDI" Guid="a9412b0a3-fa56-48d6-92b2-f7a3436a210fa" BitOffsetWithinDS="8" CodedSet="0=NotUsed;1=NotUsed;2=ILS/GLS2;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PAD" Guid="ad681247b-9087-4d3a-b861-8ed35fc620a4a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="Front_Course_1" Guid="af9f03bda-72a1-4965-b1ef-f7d22b01f0cba" BitOffsetWithinDS="14" DataFormatType="BCD" Multiplier=".1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="Front_Course_2" Guid="ae3df4d8d-5c39-4811-9b6d-15c914d51623a" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier="1" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="Front_Course_3" Guid="ad1509fdb-0bb9-46b2-9953-1090b6fae561a" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="10" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="Front_Course_4" Guid="af2420cfa-c9a5-497f-ae7b-46773f99819da" BitOffsetWithinDS="26" DataFormatType="BCD" Multiplier="100" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="200" Units="degrees" />
+          <DP Name="SSM" Guid="a17e45cc6-cc9b-4a12-90e2-6379e791eb0aa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+          <DP Name="PARITY" Guid="a6aa81690-1f08-47a1-8b20-e0bd77829e16a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+        </A429Word>
+        <DP Name="SPARE1" Guid="a889d7d7c-45c3-4946-b630-f8190d90e21ca" BitOffsetWithinDS="224" DataFormatType="SPAR" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_DU1" Guid="a556d41e1-91a4-44c9-be68-f3259328dadda" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_FMS_HDD_A661_Block_DU1" Guid="a4bcd38c4-c2ea-48ae-8ff7-e18975114eeaa" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_BLK" Guid="abfd235af-41dc-433a-b25d-1d38fd861a94a" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="FMS_MDB_661" Guid="a441411cc-6852-4127-813d-14356ffc3391a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="600" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_DU2" Guid="afb930354-d1ac-464e-b98b-4ec0c43979b8a" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_FMS_HDD_A661_Block_DU2" Guid="a97277e46-8c00-4c2a-8690-040942e846dba" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_BLK" Guid="a8f793db8-64c4-4f14-9ae1-2a607bd4e3f8a" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="FMS_MDB_661" Guid="a5db5566a-a1c7-46f1-8e59-70470b55164ba" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="600" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_DU3" Guid="a4b22ae15-1355-4b34-91d3-cb2e7a2a48a1a" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_FMS_HDD_A661_Block_DU3" Guid="a37d5adcc-bd56-4d43-973a-4eafa0a91683a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_BLK" Guid="ae18e0b43-c0d4-4539-a6bb-1f5cac8572bba" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="FMS_MDB_661" Guid="a5e728dd9-585d-480e-8596-ddb17e63c53ba" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="600" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_DU4" Guid="afe7c4320-9fcb-4512-81cd-5da0150d3439a" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_FMS_HDD_A661_Block_DU4" Guid="a0cccefd3-f6d4-499c-9971-151a5ea6ae18a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_BLK" Guid="a4668905f-3d15-4247-b8c3-4c5720820c7aa" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="FMS_MDB_661" Guid="aafa1dd96-51c5-4cbe-afd8-6cf6c3afb7a3a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="600" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_DU5" Guid="a62c2ed60-1eba-42b5-921b-53997db0ebe2a" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_FMS_HDD_A661_Block_DU5" Guid="ae5456db4-c94d-425a-896a-d33811f1cc82a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_BLK" Guid="a04af14c8-fc72-440e-8936-4579123688dfa" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="FMS_MDB_661" Guid="aef315b6c-9335-4f42-9e06-630a52cfb298a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="600" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_HP_DU1" Guid="ac91865f9-82ae-4dc6-958a-f469309fce88a" Direction="Source" MessageSize="300" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_NG_HDD_A661_Block_HP_DU1" Guid="a8be6e996-0863-493c-805b-17922edbe55ba" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="300" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_HP_BLK" Guid="ac52f5d77-821d-4941-bfff-b4897e889114a" ByteOffsetWithinMsg="0" DataSetSize="300" DsDataProtocolType="Parametric data">
+        <DP Name="NG_MDB_661_HP" Guid="aabaf78b7-ce66-4f2a-886b-22feeb8218d6a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="2400" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_HP_DU2" Guid="ac939dac8-8fed-4616-99e9-cdbb2bda26bca" Direction="Source" MessageSize="300" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_NG_HDD_A661_Block_HP_DU2" Guid="af431b219-cc9d-4680-a77f-83ed5402ab44a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="300" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_HP_BLK" Guid="a076f161a-1b5e-4fa7-bf0e-8ec1f573fd83a" ByteOffsetWithinMsg="0" DataSetSize="300" DsDataProtocolType="Parametric data">
+        <DP Name="NG_MDB_661_HP" Guid="af69be700-98a7-48d4-afa2-83dc21cabe18a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="2400" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_HP_DU3" Guid="a71b15971-4c5e-4dd7-89de-43eea6e60ed9a" Direction="Source" MessageSize="300" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_NG_HDD_A661_Block_HP_DU3" Guid="a99539871-a3c7-4497-80b8-bef17e98ffd5a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="300" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_HP_BLK" Guid="a7c3d03ec-f201-47ac-954b-709fbdbe8c63a" ByteOffsetWithinMsg="0" DataSetSize="300" DsDataProtocolType="Parametric data">
+        <DP Name="NG_MDB_661_HP" Guid="adbfec90b-8657-44b9-bcc0-be2b65dd7b7fa" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="2400" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_HP_DU4" Guid="a0e017e1a-85a7-431d-a07c-78dc8a9c1309a" Direction="Source" MessageSize="300" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_NG_HDD_A661_Block_HP_DU4" Guid="a858b57bc-9185-4d51-9cb6-27482c993272a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="300" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_HP_BLK" Guid="a56a34d92-da6d-4d50-a569-b1f4b1812f1fa" ByteOffsetWithinMsg="0" DataSetSize="300" DsDataProtocolType="Parametric data">
+        <DP Name="NG_MDB_661_HP" Guid="ade0b8a04-24e2-4fc5-b5ef-35f87dc81825a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="2400" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_A661_BLOCK_HP_DU5" Guid="a97378a7d-9a6c-42b2-8099-d6d559111191a" Direction="Source" MessageSize="300" Networks="Both" QueueLength="4" RefreshPeriod="50">
+    <A664Message Name="MSG_NG_HDD_A661_Block_HP_DU5" Guid="a2469be6e-04e1-4ab0-a723-017ca991d042a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="300" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS_HDD_HP_BLK" Guid="aa014228c-5b89-4184-ac96-9820e236382da" ByteOffsetWithinMsg="0" DataSetSize="300" DsDataProtocolType="Parametric data">
+        <DP Name="NG_MDB_661_HP" Guid="aad561eb8-14a7-413f-8ea3-1fdf36e2be6da" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="2400" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_RM_TUNE" Guid="aa9f55504-8528-4a64-8491-4cc0cb309121a" Direction="Source" MessageSize="1024" Networks="Both" QueueLength="1" RefreshPeriod="50">
+    <A664Message Name="MSG_RM_TUNE" Guid="a8e497a73-0951-4ebf-97f3-8a55dfaa699ba" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1024" MsgDataProtocolType="Other" TransmissionIntervalMinimum="50">
+      <DS Name="DS_RM_TUNE" Guid="ad5b9e78f-ec83-47c7-8dba-b910c309241ca" ByteOffsetWithinMsg="0" DataSetSize="1024" DsDataProtocolType="Parametric data">
+        <DP Name="RM_TUNE" Guid="a3297519c-890e-4590-870b-f36f0758016ba" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="8192" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_RM_TUNE_Xside" Guid="a3579a993-39a8-4808-a79d-3879d2dcd128a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="RM_TUNE_Xside" Guid="a07773a58-d5c3-48f8-8b07-c6514affe384a" DataFormatType="OPAQUE" ParameterSize="8192" SysLatencyWCLimit="150" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_NAV_STATE" Guid="a8eda44c4-88e5-4b8d-9eae-1637a206b0a8a" Direction="Destination" MessageSize="2080" Networks="Both" QueueLength="7" RefreshPeriod="240" SamplePeriod="200">
+    <RP Name="Nav_State" Guid="ab6199fe1-019e-40f6-98a5-a9d70d4f72a2a" DataFormatType="OPAQUE" ParameterSize="16384" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_IN_ILS_GLS_1" Guid="abba66e0c-cb4d-4ed8-b0f0-310059d2b566a" Direction="Destination" MessageSize="164" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="L173_Localizer_Deviation_ILS1" Guid="acebbbe24-9590-43bf-9c3d-d4c95926500fa" DataFormatType="OPAQUE" Label="173" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="L033_ILS_Frequency_ILS1" Guid="a763a26f0-a0fa-4867-84d1-b3ddb0db0bc7a" DataFormatType="OPAQUE" Label="33" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L105_Selected_Runway_Heading_ILS1" Guid="a8174fe10-7e09-4cba-91a6-12d8e3ae2a8da" DataFormatType="OPAQUE" Label="105" ParameterSize="32" SysLatencyWCLimit="450" />
+    <RP Name="L017_Selected_Runway_Heading_BCD_ILS1" Guid="aa4be7053-6248-487f-8355-92bcf30324c4a" DataFormatType="OPAQUE" Label="17" ParameterSize="32" SysLatencyWCLimit="450" />
+    <RP Name="L232_GLS_Airport_ID_ILS1" Guid="a74ad557c-e419-4281-8167-83fe8053ac88a" DataFormatType="OPAQUE" Label="232" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L263_ILS_Ground_Station_ID_1_ILS1" Guid="a8892c722-219c-474e-897c-1edb22dbbfaca" DataFormatType="OPAQUE" Label="263" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L264_ILS_Ground_Station_ID_2_ILS1" Guid="a69661932-a21f-4e71-8143-21805994925aa" DataFormatType="OPAQUE" Label="264" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L275_Consolidated_WOW_Data_LGS_B" Guid="a5c801a81-0552-4df2-8cd4-b416488f267ca" DataFormatType="OPAQUE" Label="275" ParameterSize="32" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653_IN_ILS_GLS_2" Guid="a797a5461-2f3e-440b-8a72-c110156c9bd5a" Direction="Destination" MessageSize="296" Networks="Both" RefreshPeriod="200" SamplePeriod="100">
+    <RP Name="L173_Localizer_Deviation_ILS2" Guid="a5c69dda9-4057-4498-ae31-96f7c143185da" DataFormatType="OPAQUE" Label="173" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="L033_ILS_Frequency_ILS2" Guid="a026a0975-149d-4cb3-be8a-eef4172dfcf2a" DataFormatType="OPAQUE" Label="33" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L105_Selected_Runway_Heading_ILS2" Guid="ac2c7ea0e-ef5c-4b5c-a0ae-ee32eed67116a" DataFormatType="OPAQUE" Label="105" ParameterSize="32" SysLatencyWCLimit="450" />
+    <RP Name="L017_Selected_Runway_Heading_BCD_ILS2" Guid="acc62a0a9-aa07-409a-9d1a-e276771f87b5a" DataFormatType="OPAQUE" Label="17" ParameterSize="32" SysLatencyWCLimit="450" />
+    <RP Name="L232_GLS_Airport_ID_ILS2" Guid="aac6eb62e-d559-4ae4-a904-35cf2f8b0c9aa" DataFormatType="OPAQUE" Label="232" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L263_ILS_Ground_Station_ID_1_ILS2" Guid="a664ea9d6-f525-48ab-b20a-b963c1620d1ca" DataFormatType="OPAQUE" Label="263" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L264_ILS_Ground_Station_ID_2_ILS2" Guid="af1f18135-0241-4bc4-9ce9-93ca33f1e809a" DataFormatType="OPAQUE" Label="264" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L275_Consolidated_WOW_Data_LGS_A" Guid="added88e7-27fc-42dc-86ef-b0b3a5ef3817a" DataFormatType="OPAQUE" Label="275" ParameterSize="32" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653_IN_ADF_VOR_1" Guid="ae2732e06-7c74-4e86-9de3-5f0c499b0658a" Direction="Destination" MessageSize="176" Networks="Both" RefreshPeriod="200" SamplePeriod="200">
+    <RP Name="L222_VOR_Omnibearing_VOR1" Guid="a8cf5a66b-6dfc-43b5-9399-4f941fede4dfa" DataFormatType="OPAQUE" Label="222" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="L034_VOR_Freq_VOR1" Guid="a11c7bd8a-271b-4042-aa46-d4468ec7da45a" DataFormatType="OPAQUE" Label="34" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L032_ADF_Frequency_VOR1" Guid="a8b588118-8a5c-4124-b00a-44dc17a46a28a" DataFormatType="OPAQUE" Label="32" ParameterSize="32" SysLatencyWCLimit="350" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653_IN_ADF_VOR_2" Guid="a2569e96a-4799-40b8-83f7-1f68f1d78fc0a" Direction="Destination" MessageSize="176" Networks="Both" RefreshPeriod="200" SamplePeriod="200">
+    <RP Name="L222_VOR_Omnibearing_VOR2" Guid="a41c79c36-99bb-4a78-8121-05ea8a7530bca" DataFormatType="OPAQUE" Label="222" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="L034_VOR_Freq_VOR2" Guid="ac8c9e47b-c801-4756-9c08-b4bee1e5d577a" DataFormatType="OPAQUE" Label="34" ParameterSize="32" SysLatencyWCLimit="350" />
+    <RP Name="L032_ADF_Frequency_VOR2" Guid="acedd7010-ed52-488d-968f-7227864ae0f7a" DataFormatType="OPAQUE" Label="32" ParameterSize="32" SysLatencyWCLimit="350" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_OUT_CROSSLOAD_BLOCK_TUNE" Guid="ae87fdff5-510a-4126-a8f3-511b344b98ffa" Direction="Source" MessageSize="8172" Networks="Both" QueueLength="4" RefreshPeriod="100">
+    <A664Message Name="MSG_FMS_CROSSLOAD_Block_TUNE" Guid="a868b64b3-6f92-4eab-a20c-294e9ee47233a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8172" MsgDataProtocolType="Other" TransmissionIntervalMinimum="100">
+      <DS Name="DS_CROSSLOAD_BLK" Guid="a4c66c159-2cb4-4f1b-b496-9316810b6d31a" ByteOffsetWithinMsg="0" DataSetSize="8172" DsDataProtocolType="Parametric data">
+        <DP Name="CROSSLOAD_BLK_TUNE" Guid="a0a258e9d-3f4a-439e-8e18-1453b449ab19a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65376" PublishedLatency="5000" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_CROSSLOAD_FMS_TUNE" Guid="aad0bc011-199e-433a-9b0f-c03e94ed534fa" Direction="Destination" MessageSize="8204" Networks="Both" QueueLength="9" SamplePeriod="100">
+    <RP Name="CROSSLOAD_BLK_TUNE_IN" Guid="a676626b8-4f08-4f63-a056-e7f57e7f5b3fa" DataFormatType="BLK" ParameterSize="65376" SysLatencyWCLimit="0" />
+  </A653QueuingPort>
+</A653ApplicationComponentClass>

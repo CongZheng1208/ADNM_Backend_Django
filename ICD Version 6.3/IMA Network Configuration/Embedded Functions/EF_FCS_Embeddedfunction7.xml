@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_FCS_Embeddedfunction7" Guid="a7311364e-aa08-42b6-99fb-a4f66313452da" XsdVersion="8.8" ChangeAuthority="UnknownOwner" Hardware="RDIU_05" UpdatePeriod="10">
+  <DesignConstant Name="ANS16_ZERO_NO" Guid="ab28958f0-363b-446c-8a8a-caac5790761ba" DataFormatType="BNR" ParameterSize="16" />
+  <DataInPort Name="HF_TATSENSOR_L_Resistance" Guid="aad155e0a-c4dc-4c49-88d6-3507cf2011a4a" DataFormatType="SINT" ParameterSize="16">
+    <Emb_Ref SrcName="HF_TATSENSOR_L.TATSensorSignal_2.Resistance" SrcGuid="ad5ec8aff-edcf-4ec5-81a6-d67b81e420c8a" />
+  </DataInPort>
+  <DataOutPort Name="RESISTANCE" Guid="af20e3472-8312-4ddc-b1ce-ed9aa62d3a96a" DataFormatType="SINT" ParameterSize="16">
+    <Trans_Ref SrcName="EF_FCS_Embeddedfunction7.INSTANCE_2.Y" SrcGuid="ac053e7a8-9690-4c43-af3c-ec4816c58bcba" />
+  </DataOutPort>
+  <TransFcn Name="INSTANCE_2" Guid="a8cdaf933-f0aa-4525-9b5c-237f8d6fcb4aa" RIUTemplate="41006" SequenceNumber="2" TemplateInstance="41006_T01" UDC="Denominator Range Check=1;Denominator Sum=1;Numerator Sum=1;C=0;M=1;N=0;Output Validity Control=1;">
+    <DataInPort Name="X1" Guid="a7f851768-a7db-4f10-96ae-8009df9bd842a" DataFormatType="SINT" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_FCS_Embeddedfunction7.HF_TATSENSOR_L_Resistance" SrcGuid="aad155e0a-c4dc-4c49-88d6-3507cf2011a4a" />
+    </DataInPort>
+    <DataInPort Name="X2" Guid="ab7153331-608e-4ef5-8004-0ec5daf6d309a" DataFormatType="BNR" ParameterSize="16" RIULabel="b">
+      <Trans_Ref SrcName="EF_FCS_Embeddedfunction7.ANS16_ZERO_NO" SrcGuid="ab28958f0-363b-446c-8a8a-caac5790761ba" />
+    </DataInPort>
+    <DataInPort Name="X3" Guid="afa3768e0-0fae-403a-b3a9-9453fa822472a" DataFormatType="BNR" ParameterSize="16" RIULabel="c">
+      <Trans_Ref SrcName="EF_FCS_Embeddedfunction7.INSTANCE_1.Output" SrcGuid="a99085a65-ef75-4234-9655-b595e7002853a" />
+    </DataInPort>
+    <DataInPort Name="X4" Guid="a94901518-a4f2-42ce-a756-9160729cb489a" DataFormatType="BNR" ParameterSize="16" RIULabel="d">
+      <Trans_Ref SrcName="EF_FCS_Embeddedfunction7.INSTANCE_1.Output" SrcGuid="a99085a65-ef75-4234-9655-b595e7002853a" />
+    </DataInPort>
+    <DataOutPort Name="Y" Guid="ac053e7a8-9690-4c43-af3c-ec4816c58bcba" DataFormatType="SINT" ParameterSize="16" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_1" Guid="a1519474b-068e-44ac-bc6d-7881e113e3aba" RIUTemplate="41007" SequenceNumber="1" TemplateInstance="41007_T01" UDC="Constant=5;">
+    <DataOutPort Name="Output" Guid="a99085a65-ef75-4234-9655-b595e7002853a" DataFormatType="BNR" ParameterSize="16" RIULabel="a" />
+  </TransFcn>
+</EmbFcn>

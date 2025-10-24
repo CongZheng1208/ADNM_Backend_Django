@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<RemoteGateway Name="RGW12_A664_In" Guid="ae70f447a-8376-474f-bf27-5ae7aa99c28ca" XsdVersion="8.8" Hardware="RDIU_12">
+  <HFQueuingPort Name="piHFQ_HF_AHMUINSTANCE_1" Guid="ae3b28256-1158-4723-8cc4-f797debaf068a" ActivityTimeout="75" Direction="Destination" MessageSize="524" Networks="Both" PathName="VLPath0" QueueLength="2" SamplePeriod="80">
+    <Dataflow_Ref SrcName="HF_AHMUINSTANCE.poHFQ_AHMU_IHDC_A429_Dataload" SrcGuid="af4b00d50-4067-495e-9367-7360550c3355a" />
+  </HFQueuingPort>
+  <HFSamplingPort Name="piHFS_HF_AHMUINSTANCE_1" Guid="af9a53d10-a97e-4ed2-847b-b7532355df82a" ActivityTimeout="3000" Direction="Destination" MessageSize="92" Networks="Both" PathName="VLPath3" SamplePeriod="40">
+    <Dataflow_Ref SrcName="HF_AHMUINSTANCE.poAIRCRAFT_STATUS_A429" SrcGuid="a19423c1c-0289-4098-b090-7a125b1feffba" />
+  </HFSamplingPort>
+  <HFSamplingPort Name="piHFS_RGW03_poHFS_RGW_Daisy_Chain_2" Guid="ad5072123-760d-46b3-9dc6-6c5ab75ad030a" ActivityTimeout="3840" Direction="Destination" MessageSize="84" Networks="Both" PathName="VLPath10" SamplePeriod="40">
+    <Dataflow_Ref SrcName="RGW03_NonA664_In.poHFS_RGW_Daisy_Chain_2" SrcGuid="a29bba47b-36d6-40b5-bb48-9d7896f91abba" />
+  </HFSamplingPort>
+  <HFSamplingPort Name="piHFS_RGW04_poHFS_RGW_Daisy_Chain_1" Guid="a70a78d4b-28e0-4e21-8969-98d630927544a" ActivityTimeout="3840" Direction="Destination" MessageSize="60" Networks="Both" PathName="VLPath13" SamplePeriod="20">
+    <Dataflow_Ref SrcName="RGW04_NonA664_In.poHFS_RGW_Daisy_Chain_1" SrcGuid="a38cad784-7414-4116-921a-0ec9fad3d917a" />
+  </HFSamplingPort>
+  <HFSamplingPort Name="piHFS_RGW06_poHFS_RGW_Daisy_Chain_1" Guid="a628cf318-7d6b-44b4-9219-d883eceac9d8a" ActivityTimeout="3840" Direction="Destination" MessageSize="36" Networks="Both" PathName="VLPath2" SamplePeriod="20">
+    <Dataflow_Ref SrcName="RGW06_NonA664_In.poHFS_RGW_Daisy_Chain_1" SrcGuid="ae5cc18e1-1b1f-4566-ba72-deea6e6ea86da" />
+  </HFSamplingPort>
+  <HFSamplingPort Name="piHFS_RGW07_poHFS_RGW_Daisy_Chain_2" Guid="a045ea2c6-06ef-4163-9209-8029c857c739a" ActivityTimeout="3840" Direction="Destination" MessageSize="148" Networks="Both" PathName="VLPath21" SamplePeriod="20">
+    <Dataflow_Ref SrcName="RGW07_NonA664_In.poHFS_RGW_Daisy_Chain_2" SrcGuid="a9c910416-18a2-453a-83c7-65c18a1681a7a" />
+  </HFSamplingPort>
+  <HFQueuingPort Name="piHFQ_ARS_2A_APP_1" Guid="a7eeaccee-6320-4f9b-bba1-12a1734912efa" ActivityTimeout="30" Direction="Destination" MessageSize="12" Networks="A" PathName="VLPath8" QueueLength="5" SamplePeriod="5">
+    <Dataflow_Ref SrcName="ARS_2A_APP.HEARTBEAT_10M_TX" SrcGuid="aad176743-269d-40b9-805e-59d92a8994a4a" />
+  </HFQueuingPort>
+  <HFQueuingPort Name="piHFQ_ARS_2B_APP_1" Guid="aee4a9add-80fd-4f63-931c-f437eb8c0149a" ActivityTimeout="30" Direction="Destination" MessageSize="12" Networks="B" PathName="VLPath6" QueueLength="5" SamplePeriod="5">
+    <Dataflow_Ref SrcName="ARS_2B_APP.HEARTBEAT_10M_TX" SrcGuid="a433f43f4-4fbb-4af3-bd55-c214faa69c57a" />
+  </HFQueuingPort>
+  <HFSamplingPort Name="poHFS_IMA_Msg2_HB" Guid="aefc3464a-1711-4aeb-9e85-140da820439fa" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="1280">
+    <A664Message Name="A664Msg_IMA_Msg2_HB" Guid="a946727c3-b377-4c5a-b251-067c588977cfa" EdeEnable="True" MessageOverhead="32" MessagePad="31" MessageSize="12" MsgDataProtocolType="Parametric data" SubVLID="2" TransmissionIntervalMinimum="1280" VLID="33476">
+      <DS Name="FSS_1" Guid="a9165245a-5669-4c21-bd39-917bd4f18fd7a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB_1" Guid="a3c7c860d-685e-4e7a-9000-120ac2fb1511a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" TransmissionIntervalMinimum="1280" />
+      </DS>
+      <DS Name="DS_1" Guid="ae015d6f4-f59d-42dd-97c1-5f395bd1408ca" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Switch_Heartbeat_Output" Guid="aaab5e4a1-a48b-48ce-83ae-f3a683abcdc8a" BitOffsetWithinDS="0" DataFormatType="DIS" ParameterSize="1" TransmissionIntervalMinimum="1280">
+          <Copy_Ref SrcName="EF_RDIU_12_Switch_Heartbeat.Switch_Heartbeat_Output" SrcGuid="aca9229bc-4eae-4adf-84b5-5130c9910207a" />
+          <Gw_Pub_Ref DestName="ARS_2A_APP.Heartbeat_Data_2" DestGuid="a357455bb-dec5-4799-9560-d370f239b707a" />
+        </DP>
+        <DP Name="Pad" Guid="abe46f9cf-15ef-46e8-a792-f048458e1047a" BitOffsetWithinDS="1" DataFormatType="PAD" ParameterSize="31" TransmissionIntervalMinimum="1280" />
+      </DS>
+    </A664Message>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFQ_ARS_2A_APP_1" SrcGuid="a7eeaccee-6320-4f9b-bba1-12a1734912efa" />
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFQ_ARS_2B_APP_1" SrcGuid="aee4a9add-80fd-4f63-931c-f437eb8c0149a" />
+  </HFSamplingPort>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_1" Guid="ae2c92870-24b1-483d-ad39-26bff70993daa" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="320">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_1" Guid="afc31a7ae-2091-4d4d-a877-9eb4666b0984a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="320">
+      <A429Word Name="L127_OMS_Flight_Phase_SDI_0" Guid="a4f02b086-c983-490d-aa71-c2769159fdaba">
+        <DP Name="Label" Guid="ab399e3ef-d024-4887-81ea-b5b640ca970ba" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="127" ParameterSize="8" TransmissionIntervalMinimum="320" />
+        <DP Name="SDI" Guid="ad9350330-fe33-4507-b453-7e71091ddbd4a" BitOffsetWithinDS="8" CodedSet="0=Flight_Number" DataFormatType="A429SDI" ParameterSize="2" TransmissionIntervalMinimum="320" />
+        <DP Name="Pad" Guid="a4b6a98bb-b60a-4ad4-b642-83074a7123dea" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="11" TransmissionIntervalMinimum="320" />
+        <DP Name="OMS_Flight_Phase" Guid="a2038dc81-194b-4496-bcae-942208f88dc3a" BitOffsetWithinDS="21" DataFormatType="UBNR" LsbRes="1" Multiplier="1" ParameterSize="8" TransmissionIntervalMinimum="320" Units="NOT APPLICABLE">
+          <Gw_Pub_Ref DestName="HF_IHDC.L127_FLIGHT_PHASE_B" DestGuid="a195ea375-a33c-4fbd-9858-30c12ece123ea" />
+        </DP>
+        <DP Name="SSM" Guid="a1f003f10-5e97-43d4-9971-a3ca6be682fea" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" TransmissionIntervalMinimum="320" Units="NOT APPLICABLE" />
+        <DP Name="PARITY" Guid="ab211a9ce-d8c6-44a1-bb74-7e2f2e57ee8ba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="320" />
+        <Copy_Ref SrcName="HF_AHMUINSTANCE.A429_Aircraft_Status_Msg.DS_6.L127_OMS_Flight_Phase" SrcGuid="ae8e304bc-85f9-4ea9-a98a-b230c7b45863a" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_HF_AHMUINSTANCE_1" SrcGuid="af9a53d10-a97e-4ed2-847b-b7532355df82a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_2" Guid="a4948ddf9-a875-41b0-b613-da23dde4b248a" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="80">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_2" Guid="a86afae66-e8db-458b-a913-60d18f7221cfa" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="80">
+      <A429Word Name="L351_EICAS_Message_2_SDI_1" Guid="acfbc2f5a-8c1c-4687-9ce0-4f3f872a46cba">
+        <DP Name="LABEL" Guid="a84de3ae7-f8ca-4f79-b856-88ef3d6f7565a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="351" ParameterSize="8" TransmissionIntervalMinimum="80" />
+        <DP Name="SDI" Guid="aad2ec14f-573e-4386-b1e6-bed14853d052a" BitOffsetWithinDS="8" CodedSet="1=XXX" DataFormatType="A429SDI" ParameterSize="2" TransmissionIntervalMinimum="80" />
+        <DP Name="BRK_NML_NO_DISPATCH" Guid="a017b388b-db6b-424e-9f1c-8b0c7510ea1da" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="BRK_EMER_FAIL" Guid="ae40271f3-3980-45de-9524-0fae5721a46da" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="BRK_LH_FAIL" Guid="a683213f3-3e8f-4498-8435-8a86e09a80fda" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="BRK_RH_FAIL" Guid="a79f3d2d2-cd1f-4122-a299-b18d49e80884a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="AUTO_BRK_RTO" Guid="ab32634f9-f6f7-46c0-ba21-5c0e0624bcbaa" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="AUTO_BRK_HI" Guid="a4355549e-ff52-4837-ba49-fc89e7ee8c01a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="AUTO_BRK_MED" Guid="a4f4be9d3-cbc3-4656-aa08-4790f1678e8da" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="AUTO_BRK_LO" Guid="aee8dd34f-3865-4a97-8ec8-5514876119c1a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="BRK_TEMP_FAIL" Guid="a34fc2fd9-dff8-440d-b4d4-26e991d6a185a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="BRK_TEMP_HOT" Guid="a9dd527be-ec6a-41fb-bb4b-14175c559845a" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="TIRE_PR_FAIL" Guid="a59d4ead7-aeb6-443e-af20-970e88b93da6a" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="TIRE_PR_ADVY" Guid="afc88f1c1-60d8-495f-b62e-cfa574d87125a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="PARK_BRK_ON" Guid="a27bfea5f-0efe-4ea7-b60c-e5fd64bc5cfba" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False">
+          <Gw_Pub_Ref DestName="HF_IHDC.L351_PARKING_BRAKE_ON_B" DestGuid="ab660bd4d-0a23-4b06-b46b-3fd6d1c13de3a" />
+        </DP>
+        <DP Name="BRK_ACC_PR_LOW" Guid="ac01a9582-f21a-4070-83a0-4df5ea08040fa" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="1=True" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=False" />
+        <DP Name="SSM" Guid="a0706ab15-7884-4979-b0db-03ba14d809aca" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" TransmissionIntervalMinimum="80" />
+        <DP Name="PARITY" Guid="a1a757aa9-4af3-443a-86af-b3b761f24b28a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="80" />
+        <Copy_Ref SrcName="RGW07_NonA664_In.A664Msg_RGW_Daisy_Chain_2.DS2.L351_EICAS_Message_2" SrcGuid="aed3a8869-538e-4bb7-9501-864eb5630aa5a" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_RGW07_poHFS_RGW_Daisy_Chain_2" SrcGuid="a045ea2c6-06ef-4163-9209-8029c857c739a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_3" Guid="ac90cff44-8788-4fe7-941c-c0cd3e9fc230a" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="80">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_3" Guid="a5fe9290e-e143-4455-939b-609b5ed150d9a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="80">
+      <A429Word Name="L273" Guid="aa8233856-4433-458c-bda0-886c5ecc1624a">
+        <DP Name="Label" Guid="a173bea67-17fb-4002-87f9-fd7c98028321a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="273" ParameterSize="8" TransmissionIntervalMinimum="80" />
+        <DP Name="Status" Guid="ad89f6e5a-cae9-4455-87f5-b482b52d3229a" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" TransmissionIntervalMinimum="80">
+          <Copy_Ref SrcName="RGW06_NonA664_In.A664Msg_RGW_Daisy_Chain_1.DS2.Status" SrcGuid="aee8920a8-b72e-4fb5-b031-e66c141e652ca" />
+          <Gw_Pub_Ref DestName="HF_IHDC.L273_APU_Fire_Ext_Sys_Armed_B" DestGuid="ac9a963e6-7965-41aa-8f62-78032fdacf41a" />
+        </DP>
+        <DP Name="SSM" Guid="ad57bc9e9-382c-49c7-8625-81db1323e82ca" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" TransmissionIntervalMinimum="80" />
+        <DP Name="PARITY" Guid="a4f68bd5e-b88e-4a29-a4c3-733893988231a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="80" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_RGW06_poHFS_RGW_Daisy_Chain_1" SrcGuid="a628cf318-7d6b-44b4-9219-d883eceac9d8a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_4" Guid="a780011d9-0d13-47ce-8ff0-0ada9e10ff12a" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="320">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_4" Guid="a50ba1fa6-af13-4ccb-89b5-84648f7d7a66a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="320">
+      <A429Word Name="L150_UTC_Time_SDI_0" Guid="a044bd82d-1b30-49e1-9978-d83e1608d52ca">
+        <DP Name="Label" Guid="a2b3d9bc3-d7ce-4091-b89d-2328042834a8a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="150" ParameterSize="8" TransmissionIntervalMinimum="320" />
+        <DP Name="SDI" Guid="ac73118e9-03dc-4c54-83d3-a252bc31234ca" BitOffsetWithinDS="8" CodedSet="0=Flight_Number" DataFormatType="A429SDI" ParameterSize="2" TransmissionIntervalMinimum="320" />
+        <DP Name="UTC_GNSS" Guid="a0ef2b107-a859-4366-a83d-21ba2499e700a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=GNSS system clock used as the source of time" ParameterSize="1" TransmissionIntervalMinimum="320" ZeroState="0=GNSS system clock not used as the source of time" />
+        <DP Name="UTC_Seconds" Guid="a8a780b49-3b40-4aea-99a0-0f16ee80dc17a" BitOffsetWithinDS="11" DataFormatType="UBNR" FullScaleRngMax="63" FullScaleRngMin="0" FuncRngMax="59" FuncRngMin="0" LsbRes="1" ParameterSize="6" TransmissionIntervalMinimum="320" Units="secs">
+          <Gw_Pub_Ref DestName="HF_IHDC.L150_UTC_TIME_SECONDS_B" DestGuid="aa20cb206-ad06-41af-b988-04abddc0ce31a" />
+        </DP>
+        <DP Name="UTC_Minutes" Guid="ada9ab52c-2179-4b0e-b788-cfc2d8548905a" BitOffsetWithinDS="17" DataFormatType="UBNR" FullScaleRngMax="63" FullScaleRngMin="0" FuncRngMax="59" FuncRngMin="0" LsbRes="1" ParameterSize="6" TransmissionIntervalMinimum="320" Units="minutes">
+          <Gw_Pub_Ref DestName="HF_IHDC.L150_UTC_TIME_MINUTES_B" DestGuid="a1b75274c-e959-4a0e-a872-f38de6506723a" />
+        </DP>
+        <DP Name="UTC_Hours" Guid="abf535a1d-5c55-49fe-b965-e00db5f52c83a" BitOffsetWithinDS="23" DataFormatType="UBNR" FullScaleRngMax="31" FullScaleRngMin="0" FuncRngMax="23" FuncRngMin="0" LsbRes="1" ParameterSize="5" TransmissionIntervalMinimum="320" Units="hrs">
+          <Gw_Pub_Ref DestName="HF_IHDC.L150_UTC_TIME_HOURS_B" DestGuid="addefb495-645c-47a6-8591-ab0b903cd5baa" />
+        </DP>
+        <DP Name="PAD" Guid="a6aed4f1e-82dc-4157-830e-ad43b427d20aa" BitOffsetWithinDS="28" DataFormatType="PAD" ParameterSize="1" TransmissionIntervalMinimum="320" />
+        <DP Name="SSM" Guid="a2f72f56a-c58d-491e-8215-3af364af197ea" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" TransmissionIntervalMinimum="320" />
+        <DP Name="PARITY" Guid="a7f7b7671-562a-46f8-9c6d-7fdc11cbf57ca" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="320" />
+        <Copy_Ref SrcName="HF_AHMUINSTANCE.A429_Aircraft_Status_Msg.DS_4.L150_UTC_Time" SrcGuid="a9763ed7b-844b-4273-9f50-cea572e3bd33a" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_HF_AHMUINSTANCE_1" SrcGuid="af9a53d10-a97e-4ed2-847b-b7532355df82a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_5" Guid="a9e2abf6e-6b5d-41a8-ae1b-f60a12558856a" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="320">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_5" Guid="a7e89df48-3fb8-477c-b46b-e4ec22e47d31a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="320">
+      <A429Word Name="L260_UTC_Date_SDI_0" Guid="a09d7a447-aed4-463b-b437-8cde928082dca">
+        <DP Name="Label" Guid="a51191766-af12-4186-9291-5bdbc93a3c74a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="260" ParameterSize="8" TransmissionIntervalMinimum="320" />
+        <DP Name="SDI" Guid="ae3648df4-99b3-4e4f-a973-35848e739b71a" BitOffsetWithinDS="8" CodedSet="0=Flight_Number" DataFormatType="A429SDI" ParameterSize="2" TransmissionIntervalMinimum="320" />
+        <DP Name="Units_of_Years" Guid="a0cad8a80-04df-4f45-83a7-c1a540c05ff5a" BitOffsetWithinDS="10" DataFormatType="BCD" Multiplier="1" ParameterSize="4" TransmissionIntervalMinimum="320" Units="years">
+          <Gw_Pub_Ref DestName="HF_IHDC.L260_UTC_DATE_UNITS_OF_YEARS_B" DestGuid="a6cb7a19f-e348-4779-bbc4-12e9304159a8a" />
+        </DP>
+        <DP Name="Tens_of_Years" Guid="a4d44b7d4-4b31-4ccd-8651-eba6055b334aa" BitOffsetWithinDS="14" DataFormatType="BCD" Multiplier="10" ParameterSize="4" TransmissionIntervalMinimum="320" Units="years">
+          <Gw_Pub_Ref DestName="HF_IHDC.L260_UTC_DATE_TENS_OF_YEARS_B" DestGuid="adf7a7ad5-f930-4ad2-a7fb-e853f2041f89a" />
+        </DP>
+        <DP Name="Units_of_Months" Guid="a40012818-0594-45e2-8e66-a0b476721bd2a" BitOffsetWithinDS="18" DataFormatType="BCD" Multiplier="1" ParameterSize="4" TransmissionIntervalMinimum="320" Units="months">
+          <Gw_Pub_Ref DestName="HF_IHDC.L260_UTC_DATE_UNITS_OF_MONTHS_B" DestGuid="a3a05615c-a95a-458d-adcb-e010fa0b91d2a" />
+        </DP>
+        <DP Name="Tens_of_Months" Guid="af6318fc6-ce68-420b-8014-765a22798e02a" BitOffsetWithinDS="22" DataFormatType="BCD" Multiplier="10" ParameterSize="1" TransmissionIntervalMinimum="320" Units="months">
+          <Gw_Pub_Ref DestName="HF_IHDC.L260_UTC_DATE_TENS_OF_MONTHS_B" DestGuid="a69681075-81b7-4942-b58e-2558b89ff7a6a" />
+        </DP>
+        <DP Name="Units_of_Days" Guid="af2aad0f4-39f8-46a7-85a9-3d6533f76a29a" BitOffsetWithinDS="23" DataFormatType="BCD" Multiplier="1" ParameterSize="4" TransmissionIntervalMinimum="320" Units="days">
+          <Gw_Pub_Ref DestName="HF_IHDC.L260_UTC_DATE_UNITS_OF_DAYS_B" DestGuid="acc0f9f78-80d9-4747-8773-d421633564d5a" />
+        </DP>
+        <DP Name="Tens_of_Days" Guid="a98982351-a3a8-472e-91e1-b71086f7da2ca" BitOffsetWithinDS="27" DataFormatType="BCD" Multiplier="10" ParameterSize="2" TransmissionIntervalMinimum="320" Units="days">
+          <Gw_Pub_Ref DestName="HF_IHDC.L260_UTC_DATE_TENS_OF_DAYS_B" DestGuid="a8ab967b9-eecd-415d-92b6-e2f30e16cf55a" />
+        </DP>
+        <DP Name="SSM" Guid="a555b3760-26ac-41b8-9fa4-735904925eb4a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BCD" ParameterSize="2" TransmissionIntervalMinimum="320" Units="NOT APPLICABLE" />
+        <DP Name="PARITY" Guid="a591eb1c9-85b2-442a-ad32-c1373dd17c87a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="320" />
+        <Copy_Ref SrcName="HF_AHMUINSTANCE.A429_Aircraft_Status_Msg.DS_7.L260_UTC_Date" SrcGuid="a14e6d3ea-e968-4093-93ad-0ce5da9627a8a" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_HF_AHMUINSTANCE_1" SrcGuid="af9a53d10-a97e-4ed2-847b-b7532355df82a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_6" Guid="ab708b63d-328d-476e-9d1a-1b004ad8e3d0a" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="80">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_6" Guid="abb48fe27-37ad-4206-8153-99986a607b78a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="80">
+      <A429Word Name="L271" Guid="afbe215d3-21af-4260-b5af-641ed448d9a1a">
+        <DP Name="LABEL" Guid="a72bf1470-6a53-45dd-ac72-a2652e740e29a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="271" ParameterSize="8" TransmissionIntervalMinimum="80" />
+        <DP Name="Status" Guid="ab01fd64b-5902-4ac2-9b22-0c20e8dec7dda" BitOffsetWithinDS="10" DataFormatType="DIS" Label="271" ParameterSize="1" TransmissionIntervalMinimum="80">
+          <Copy_Ref SrcName="RGW04_NonA664_In.A664Msg_RGW_Daisy_Chain_1.DS2.Status" SrcGuid="a152a8c5f-0d48-4fae-a67f-1f414a8f8044a" />
+          <Gw_Pub_Ref DestName="HF_IHDC.L271_PIT_ACTIVE_B" DestGuid="a9ca5e2f3-6b9f-4428-bba7-0ca73053665fa" />
+        </DP>
+        <DP Name="SSM" Guid="afdbee0b1-f708-4528-bc54-ddd1275c3a19a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" TransmissionIntervalMinimum="80" />
+        <DP Name="PARITY" Guid="a468144d9-c41e-43f5-a462-c8382664622ca" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="80" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_RGW04_poHFS_RGW_Daisy_Chain_1" SrcGuid="a70a78d4b-28e0-4e21-8969-98d630927544a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_7" Guid="ace6f7297-38a5-4b78-b484-44e91dde57cba" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="80">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_7" Guid="a4b910337-b586-4ca5-b235-c920dd60797ea" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="80">
+      <A429Word Name="L272" Guid="a4f975c99-10e9-44e6-8c41-d060c55b92e7a">
+        <DP Name="LABEL" Guid="a152bbef3-012b-4cf5-ba32-c5ded6ec4257a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="272" ParameterSize="8" TransmissionIntervalMinimum="80" />
+        <DP Name="Status" Guid="a5627a7bb-a0cb-4999-b589-aeea1fe61b79a" BitOffsetWithinDS="10" DataFormatType="DIS" Label="272" ParameterSize="1" TransmissionIntervalMinimum="80">
+          <Copy_Ref SrcName="RGW06_NonA664_In.A664Msg_RGW_Daisy_Chain_1.DS1.Status" SrcGuid="a5d5bfb31-65d7-450e-ba10-ca9b0d116a75a" />
+          <Gw_Pub_Ref DestName="HF_IHDC.L272_FWD_CARGO_FIRE_EXT_SYS_ARMED_B" DestGuid="aa7d24c85-b620-48a7-844d-2c8bf4dc591ea" />
+        </DP>
+        <DP Name="Status_From_DISC_AFT_CARGO_FIRE_EXT_SYS_ARMED_HF_CARGO_FCP" Guid="a6311acb1-c410-41b1-ae87-ffab0dc6eab1a" BitOffsetWithinDS="11" DataFormatType="DIS" Label="272" ParameterSize="1" TransmissionIntervalMinimum="80">
+          <Copy_Ref SrcName="RGW04_NonA664_In.A664Msg_RGW_Daisy_Chain_1.DS1.Status" SrcGuid="ab3720039-8c56-4a4b-b569-601b21ebbcd9a" />
+          <Gw_Pub_Ref DestName="HF_IHDC.L272_AFT_CARGO_FIRE_EXT_SYS_ARMED_B" DestGuid="a50c97d88-b85b-4a83-b33c-6a2190a1243ea" />
+        </DP>
+        <DP Name="SSM" Guid="a4bcb36bc-0732-443e-ae41-9ac34a8ea91ba" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" TransmissionIntervalMinimum="80" />
+        <DP Name="PARITY" Guid="a334fe43c-fab3-4baa-81ea-64c92ca47017a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="80" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_RGW04_poHFS_RGW_Daisy_Chain_1" SrcGuid="a70a78d4b-28e0-4e21-8969-98d630927544a" />
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_RGW06_poHFS_RGW_Daisy_Chain_1" SrcGuid="a628cf318-7d6b-44b4-9219-d883eceac9d8a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_8" Guid="a9fe968d0-13fe-49a9-af21-1915e974f0d0a" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="80">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_8" Guid="a9f775c57-8659-4573-bd64-d8e5046d4839a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="80">
+      <A429Word Name="L275_Consolidated_WOW_Data_SDI_2" Guid="a8102c3a6-de79-41a1-ac21-525a22697b9ea">
+        <DP Name="LABEL" Guid="a769711fc-9d99-424a-8a60-1c8392ac2610a" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="275" ParameterSize="8" TransmissionIntervalMinimum="80" />
+        <DP Name="SDI" Guid="a9680023c-82e0-478b-99d8-09852617f57ea" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="8" CodedSet="2=XXX" DataFormatType="A429SDI" ParameterSize="2" TransmissionIntervalMinimum="80" />
+        <DP Name="Spare1" Guid="afe3cc386-c9d5-4177-90c5-8676ca2dfdb2a" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="10" DataFormatType="SPAR" ParameterSize="1" TransmissionIntervalMinimum="80" />
+        <DP Name="All_Gear_WOW" Guid="a398b79e2-8919-4ce1-a14c-aa1b55360aada" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=WOW;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not WOW">
+          <Gw_Pub_Ref DestName="HF_IHDC.L275_All_Gear_WOW_B" DestGuid="ac1900b25-5280-4edb-8cf3-bce7ea558596a" />
+        </DP>
+        <DP Name="MLG_WOW_LH_RH" Guid="a5afa2e21-3b9b-4425-a2ba-85d55deaa28ea" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=WOW;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not WOW" />
+        <DP Name="GR_WOFFW" Guid="a522151d6-13a6-4b23-91bd-a4e05a401879a" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=WOFFW;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not WOFFW;" />
+        <DP Name="Spare2" Guid="aac4e2525-471e-4e8a-b660-07cd59ab49ffa" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="14" DataFormatType="SPAR" ParameterSize="1" TransmissionIntervalMinimum="80" />
+        <DP Name="NLG_Uplock_Switch_Off_Mon_LGCU1_Only" Guid="aedd06dc8-3356-4ab0-b7bb-d2ba1bd0475da" Notes="LGCU1 Only" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=in OFF Posn;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not in OFF Posn;" />
+        <DP Name="MLG_RH_Uplock_Switch_Off_Mon_LGCU2_Only" Guid="a12ab5bac-963d-4cda-a2da-cdf009fc3093a" Notes="LGCU2 Only" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=in OFF Posn;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not in OFF Posn;" />
+        <DP Name="MLG_LH_Uplock_Switch_Off_Mon_LGCU2_Only" Guid="a6e940b16-e44d-468a-b7c2-bf3d4d36d7aca" Notes="LGCU2 Only" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=in OFF Posn;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not in OFF Posn;" />
+        <DP Name="NLG_Door_Uplock_Switch_Off_Mon_LGCU1_Only" Guid="a97d129cc-aa4a-4ae7-b279-cb9cc8e360d4a" Notes="LGCU1 Only" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=in OFF Posn;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not in OFF Posn;" />
+        <DP Name="MLG_RH_Door_Uplock_Switch_Off_Mon_LGCU1_Only" Guid="ad10f2e43-21aa-4b70-b2b5-a418bb2c2dfea" Notes="LGCU1 Only" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=in OFF Posn;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not in OFF Posn;" />
+        <DP Name="MLG_LH_Door_Uplock_Switch_Off_Mon_LGCU1_Only" Guid="a5cd66581-b171-4369-ae31-8c0ad63a225da" Notes="LGCU1 Only" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=in OFF Posn;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0=not in OFF Posn;" />
+        <DP Name="Spare4" Guid="a38c9686f-03ff-4d19-b76c-f51c5ec5f207a" Notes="LGCU1 Only" BitOffsetWithinDS="21" DataFormatType="SPAR" ParameterSize="1" TransmissionIntervalMinimum="80" />
+        <DP Name="DI_MON_AES_GND_DISC" Guid="ac2632e68-365c-4de6-9caa-9b3702069dcba" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="1=GND disconnected;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0 = GND connected;" />
+        <DP Name="DI_AES_28V_EN_LGCU2_Only" Guid="ad5b5f9b4-e7f7-454e-bc47-d3c8afbca5e4a" Notes="LGCU2 Only" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=28V enabled;" ParameterSize="1" TransmissionIntervalMinimum="80" ZeroState="0 = 28V not enabled;" />
+        <DP Name="Spare3" Guid="a56c250a8-0e6d-4dc3-b810-1074e84a133da" Notes="LGCU2 Only" BitOffsetWithinDS="24" DataFormatType="SPAR" ParameterSize="5" TransmissionIntervalMinimum="80" />
+        <DP Name="SSM" Guid="ab97a7608-1db8-4d0e-a773-72c8795f8cb1a" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" TransmissionIntervalMinimum="80" />
+        <DP Name="PARITY" Guid="aa2b900e4-0034-47ad-adde-77e7dfe3c013a" Notes="LGCU1 and LGCU2 Both" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="80" />
+        <Copy_Ref SrcName="RGW03_NonA664_In.A664Msg_RGW_Daisy_Chain_2.DS14.L275_Consolidated_WOW_Data" SrcGuid="a66c29e6b-9389-4c9c-a93f-809e174036b5a" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_RGW03_poHFS_RGW_Daisy_Chain_2" SrcGuid="ad5072123-760d-46b3-9dc6-6c5ab75ad030a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_9" Guid="a9f54d1b0-57e3-445f-bd8e-c88e95342d05a" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="320">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_9" Guid="aff0055fe-5110-4d1d-86af-836e3ac91892a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="320">
+      <A429Word Name="L301_Aircraft_Reg_Number_C1_C2_C3_SDI_0" Guid="acc03f68b-f292-4bbc-b134-ccbfe2a85ea6a">
+        <DP Name="Label" Guid="a428aeb5b-12bc-4379-a72e-afac060a1ce0a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="301" ParameterSize="8" TransmissionIntervalMinimum="320" />
+        <DP Name="SDI" Guid="a3a2d3fe9-0b19-480c-9bb9-90196fd319d4a" BitOffsetWithinDS="8" CodedSet="0=Aircraft_Reg" DataFormatType="A429SDI" ParameterSize="2" TransmissionIntervalMinimum="320" />
+        <DP Name="Aircraft_Reg_Number_Char_1" Guid="a23825898-aa9f-4893-a828-6cf0e5ae6d99a" BitOffsetWithinDS="10" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L301_AC_REGISTRATION_NUM_1_B" DestGuid="a2a347303-caa4-4b60-9b96-f732318e48b0a" />
+        </DP>
+        <DP Name="Aircraft_Reg_Number_Char_2" Guid="a3ccda193-11a1-4a29-a7d0-b361d7a32d17a" BitOffsetWithinDS="17" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L301_AC_REGISTRATION_NUM_2_B" DestGuid="a93dfd1de-06eb-4f03-baa6-0ef85e83aa78a" />
+        </DP>
+        <DP Name="Aircraft_Reg_Number_Char_3" Guid="ae93cfea2-a27c-4230-bdf1-a056369019a6a" BitOffsetWithinDS="24" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L301_AC_REGISTRATION_NUM_3_B" DestGuid="ab8cf977f-1802-4a80-9796-bbf959f9f79ca" />
+        </DP>
+        <DP Name="PARITY" Guid="ab74b2648-b8b6-4aa7-827a-078eb2524d24a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="320" />
+        <Copy_Ref SrcName="HF_AHMUINSTANCE.A429_Aircraft_Status_Msg.DS_14.L301_Aircraft_Reg_Number_C1_C2_C3" SrcGuid="ad94e390d-573d-48ce-a0a4-bd314f275efba" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_HF_AHMUINSTANCE_1" SrcGuid="af9a53d10-a97e-4ed2-847b-b7532355df82a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_10" Guid="a67b68ea8-4f51-4f66-90a7-f97af9a517f1a" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="320">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_10" Guid="abb523a8c-15f4-4200-9389-340fe314ecc1a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="320">
+      <A429Word Name="L302_Aircraft_Reg_Number_C4_C5_C6_SDI_0" Guid="a5554721f-6545-43d4-a335-7f3ce0d1916aa">
+        <DP Name="Label" Guid="a2f2275af-e3b5-4b6e-bc30-6b328cbcd944a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="302" ParameterSize="8" TransmissionIntervalMinimum="320" />
+        <DP Name="SDI" Guid="af4336b44-befd-4f6f-8771-5f5d16ba9fe2a" BitOffsetWithinDS="8" CodedSet="0=Aircraft_Reg" DataFormatType="A429SDI" ParameterSize="2" TransmissionIntervalMinimum="320" />
+        <DP Name="Aircraft_Reg_Number_Char_4" Guid="a79862340-5b3a-462b-89c9-8b3f2910f8f3a" BitOffsetWithinDS="10" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L302_AC_REGISTRATION_NUM_4_B" DestGuid="adb104231-09ab-4f64-8754-de74462449e7a" />
+        </DP>
+        <DP Name="Aircraft_Reg_Number_Char_5" Guid="a586b6880-c096-42e5-a9e2-8f49e0030374a" BitOffsetWithinDS="17" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L302_AC_REGISTRATION_NUM_5_B" DestGuid="a451243c9-0ae0-401f-9c6f-9b79fa6280b1a" />
+        </DP>
+        <DP Name="Aircraft_Reg_Number_Char_6" Guid="a0c934826-82a0-4bfd-9615-eb576036b6b9a" BitOffsetWithinDS="24" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L302_AC_REGISTRATION_NUM_6_B" DestGuid="a40abcbd1-270a-4488-8d8d-318a148f7623a" />
+        </DP>
+        <DP Name="PARITY" Guid="a2747575a-c16e-4aab-908a-7e08ad79013ca" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="320" />
+        <Copy_Ref SrcName="HF_AHMUINSTANCE.A429_Aircraft_Status_Msg.DS_15.L302_Aircraft_Reg_Number_C4_C5_C6" SrcGuid="af57a08cd-94d9-4a4a-8265-ff3f5e840011a" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_HF_AHMUINSTANCE_1" SrcGuid="af9a53d10-a97e-4ed2-847b-b7532355df82a" />
+  </A429Port>
+  <A429Port Name="poA429_40006_A01_HF_IHDC_11" Guid="aaed9fa80-5707-4400-b65e-7d0f6489269ba" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="320">
+    <A429Channel Name="A429Msg_40006_A01_HF_IHDC_11" Guid="ab1b932ba-f797-47cb-a98b-69469c6d7643a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="320">
+      <A429Word Name="L303_Aircraft_Reg_Number_C7_C8_C9_SDI_0" Guid="adfb1e332-3d6a-4cf5-9170-c9507204b164a">
+        <DP Name="Label" Guid="ad4e5e6f4-b12e-4505-a2a5-a78141756342a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="303" ParameterSize="8" TransmissionIntervalMinimum="320" />
+        <DP Name="SDI" Guid="af57971e9-2ade-40d9-abde-3f0fed2a58f8a" BitOffsetWithinDS="8" CodedSet="0=Aircraft_Reg" DataFormatType="A429SDI" ParameterSize="2" TransmissionIntervalMinimum="320" />
+        <DP Name="Aircraft_Reg_Number_Char_7" Guid="aaeec2664-e548-4e1c-81fe-f4127a9c39dda" BitOffsetWithinDS="10" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L303_AC_REGISTRATION_NUM_7_B" DestGuid="ad5a3d01f-84ab-444f-8167-6cd0a4f3adbba" />
+        </DP>
+        <DP Name="Aircraft_Reg_Number_Char_8" Guid="a8d61e856-8dba-490b-8a6c-3fa25bf5b3b7a" BitOffsetWithinDS="17" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L303_AC_REGISTRATION_NUM_8_B" DestGuid="ad42e6598-82e4-405f-a8e3-2919c68ab93aa" />
+        </DP>
+        <DP Name="Aircraft_Reg_Number_Char_9" Guid="a0de61490-5934-40a4-a9fa-e86ff00071a4a" BitOffsetWithinDS="24" DataFormatType="ISO-5" ParameterSize="7" TransmissionIntervalMinimum="320">
+          <Gw_Pub_Ref DestName="HF_IHDC.L303_AC_REGISTRATION_NUM_9_B" DestGuid="ac1532e09-8104-46fd-bbde-a016cb257721a" />
+        </DP>
+        <DP Name="PARITY" Guid="ae0fe5656-efac-466b-8365-f5c4cfef81bba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" TransmissionIntervalMinimum="320" />
+        <Copy_Ref SrcName="HF_AHMUINSTANCE.A429_Aircraft_Status_Msg.DS_16.L303_Aircraft_Reg_Number_C7_C8_C9" SrcGuid="a558e79fe-b3c7-4037-9c22-0a76c5225782a" />
+      </A429Word>
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFS_HF_AHMUINSTANCE_1" SrcGuid="af9a53d10-a97e-4ed2-847b-b7532355df82a" />
+  </A429Port>
+  <A429Port Name="poA429_BLK_40006_A01_HF_IHDC_1" Guid="a9fce3875-e5d9-4ea9-8c1a-9a9f338f759ca" Direction="Source" Physical="RDIU_12.40006_A01" RefreshPeriod="80">
+    <A429Channel Name="A429Msg_BLK_40006_A01_HF_IHDC_1" Guid="ab1379d73-94b2-478d-a313-b65ec52e6a08a" A429ProtocolType="Block-Oriented" TransmissionIntervalMinimum="80">
+      <Copy_Ref SrcName="HF_AHMUINSTANCE.AHMU_IHDC_DL_Message.DS_1" SrcGuid="a0011b6dc-2b12-4c1a-a4fa-dd0140de2565a" />
+      <Gw_Pub_Ref DestName="HF_IHDC.L261_BLK_DATA_LOAD_RB" DestGuid="aa074599a-05d6-4b97-8941-db4e6e6922c2a" />
+    </A429Channel>
+    <Gateway_Ref SrcName="RGW12_A664_In.piHFQ_HF_AHMUINSTANCE_1" SrcGuid="ae3b28256-1158-4723-8cc4-f797debaf068a" />
+  </A429Port>
+</RemoteGateway>

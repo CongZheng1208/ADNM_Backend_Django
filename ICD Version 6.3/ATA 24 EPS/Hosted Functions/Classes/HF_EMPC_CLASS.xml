@@ -1,0 +1,801 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<HostedFunctionClass Name="HF_EMPC_CLASS" Guid="a4b26232e-2d27-4b59-88d3-ac9f2cb696fba" XsdVersion="8.8" ATA="24xxxx">
+  <AnalogPort Name="piDISC_AIRSPEED_EMPC_1" Guid="a88886a0a-391b-448c-895d-dfd0dc019735a" Direction="Destination" RIUTemplate="40012" SamplePeriod="160" UDC="Command inversion=1">
+    <RP Name="AIRSPEED_EMPC_1" Guid="a9498d314-a7c9-416e-9403-e60f707ddd79a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="350" />
+  </AnalogPort>
+  <AnalogPort Name="piDISC_AIRSPEED_EMPC_2" Guid="a899263b5-ffd1-4fce-bacb-78fe517ffef8a" Direction="Destination" RIUTemplate="40012" SamplePeriod="160" UDC="Command inversion=2">
+    <RP Name="AIRSPEED_EMPC_2" Guid="abf27e15a-5cc4-400d-b060-cb5358d86fb4a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="240" />
+  </AnalogPort>
+  <A429Port Name="po429_EMPC_1000" Guid="a467aea93-ca49-4df6-9986-6840fdc38eb5a" ActivityTimeout="3000" Direction="Source" RefreshPeriod="1000">
+    <A429Channel Name="EMPC_A429_Tx_Msg" Guid="aeaebf909-a28a-4ecb-bdec-f64be745dfcda" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="1000">
+      <A429Word Name="L257_EMPC_BIT_Reserve_Message" Guid="a96a2fddd-28b9-454c-b1d7-d2eff5a59e6ba">
+        <DP Name="LABEL" Guid="adf1f8cad-dcb7-4bd0-ab3c-b95188fded20a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="257" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="ade74b524-4f4e-4f20-9c3d-f78cf71a469ca" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LWOW_IN_FAILED" Guid="a3162b94e-15e7-424e-b2a9-dc0105ac1709a" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RWOW_IN_FAILED" Guid="af7dd2e9d-98f7-452c-9962-d417895093e5a" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_CAS_ABOVE_80KTS_FAILED" Guid="a3d143062-1bc7-4e26-85b5-89d5417cf0f2a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_CAS_BELOW_170KTS_FAILED" Guid="aa1666159-efb7-44b2-a807-74e6bc105c36a" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LWOW_AUX_FAILED" Guid="a8684cbe5-7c1b-45ad-8ed1-bc7ac9d69649a" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RWOW_AUX_FAILED" Guid="a0bbd4870-8bd7-4cc5-ba12-96e959443aa0a" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LGC_AUX_FAILED" Guid="a0aa28aac-c24c-4a98-812d-3662fe44a072a" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RGC_AUX_FAILED" Guid="a62865e8a-5ab5-48f5-b17c-cd864a1b9ec3a" BitOffsetWithinDS="17" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DC_ESS_TRANSFER_BUS_RAW_TRUE" Guid="acf1bf121-cdff-401c-9acd-773a7450ce87a" BitOffsetWithinDS="18" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AUTODPLY_STIM_FAILED" Guid="a1648670f-e43b-4f52-9e0b-d1223fe5870ea" BitOffsetWithinDS="19" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AUTODPLY_STIM_OPEN_COIL" Guid="a880eb937-6603-43ff-bb34-403bcb0b8918a" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AGC_AUX_FAILED" Guid="af95feaa6-c150-4735-bfe9-3e6b4c3d0b6ca" BitOffsetWithinDS="21" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="COMMS_ETRU_TEMP_CBIT_FAILED" Guid="aa998374e-5ed0-4fde-98d9-3d912b8dcb05a" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_FAILED_ETRUC_DRV" Guid="a58c9caa2-6711-499e-b89f-5c5148d50551a" BitOffsetWithinDS="23" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_FAILED_RACETR_DRV" Guid="ab1e3a09d-2c24-495d-8dda-8540660a359ea" BitOffsetWithinDS="24" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_FAILED_LACETR_DRV" Guid="a04792513-1879-452d-80f5-7c9f15073081a" BitOffsetWithinDS="25" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_FAILED_AC1ER_DRV" Guid="a542d34e9-b820-4d89-93aa-6f7d8eeb0b5ca" BitOffsetWithinDS="26" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LTRUC_AUX_FAILED" Guid="a7ce0c27c-5b48-4d42-af2f-33104ba5bc7ba" BitOffsetWithinDS="27" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_29" Guid="a8b8c7b10-d3c9-48ee-b7f1-cc256668366ea" BitOffsetWithinDS="28" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="ac3b05946-74e6-473e-8779-398f2eded0a9a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a1d57e70b-0061-4e4b-86f6-3b7bbcc23acfa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="EMPC_CONTACTOR_FAILURES" Guid="a31c4efbd-3074-4516-8747-7cbbe7fe6120a">
+        <DP Name="LABEL" Guid="abadb4df2-86a7-4367-8c58-a88d585b4da0a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="354" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a8de14e3f-55a4-45e8-8288-161c3b79bebba" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_RIPPLE_FAILED" Guid="a175b4a9e-8b4c-4e67-8d7b-cebe86df426ea" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_CAL_AIRSPEED_1_FAILED" Guid="a1c0b7da1-ae87-4463-bd8f-532820b2abe2a" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AUTO_DEPLOY_SHORTED_FAILED" Guid="a439c4354-46d0-4256-831e-35e55bb3fd91a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_RIPPLE_TRUE" Guid="af66f39fb-7033-43b8-8a59-e856a0bd32c9a" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AC1ER_SHORTED_FAILED" Guid="a0eab575c-46b3-4048-906c-665bad4a1a41a" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_CAL_AIRSPEED_2_FAILED" Guid="aba2086f7-fc7a-4dec-8aa5-f1a6260e9dc4a" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMCP_AC1ER_AUX_IN_FAILED" Guid="a959d02ae-11d7-4e4f-b501-267d851aa224a" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LACETR_AUX_IN_FAILED" Guid="a495339f9-58d6-429a-873e-a1533eddc070a" BitOffsetWithinDS="17" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RACETR_AUX_IN_FAILED" Guid="abfdcbc2d-be17-4aa2-833b-12957d6b721ea" BitOffsetWithinDS="18" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRUC_AUX_IN_FAILED" Guid="a12f6f183-75d8-4cf2-92ef-fc639ce921dca" BitOffsetWithinDS="19" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RACETR_FAILED" Guid="a36ad5762-774e-4698-adf1-4db4ea386ed2a" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AUTO_DEPLOY_OPEN_COIL" Guid="a24378db0-f7e5-4f59-94a8-fb79d7a514c5a" BitOffsetWithinDS="21" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMCP_AC1ER_FAILED" Guid="a9ef3e549-a4e4-413b-8388-6e9597c5cb27a" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AGC_AUX_IN_FAILED" Guid="a63ac1387-47e1-46e3-b2e7-114201cf600fa" BitOffsetWithinDS="23" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RACETR_SHORTED_FAILED" Guid="aacd3b03a-2ea2-42f2-bbc7-bc75dccadec2a" BitOffsetWithinDS="24" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_26" Guid="a22a666fd-b8bf-4eae-93b0-ce1f0c79372ba" BitOffsetWithinDS="25" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RACETR_FTC_FAULT" Guid="a9b0889e8-cbb4-4e7a-ba77-b0a563093bf3a" BitOffsetWithinDS="26" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RACETR_FTO_FAULT" Guid="aa640cab5-79a2-48da-823f-983c39d70f6ca" BitOffsetWithinDS="27" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_27" Guid="a2ea124c0-962e-4097-abab-dd00fc4b5d4fa" BitOffsetWithinDS="28" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a21661d92-a7c1-4177-a7ec-efd481c58b92a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a869a6f02-8be6-4fc8-b75b-20dc355721b4a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L352_EMPC_OTHER_CT_FAILURES" Guid="ae51efee3-f900-4f7f-8d31-372a8c0dca4ca">
+        <DP Name="LABEL" Guid="a8e4cb48b-6d15-4784-9e7a-a1054e332b90a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="352" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a4ca7c8b8-fb73-4dfe-8aa6-1bd86d42217ea" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ESS_BUS_TIE_SW_OFF_STATUS_FAILED" Guid="ac3b7fde6-cf7e-43cd-94ff-56329f410fd0a" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_12" Guid="af4034c5e-5597-4466-abdf-b1605605cc37a" BitOffsetWithinDS="11" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_13" Guid="a5fba6704-a3f2-4ba4-bb2c-fe9a3b1490a1a" BitOffsetWithinDS="12" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_SW_ON_STATUS_FAILED" Guid="a3b20d346-c353-4fa6-a523-c909a05a8a9da" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LACETR_SHORTED_FAILED" Guid="aad989252-ff86-4c9f-b402-d01147932c51a" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_VOLT_SNS_FAILED" Guid="a03e58bb7-ee7d-4bca-b4ab-4c8fc845863da" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_SW_OFF_STATUS_FAILED" Guid="a62a58ca5-61ac-48d0-be2f-d44df99516bfa" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="ETRU_FAN_CBIT_FAILED" Guid="a3e99913c-4e56-4564-b8c6-cec948e4e54ba" BitOffsetWithinDS="17" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_19" Guid="a2dcb7d7c-5665-4896-9185-4ce28428901ca" BitOffsetWithinDS="18" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LTRUC_AUX_IN_FAILED" Guid="a54ed12e4-3362-48ff-b830-a4a5709db899a" BitOffsetWithinDS="19" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_EMERGENCY_SHORTED_FAILED" Guid="a086abc3b-b16e-44a9-9170-1859e7253f1fa" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LGC_AUX_IN_FAILED" Guid="ada1e7850-ade2-4261-9c44-b7fdd1629e8ca" BitOffsetWithinDS="21" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_23" Guid="ab4fecd2b-f610-46f2-9b64-7a2a9be2c8ada" BitOffsetWithinDS="22" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LACETR_FTC_FAULT" Guid="a698e26c2-e19d-4da7-94a4-9a9d313b64e9a" BitOffsetWithinDS="23" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RGC_AUX_IN_FAILED" Guid="aac9749cf-ea4e-4e9f-bc92-f3757b63253da" BitOffsetWithinDS="24" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_26" Guid="a04ea6b5d-20fe-474f-99a8-1c03c16fe846a" BitOffsetWithinDS="25" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_27" Guid="a48f5ff8c-6da8-42c0-a562-08b8c6f584d8a" BitOffsetWithinDS="26" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_28" Guid="a677323ae-f1e4-4c7e-886d-468ca50be080a" BitOffsetWithinDS="27" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LACETR_FTO_FAULT" Guid="a02a06608-619c-451e-aa34-c538cf48f0c3a" BitOffsetWithinDS="28" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a18e8ef29-caf4-4df0-8b67-5b5c34049a0ea" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a24ac1df8-8c72-4dfb-b0a3-b1e35312b060a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L355_EMPC_OTHER_FAILURES" Guid="ac161cf4c-916a-4733-8ba7-9f27679f00caa">
+        <DP Name="LABEL" Guid="ae58dbf49-46e7-4f9a-82fb-38c67153e9c1a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="355" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a0e566101-6b43-4a86-9067-ba95466292aca" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_11" Guid="ac36b13aa-52a0-4d1e-9204-81024ff73080a" BitOffsetWithinDS="10" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_12" Guid="ac09d9b8a-ab1c-4c35-bcce-2aad968fc5baa" BitOffsetWithinDS="11" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRUC_LOCKOUT" Guid="af5ed14f6-4852-45a2-8104-812d15152f73a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ACETR_DP_LOCKOUT" Guid="a665e7368-ae21-4787-9dea-1e4cb74b3290a" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_FTC_LOCKOUT" Guid="ad2a52635-fe90-4f6a-ba9b-b880fb5f1e36a" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LEFT_AC_VOLT_IN_FAILED" Guid="a49f205a6-fbfb-44cb-b780-7bfcff8fc34ea" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_EMER_LATCH_FAILED" Guid="ade43be34-2b65-48f1-8fee-18b8fa32a510a" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_18" Guid="aa819d145-d85e-4d88-9dbc-7aa0b6d56f2fa" BitOffsetWithinDS="17" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_FTO_LOCKOUT" Guid="adb58f576-7779-4212-99e9-f7b903187d5da" BitOffsetWithinDS="18" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRUC_FAILED" Guid="ade9ca43d-25a8-4cb6-abe0-e21fe457cf82a" BitOffsetWithinDS="19" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_CC_LOCKOUT" Guid="aeaf03d93-566e-4558-81dc-6ba0adf74f4fa" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_22" Guid="aa20aa41a-bf1b-455c-892a-1029c47888f2a" BitOffsetWithinDS="21" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LACETR_FAILED" Guid="a0df0ab3f-4708-4375-9ff7-ecdebdd50f59a" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRUC_SHORTED_FAILED" Guid="a27d67046-676d-40a1-8586-cde1320cf823a" BitOffsetWithinDS="23" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_25" Guid="af7d6e036-f440-439c-8020-7a2b0b27236aa" BitOffsetWithinDS="24" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRUC_FTC_FAULT" Guid="a23a91a59-ccec-41f1-85b0-ad5d7cb0eb8ba" BitOffsetWithinDS="25" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRUC_FTO_FAULT" Guid="a573a3930-a4c8-48f1-9814-1d177f7a95a3a" BitOffsetWithinDS="26" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_FAILED_AUTO_DEP_DRV" Guid="ae657c2d3-e2b3-4a62-abaa-e2d069a2cd1aa" BitOffsetWithinDS="27" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DP_CURRENT_IN_FAILED" Guid="a7f40e30c-7b5d-473b-9b30-5bde6dbd8e74a" BitOffsetWithinDS="28" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="aa7b78003-ca11-428e-aa2e-0e26f87dfec4a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a09c06fc3-8d59-48ad-9d31-81884c19a2d2a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L353_EMPC_SENSOR_FAILURES" Guid="a8946b442-ba91-46fa-b2ac-4d79d89338e1a">
+        <DP Name="LABEL" Guid="aa7db5c26-d253-41bd-a217-a5da4be42a1ba" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="353" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a0d06ed4d-290a-4a59-a014-3fd2a4dbaf62a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_TEMP_IN_FAILED" Guid="a0f6fdadd-3534-4fb2-bec8-6ff8fc80474aa" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DC_ESS_TRANS_VOLT_SNS_FAIL" Guid="a25fefd17-21ca-4dd7-807c-727b1a789bb9a" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_EDP_MINOR_FAULT" Guid="a6d154b44-2beb-475f-b78b-2d2a67201d48a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RIGHT_AC_VOLTS_IN_FAILED" Guid="a42b6a00c-b8f2-4b30-8144-b0f35ccaf282a" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ACESSBUS_VOLTS_IN_FAILED" Guid="a1be24823-af9f-4db4-9ccc-50bd180b43dfa" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_FAN_STS_FAILED" Guid="a93080e88-e05c-4291-b890-984fa44f352ba" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DP_FAILED" Guid="a4ecd4a25-bc30-48ab-abf6-89ab922a8dbfa" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DCESSTRANSFER_VOLTS_IN_FAILED" Guid="ae4726dfd-6354-4ad5-a2f2-f96c6428015ca" BitOffsetWithinDS="17" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_TCBFEED_VOLTS_IN_FAILED" Guid="a2525d519-78a7-4043-91b1-c655e3762914a" BitOffsetWithinDS="18" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_VOLT_IN_FAILED" Guid="a66847ba2-ec57-4dd7-af9e-fc12d9d3dcd4a" BitOffsetWithinDS="19" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AC_ESS_CAUTION_TRUE" Guid="a49b8e2b1-f26f-4d75-b70e-3681cfc62279a" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_FAULT_CAUTION_TRUE" Guid="aef4c7f2a-5114-40c9-afdc-521966c4fa5ca" BitOffsetWithinDS="21" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_INVFEED_VOLTS_IN_FAILED" Guid="a5e7538ea-4cd4-4c8c-95ce-780902dc1a28a" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_24" Guid="aa544913e-5a26-43d7-8e28-cf5c7f0666f7a" BitOffsetWithinDS="23" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_ISENSE_FAILED" Guid="a524a7c5a-c55c-41c6-ace9-cf0433dcba6da" BitOffsetWithinDS="24" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_OC_FAILED" Guid="ab0e24cbf-c7ea-492d-b08a-51768455b9a3a" BitOffsetWithinDS="25" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_PROT_FAILED" Guid="a6bda3dc2-3254-4e5e-8b94-ebd248231dafa" BitOffsetWithinDS="26" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_MAIN_BATT_DIRECT_FET_ON_FAILED" Guid="a758c08a2-63e3-47c5-8817-8408b6e7cde6a" BitOffsetWithinDS="27" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_EMERGENCY_OPEN_COIL" Guid="a09fb0244-c7e3-45fe-906b-aef4e26cebffa" BitOffsetWithinDS="28" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a05768b27-4fe5-44c0-a32d-79570169c23ea" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a4a56861e-ec44-4f1b-a620-f8c0f0af7323a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L361_EMPC_CBIT_Status_Monitors" Guid="a772f9cf3-482a-4430-b3f5-e10441f9c8fea">
+        <DP Name="LABEL" Guid="ae7e05389-a2e6-4184-a64a-cc53787b0a50a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="361" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a99a0e5ca-0f58-4d55-860c-952675e39234a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_AUTO_DEPLOY_DEGRADED" Guid="a00939b2b-1baf-415d-8d76-51d259ef6fa0a" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_INPUT_FAIL" Guid="a99876531-f650-4ca7-9597-d0d3b5fb35b4a" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRU_RIPPLE_SNS_FAILED" Guid="ae18707cd-9d8d-46d8-a104-162a795e78baa" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_OP_TEST_MODE_1_ABORT" Guid="af36fec7c-7788-44a6-b4ed-24ec8e6408faa" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_OP_TEST_MODE_2_ABORT" Guid="ac9ae610c-0d7c-4405-8181-411f850cc007a" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_OP_TEST_MODE_ABORT" Guid="aafc3f02c-e789-4099-9d4f-64ffc58d77e7a" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_17" Guid="a60829e71-f07c-44a0-af27-c23884055c78a" BitOffsetWithinDS="16" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_18" Guid="a06f4303a-de3d-42c4-b45b-88c631dbfd2da" BitOffsetWithinDS="17" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_ETRUC_CC_FAULT" Guid="ad2eb3cef-6d79-4f33-9aa7-10383261a098a" BitOffsetWithinDS="18" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_20" Guid="af0417721-4677-449a-b9f6-941cda8745baa" BitOffsetWithinDS="19" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_21" Guid="afd6522c1-b32d-4c26-9232-8b73f2ef4dfea" BitOffsetWithinDS="20" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_LACETR_CC_FAULT" Guid="ab7d8d677-03a0-446d-998b-fc2f408580c7a" BitOffsetWithinDS="21" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RACETR_CC_FAULT" Guid="aa938fc4d-2928-4696-951e-daee0b9784dca" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_24" Guid="adf0c3ab9-96d0-43a9-8412-533dd2e53499a" BitOffsetWithinDS="23" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_25" Guid="abb089935-b475-49b1-be08-8d15e7134a61a" BitOffsetWithinDS="24" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_26" Guid="a71d0943e-a9b6-4215-adff-a21452f904b0a" BitOffsetWithinDS="25" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_27" Guid="a9f225c13-56ee-4daf-a84f-a5c956736ec3a" BitOffsetWithinDS="26" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_28" Guid="aef7044a2-bff2-4a82-acef-77bce12ac4f4a" BitOffsetWithinDS="27" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_29" Guid="a938e19de-7a8d-493d-b876-71ad8846bfb2a" BitOffsetWithinDS="28" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a4f732cdb-1220-4f23-975f-0d830752c97da" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a854dd10b-ceeb-4c92-8dc8-de8321cdb6b9a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L363_EMPC_CBIT_Status_Monitors_2" Guid="a8d63ab40-a85c-4f6f-ab15-8b2f63e321aea">
+        <DP Name="LABEL" Guid="a2503d6ce-f8e0-429d-9ec0-763e913de779a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="363" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="aaf3aab99-18f1-4a9d-8acf-06d8b067470da" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DC_TRANSFER_ESS_PWR_FEED_SNS_FAILED" Guid="a7abced3b-6a28-4237-9304-6e89396ad0a2a" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DC_RIGHT_ESS_PWR_FEED_SNS_FAILED" Guid="ae18c4fc8-4abd-4e79-9827-cffe46e36d65a" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DC_MAIN_BATT_DIR_PWR_FEED_SNS_FAILED" Guid="aded8cf41-69aa-41b1-8abe-b2b75cd57709a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DC_MAIN_BATT_DIR_CURRENT_SNS_FAILED" Guid="aba5b8e50-0926-4d5e-b22c-dea6180a0d1ba" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DC_ESS_TRANS_PWR_FEED_OPEN" Guid="adf1576de-8105-4e8f-88bf-cbd2775975bea" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_RDC_ESS_PWR_FEED_OPEN" Guid="a698dd1af-700e-4a79-9254-ad0f98271d98a" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_DC_BATT_PWR_FEED_OPEN" Guid="abbd048d1-2b86-4e87-90b9-a414ecb61fb2a" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_18" Guid="aa3bf8bd1-be45-4e4f-b476-18a2c9a5ec4ca" BitOffsetWithinDS="17" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_19" Guid="a180bff1a-d50f-4ef6-b549-cccc3656df3ba" BitOffsetWithinDS="18" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_20" Guid="a5feb836c-c248-4a62-bfdf-7b55313931d9a" BitOffsetWithinDS="19" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_21" Guid="a2fddc377-7128-44a0-952b-d7f13e41427fa" BitOffsetWithinDS="20" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_22" Guid="a49cd5aa1-dbfb-4e35-b938-0805c24217a9a" BitOffsetWithinDS="21" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_PWR_DIODE_SHORTED" Guid="a7f3079b7-9bb8-4315-82c7-a6c37be76419a" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_24" Guid="a878f2652-2bf6-4b20-8869-5dd9fed27509a" BitOffsetWithinDS="23" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_25" Guid="af93ce14b-c5a2-4e16-8a35-cac954cc96dca" BitOffsetWithinDS="24" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_26" Guid="aa62be7ae-bb61-4251-968b-34e671aa3254a" BitOffsetWithinDS="25" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_27" Guid="a21858c20-9019-4945-8c36-e262f1bcf817a" BitOffsetWithinDS="26" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_28" Guid="ae976682b-cf50-4fc4-8aaa-756d915e41b7a" BitOffsetWithinDS="27" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RESERVED_29" Guid="a68b6a9c1-ad11-4550-bc7c-08f128caefc2a" BitOffsetWithinDS="28" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a70fcc2a6-463c-4820-a857-22217d56c6a6a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a4bb54e3b-f9c4-42e0-966c-4ddb35256257a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L237_EMPC_RX_COMMS_FAULT" Guid="a0de40faa-5ac2-41ff-941e-e7a0cacb4554a">
+        <DP Name="LABEL" Guid="ac1bdb8f3-ac1b-4429-bf9a-4c8bfb6d6363a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="237" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a0c7ed834-4c55-4567-8489-c9ba49bf94d8a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_R2_IN_FAILED" Guid="ab2d4d346-18cb-4c8a-bfdd-afd48858642ca" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_R1_IN_FAILED" Guid="a877fe858-f49c-4b03-b137-8a5d502afecaa" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L222_INVALID" Guid="a640523b6-3c49-4ca3-8f8a-1b67d2b34311a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L223_INVALID" Guid="a4c0887d8-f581-439a-a1ac-63b0366879daa" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L224_INVALID" Guid="a725cc4b6-fd3a-4211-8712-3137fc42edeaa" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L225_INVALID" Guid="ad79a8c45-46e3-4628-8cb6-9f0bae692de1a" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L226_INVALID" Guid="a1a790e84-21e5-493e-8d97-c94b0715da3ea" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L227_INVALID" Guid="a0bcfa426-c7a3-40d3-9ba0-0b0a4d94034ea" BitOffsetWithinDS="17" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L228_INVALID" Guid="ad44833a0-128f-41db-a303-b3bcfb43e09ba" BitOffsetWithinDS="18" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L229_INVALID" Guid="ae29b160f-8035-45d4-871b-0cd8ab36f4e1a" BitOffsetWithinDS="19" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L230_INVALID" Guid="a1c83c903-04e4-4924-b576-34715795d7f5a" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L231_INVALID" Guid="a58e95358-a56e-404e-b649-47d9135d96d4a" BitOffsetWithinDS="21" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L232_INVALID" Guid="a99265b0d-7b8e-4e0e-9f5a-14f9309aa6e9a" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L233_INVALID" Guid="abb93002c-f987-4203-a013-02ef97ffd288a" BitOffsetWithinDS="23" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L234_INVALID" Guid="aac3e5857-dedc-41bd-a821-a8e992e4259ea" BitOffsetWithinDS="24" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L235_INVALID" Guid="a06673334-ae01-466c-a6a6-414901d38dbfa" BitOffsetWithinDS="25" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_L236_INVALID" Guid="a97538c98-4798-469d-815f-3b86b5ea2cc7a" BitOffsetWithinDS="26" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_COMM_R1_FAILED" Guid="a5de80342-5dc9-43aa-84cf-00e5b836a673a" BitOffsetWithinDS="27" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="EMPC_COMM_R2_FAILED" Guid="a961e6ffe-a2a8-42a9-bbb9-129c5dc1b304a" BitOffsetWithinDS="28" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="adef3f9b6-058a-423b-aab8-630a895d5074a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a9c315690-5d51-440a-b3d3-150bc9c49fb1a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="EMPC_OMS_Cnfg" Guid="abfb81491-d42d-4c37-9acb-0f794e72aa48a" ActivityTimeout="20000" Direction="Source" RefreshPeriod="88">
+    <A429Channel Name="OMS_Config_Channel" Guid="a4b6b42ca-c848-4ca2-8b1c-8520d111d501a" A429ProtocolType="Block-Oriented" TransmissionIntervalMinimum="88">
+      <A429Word Name="L357_EMPC_OMS_Config" Guid="a1116018d-fc4d-4d7c-88fb-6c9846d129bfa">
+        <DP Name="LABEL" Guid="af278b4a0-d12e-45b5-94f7-d606a2e1fecca" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="357" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="88" />
+        <DP Name="EMPC_CONFIG_WordS" Guid="ad3375f26-8d12-40bf-9236-2b2087c0fd95a" Notes="Bit structure of word determined by sequence in the ECR. See LB1832 for sequence of bit structures." BitOffsetWithinDS="8" DataFormatType="OPAQUE" ParameterSize="23" PublishedLatency="200" TransmissionIntervalMinimum="88" />
+        <DP Name="PARITY" Guid="af1820755-9315-489d-ab8f-b6ab508867aba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="88" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="po429_EMPC_200" Guid="a7cf25773-56ce-4f03-9e1c-7fed23780c79a" ActivityTimeout="600" Direction="Source" RefreshPeriod="200">
+    <A429Channel Name="EMPC_A429_Tx_Msg_200" Guid="ae13aaa3c-74e1-42f9-b12e-f10c0137e297a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="200">
+      <A429Word Name="L100_EMPC_LEFT_AC_VOLTS_PHA" Guid="a6bdaa178-7216-4336-ba6f-4b0ad64f88e3a">
+        <DP Name="LABEL" Guid="abc9c23fd-c632-4443-9ef4-1437def40d99a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="100" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a4cc12ac6-bdd3-4225-9cf3-dc5cb04a6108a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="a15102134-b5bb-46b9-9ecf-75301d72010ba" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_LEFT_AC_VOLTS_PHA" Guid="ae2c6f0b7-633e-46a6-875e-d975598d8162a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="210" FuncRngMin="0" LsbRes=".1411" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="V" />
+        <DP Name="SSM" Guid="ae7b18993-b73d-4d82-af5e-8f30dd64b08ba" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="ad33d1d31-16bb-434d-9446-a01fc029a3c7a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L101_EMPC_RIGHT_AC_VOLTS_PHA" Guid="ab30eb94f-0e95-4aae-80fa-1224ab83e137a">
+        <DP Name="LABEL" Guid="a72f4556f-1fde-4241-b7b8-ba9346e30da4a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="101" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="acd3f1a99-212a-4edd-a914-92172d150de9a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="a235967a4-001e-4be6-a240-bc58aae85251a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_RIGHT_AC_VOLTS_PHA" Guid="ad5f2a40c-39d7-4407-8cd0-8cc61db63b17a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="210" FuncRngMin="0" LsbRes=".1411" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="V" />
+        <DP Name="SSM" Guid="aedf673b1-a94b-4f10-9092-1e43733eea61a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a6607c240-a2f3-4b57-8228-87711dbc8547a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L102_EMPC_RIGHT_AC_VOLTS_PHB" Guid="a8aaae832-746f-4658-afee-0847c52cd83ba">
+        <DP Name="LABEL" Guid="ac3f2259b-47ad-40bc-b4db-9caf8394a0e1a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="102" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="ac44b16a1-a2d3-4ef8-9465-e8f2571cff9fa" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="a996565d2-1b33-41f6-90f8-bf91af323e42a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_RIGHT_AC_VOLTS_PHB" Guid="a40fc6991-0990-4c38-8c8f-5f5463d1802da" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="210" FuncRngMin="0" LsbRes=".1411" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="V" />
+        <DP Name="SSM" Guid="afa9130d3-3e81-4ca4-a57d-0373433edab6a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a666b314b-e197-48f7-832b-506c93b756bea" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L103_EMPC_RIGHT_AC_VOLTS_PHC" Guid="a8c6fdce3-433a-4b98-b5d4-b86469c3013fa">
+        <DP Name="LABEL" Guid="aa4e320d6-fe4f-41a5-ab87-9ba739ac139ea" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="103" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a0feafac8-2749-4444-87c3-1aee83be3b6ba" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="acf1f92bd-0472-466f-9623-df7fcf93936ca" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_RIGHT_AC_VOLTS_PHC" Guid="a2d31029d-65ab-4920-91ba-7830c673c3e9a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="210" FuncRngMin="0" LsbRes=".1411" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="V" />
+        <DP Name="SSM" Guid="a5133fed5-580f-4355-ad14-e2bd2920caaaa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a0e69d214-964f-4b34-a6e8-ff82a71e1eb7a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L104_EMPC_1PH_INV_FEED_SNS_V" Guid="a4dcf0fec-4b81-47cc-9515-666cc4dd3f7ba">
+        <DP Name="LABEL" Guid="a447d9a46-ca8c-4587-a305-ef98961cb634a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="104" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="af67eebb4-8633-4a6e-85f5-a3a2e4a25a3fa" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="afc8893d9-9b0f-4d7e-8076-648b9a879798a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_1PH_INV_FEED_SNS_V" Guid="aed4a123e-9a9f-482f-9f59-1710918e8aa2a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="210" FuncRngMin="0" LsbRes=".1411" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="V" />
+        <DP Name="SSM" Guid="afddf9088-9305-46c7-9786-ce037af3ced2a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="ace72258a-dbfb-487c-baa6-97fd4a2517f6a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L105_EMPC_1PH_TCB_FEED_SNS_V" Guid="a17cea393-bf3e-41f7-8565-44c3556a3452a">
+        <DP Name="LABEL" Guid="a0d371f24-4321-4a20-a87f-e25931ce70d5a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="105" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="af2185b57-cf4f-4e0e-a14f-7b0b1e1ff974a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="a2424b8b3-34e9-492e-8e8a-383a7ec98406a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_1PH_TCB_FEED_SNS_V" Guid="a389937c8-6c78-4479-a00b-473f852688a5a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="210" FuncRngMin="0" LsbRes=".1411" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="V" />
+        <DP Name="SSM" Guid="a69deefc8-b0e7-4fc3-b745-cc78e56f335aa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="ac3e2facd-4ddc-499d-8012-8cfb6f674275a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L107_EMPC_AC_ESS_BUS_VOLTS_PHA" Guid="a7baefa7d-b4e5-4531-9143-8b2f1d73a059a">
+        <DP Name="LABEL" Guid="aa28694bc-c35d-49fe-a6a1-c22491475833a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="107" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="aa608d3c6-87c6-4eb3-b95f-632103d86e99a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="a603241aa-89a1-4a71-98bb-24cbf8ba409ca" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_AC_ESS_BUS_VOLTS_PHA" Guid="adf500623-887c-4212-a3a6-71c8aa4d9496a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="210" FuncRngMin="0" LsbRes=".1411" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="V" />
+        <DP Name="SSM" Guid="abf18042b-c67b-4e38-9856-684368e3fe6ea" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a27326257-54d1-4f1c-8562-064a8eb251d3a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L110_EMPC_DC_ESS_TRANSFER_V" Guid="ac132c9cc-12a3-4719-b155-94b206aa1827a">
+        <DP Name="LABEL" Guid="affb917ac-c847-4f2f-9d41-2b14a4117f74a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="110" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a1d52d346-3a16-48d9-a241-e21d2f347b3ba" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="ad35fff49-41ea-4827-9ad0-10892fab4051a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_DC_ESS_TRANSFER_V" Guid="a4ddd3ab2-c6b1-4b61-8819-ce9eff200a44a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="63" FuncRngMin="0" LsbRes=".0325" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="VDC" />
+        <DP Name="SSM" Guid="a61ac94e0-66fc-4ac0-b6f4-c4dbb3185d44a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a2719bcdd-4a15-4872-a4d3-03062eccc47ea" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L111_EMPC_DC_ETRU_V" Guid="aecf7def7-7904-47b7-8ad0-4b29b15b7c48a">
+        <DP Name="LABEL" Guid="a466b1adc-9335-4cb0-b723-d58695c1d509a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="111" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a790f6ede-ca98-41b3-af50-45e99acbc9e9a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="a0e30be64-e36a-4840-aa1d-025696cf21dea" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_DC_ETRU_V" Guid="a26940e41-6e29-4e9b-93a1-73ab7143fab3a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="46" FuncRngMin="0" LsbRes=".0244" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="VDC" />
+        <DP Name="SSM" Guid="ac65227b5-0528-4c05-9d60-5df20eafee09a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="ac5dee330-d835-4931-bc62-00c76e3b3a62a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L113_EMPC_DP_PHA_SNS" Guid="ad569c98b-908e-4982-b654-c4de79ba9048a">
+        <DP Name="LABEL" Guid="ac8fca7bf-05a4-4165-beb9-f6e354dd9077a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="113" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a3fea42c1-9526-4a25-a8b5-aa08671354d3a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="ad59e59e5-3edc-42e7-8046-5ee410888f89a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_DP_PHA_SNS" Guid="a6c3fbf72-3ce5-4741-9fb8-9c51f0cf3493a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="720" FuncRngMin="0" LsbRes=".3749" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="amperes" />
+        <DP Name="SSM" Guid="a6602206c-253d-4837-9495-56f256b9dfa9a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="aec214e17-1ed3-4866-93ed-e1788edc34fca" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L114_EMPC_DP_PHB_SNS" Guid="aa38296f4-3c2e-4289-b939-7f6ac987c611a">
+        <DP Name="LABEL" Guid="a142f0cf7-1dcf-4e1e-9aa9-ec556ae4ba2fa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="114" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="add3f9dec-9d90-4b8b-a52b-4eb48fc0751ba" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="a4077da03-e217-4074-8693-591170e5e159a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_DP_PHB_SNS" Guid="aa033336c-a891-41f9-ae03-b8707c8675bea" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="720" FuncRngMin="0" LsbRes=".3749" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="amperes" />
+        <DP Name="SSM" Guid="a681195c9-2964-4605-b793-785ff8ff40fba" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a389c9286-60a3-404e-abda-edd2cd554828a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L115_EMPC_DP_PHC_SNS" Guid="ae6d4a81a-59df-4781-93f2-ebfd14c6fa42a">
+        <DP Name="LABEL" Guid="a178c4044-266d-4389-a32b-8d4a307a6de5a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="115" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a88b14963-be0d-4902-ba45-d57c9252f6faa" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="ae21bcea5-96c3-4cc4-a62a-d14acbe9cec6a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_DP_PHC_SNS" Guid="a8880702f-0eea-4279-92c7-53ecc2adb609a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="720" FuncRngMin="0" LsbRes=".3749" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="amperes" />
+        <DP Name="SSM" Guid="a9ca9c0a7-b1b1-44b8-b2e5-2671e11469a2a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a96d532d1-6e93-4ea4-a66a-788fd186898fa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L112_EMPC_ETRU_ISENSE" Guid="aef5faa3b-ed01-4f93-b1b1-3c5a74fe8ca6a">
+        <DP Name="LABEL" Guid="abffb5024-9aca-4624-b277-9ddd716f51c2a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="112" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a2ce6dc85-97b2-497e-886c-82025316d848a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="pad" Guid="a1ba262a5-cc3f-40f8-835b-43e0ff1dda32a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRU_ISENSE" Guid="adc6a3614-486c-4619-8eee-75efb46cfd81a" BitOffsetWithinDS="17" DataFormatType="BNR" FuncRngMax="1870" FuncRngMin="0" LsbRes="1.9531" Multiplier="1" ParameterSize="12" PublishedLatency="200" TransmissionIntervalMinimum="200" Units="amperes" />
+        <DP Name="SSM" Guid="ab268eac1-fdb6-4fe7-ae60-65e09d59e0b5a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a1e05cf93-9d9b-4e7a-afca-f775f774c17ba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L145_EMPC_Operational_Status_Word" Guid="aa90fe83d-9a58-4e7f-b00b-881258de4924a">
+        <DP Name="LABEL" Guid="a6b000e2b-5968-4841-9c88-27eb78c2abcea" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="145" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a75ef8da0-06b0-424f-a29a-07a192660fe5a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="RESERVED_11" Guid="a13aabf29-ed4f-4773-9556-09247f84218ba" BitOffsetWithinDS="10" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ELEC_EMER_MODE_ON" Guid="ae7868a88-8705-4438-aa2d-cf60213ec65da" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRU_VOLT_FAILED" Guid="a295907ec-c2a1-4955-b58c-b99d2ad79f59a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRU_FAN_FAILED" Guid="aa220a7ef-c13a-46d5-a09a-3fba6f304d4ba" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_AC_ESS_BUS_RAW_TRUE" Guid="a1ebc6602-e218-4f2e-acfa-bb771df1736ea" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_AC_ESS_BUS_ISOLATED_TRUE" Guid="a417334b3-6330-4eca-b15d-1eeaae582839a" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_AC_ESS_BUS_TRUE" Guid="abd13a6a4-87b0-43d5-abde-935fb194ad79a" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_LACETR_COMMAND_ON" Guid="ad4b03bf4-3479-4143-96ea-079548b547baa" BitOffsetWithinDS="17" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_LACETR_AUX_CLOSED" Guid="a3bb3f5de-cf71-4787-80f0-555b7baa8b36a" BitOffsetWithinDS="18" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_AC1ER_COMMAND_ON" Guid="adfade27c-92be-4739-b688-02ea57f5b8b8a" BitOffsetWithinDS="19" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="RESERVED_21" Guid="abdc686e2-29fa-4a0c-b1c3-0b5d91d4abb2a" BitOffsetWithinDS="20" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_RACETR_COMMAND_ON" Guid="abe0a14af-46c4-45ea-950d-c191e66b7fbca" BitOffsetWithinDS="21" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_RACETR_AUX_CLOSED" Guid="ae1c5fd39-0d31-493d-af9e-679fe792dc4fa" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRUC_COMMAND_ON" Guid="adcef9745-0dc2-4084-a922-a0c4de7dac9da" BitOffsetWithinDS="23" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRUC_AUX_CLOSED" Guid="a02241e0d-6c0e-4dff-bfb2-ba498fdd4497a" BitOffsetWithinDS="24" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRU_SW_OFF_LAMP" Guid="a278636b5-5e84-484e-89a7-633c2892cddda" BitOffsetWithinDS="25" CodedSet="0=invalid;1=Illuminated;2=Not Illuminated;3=invalid" DataFormatType="COD" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRU_SW_FAULT_LAMP" Guid="af9248770-860c-4485-a35e-72c2c35c11faa" BitOffsetWithinDS="27" CodedSet="0=invalid;1=Illuminated;2=Not Illuminated;3=invalid" DataFormatType="COD" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SSM" Guid="a8303e4e8-ed86-47a6-8690-3d497f31a7eaa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="abef04032-f2cc-4d1b-929c-6ac6dd877497a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+      <A429Word Name="L146_EMPC_System_Config_Status_Word" Guid="a8abfab69-2a03-4f46-b724-ec2160a395dca">
+        <DP Name="LABEL" Guid="a8cc6aaf3-6834-494e-95b7-69bca77158caa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="146" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SDI" Guid="a08ba9292-8458-48e6-ab6e-cc62e9c2ff18a" BitOffsetWithinDS="8" CodedSet="0= valid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="RESERVED_11" Guid="aa9ff4845-072a-49de-a04b-e6774f358897a" BitOffsetWithinDS="10" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_AGC_AUX_CLOSED" Guid="a234d601b-293f-43a5-831a-64e79905ca2aa" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_AC1ER_AUX_CLOSED" Guid="a102b916f-3d92-4745-b295-909f0c77d746a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_LGC_AUX_CLOSED" Guid="ab2571163-2ed0-448e-aaac-2c8af1c611faa" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_RGC_AUX_CLOSED" Guid="ac3deecf1-8617-41e4-87ce-1d138a9d2d2ca" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_LTRUC_AUX_CLOSED" Guid="abb577e7d-f203-4f81-aa29-92df0afa837ea" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_DC_ESS_TRANSFER_BUS_TRUE" Guid="ae7458f8e-6557-434e-902d-bb58e5ecd474a" BitOffsetWithinDS="16" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_AUTO_DEPLOY_CMD_ONE" Guid="a752cc720-dc54-4393-bf10-3117aa30e41aa" BitOffsetWithinDS="17" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="RESERVED_19" Guid="ab48a33fd-7878-4a77-8fe0-ca398d0e0a2ba" BitOffsetWithinDS="18" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_EMER_LATCH_ON" Guid="a6fc9919e-8869-41e4-8a5c-4800bb0e58f6a" BitOffsetWithinDS="19" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_SMOKE_ISOLATION_ON" Guid="aa1b6a143-6a5d-476d-a893-43fe3e192c18a" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRU_SW_OFF" Guid="a6b09d352-26a9-4ffc-b7d1-9491148a6888a" BitOffsetWithinDS="21" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRU_SW_ON" Guid="ae7d31c2e-2643-40b4-9500-c14489120903a" BitOffsetWithinDS="22" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_CAL_AIRSPEED_1_STATUS" Guid="ac98c8db4-602b-4914-93a6-edd2eb0d7deda" BitOffsetWithinDS="23" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_CAL_AIRSPEED_2_STATUS" Guid="a2497a4d0-718a-470f-887f-53c0983a5d72a" BitOffsetWithinDS="24" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ESS_BUS_SW_STATUS" Guid="a1c4067d2-deff-4108-b7fe-3cbd299b4475a" BitOffsetWithinDS="25" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_ETRU_TEMP_FAILED" Guid="a964bd27a-af21-41f1-a9fe-975f6ba82f00a" BitOffsetWithinDS="26" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_LWOW_GROUND" Guid="a7d1dfa48-7e31-4b5a-ac8c-82c61726904da" BitOffsetWithinDS="27" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="EMPC_RWOW_GROUND" Guid="a9eb4402a-18b5-4563-8631-b704af85d56fa" BitOffsetWithinDS="28" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="SSM" Guid="addd559c6-064f-4c40-b56f-d5047ebe2542a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+        <DP Name="PARITY" Guid="a2d786389-9a22-491c-ada2-4ba96ca4479ea" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="pi429_Rx1_222" Guid="a6fa9373d-11af-423e-9d9f-09b46a33e67aa" Direction="Destination" SamplePeriod="200">
+    <RP Name="L222_RX1_EMPC_L_Air_Speed_16" Guid="ac2dcdc91-e371-414e-aad9-bc74e1445b48a" BitOffsetWithinMsg="10" DataFormatType="UBNR" Label="222" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_223" Guid="abf615313-696d-4abd-8cf8-a10cc7e60ad8a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L223_RX1_EMPC_R_Air_Speed_16" Guid="a77f1bdfe-4e20-4dfc-a708-ee3f09a80f30a" BitOffsetWithinMsg="10" DataFormatType="UBNR" Label="223" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_224_1A" Guid="a8be63855-0516-4190-8b92-6ea892c5a4a3a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L224_RX1_1A_EMPC_L_BPCU_L_AC_BUS_PHA_VOLT_16" Guid="a95f0f81e-42c3-41cc-bfdb-9bf0651441a0a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="224" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_224_1B" Guid="a80d823d2-7594-41c4-a15e-ad52eb95c810a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L224_RX1_1B_EMPC_L_BPCU_L_AC_BUS_PHA_VOLT_16" Guid="a510e81e2-f2f2-42da-8731-33c19e7175a3a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="224" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_224_2A" Guid="aae675ead-ae91-4464-8f88-e0307534cdbfa" Direction="Destination" SamplePeriod="200">
+    <RP Name="L224_RX1_2A_EMPC_L_BPCU_L_AC_BUS_PHA_VOLT_16" Guid="ac242a012-9a5d-4bfd-996e-2a03ab8533f1a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="224" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_224_2B" Guid="a24d49260-5119-462b-830e-6e116a4eb8e5a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L224_RX1_2B_EMPC_L_BPCU_L_AC_BUS_PHA_VOLT_16" Guid="afa75dff7-4b75-4ba7-97a6-af157b7dd040a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="224" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_225_1A" Guid="a386f8416-809e-449c-ac0d-83e618dc6de7a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L225_RX1_1A_EMPC_L_BPCU_MAIN_BATT_DIR_BUS_VOLT_16" Guid="a38d6c238-3ce1-44a0-90df-3a36d410ba8aa" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="225" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_225_1B" Guid="ab12fd61a-f6ee-4f1f-aaa2-85217d1ebce5a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L225_RX1_1B_EMPC_L_BPCU_MAIN_BATT_DIR_BUS_VOLT_16" Guid="a2eabf7e4-9541-4f34-95dc-cb3b1ed31f9da" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="225" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_225_2A" Guid="a91473d9e-5e91-4203-8f32-21bdaa89ddfba" Direction="Destination" SamplePeriod="200">
+    <RP Name="L225_RX1_2A_EMPC_L_BPCU_MAIN_BATT_DIR_BUS_VOLT_16" Guid="aa2bdbec2-d8be-43ca-afb8-e0ede2ec227ba" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="225" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_225_2B" Guid="a71513441-caad-4a81-b0cb-22f7e00f2836a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L225_RX1_2B_EMPC_L_BPCU_MAIN_BATT_DIR_BUS_VOLT_16" Guid="abb166756-b3a2-4994-a458-2a2133b3062da" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="225" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_226_1A" Guid="a4269f43b-5c43-48c1-9bd9-90fb05aa789ca" Direction="Destination" SamplePeriod="200">
+    <RP Name="L226_RX1_1A_EMPC_L_BPCU_L_DC_BUS_VOLT_16" Guid="a432cef3e-03fb-4f6b-b6da-6754b8526d03a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="226" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_226_1B" Guid="a1cfe8752-a8bf-4ab7-830b-071e5390e52ea" Direction="Destination" SamplePeriod="200">
+    <RP Name="L226_RX1_1B_EMPC_L_BPCU_L_DC_BUS_VOLT_16" Guid="a9f3c0869-140c-43bb-991a-2f6a7444ad7da" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="226" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_226_2A" Guid="aefda5855-8e09-43c5-94c9-48f8ded904dfa" Direction="Destination" SamplePeriod="200">
+    <RP Name="L226_RX1_2A_EMPC_L_BPCU_L_DC_BUS_VOLT_16" Guid="a819adfe3-6238-4ee4-8c51-6a4cea5c5e4ba" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="226" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_226_2B" Guid="a4c47808b-2e9a-4221-b9b1-240b68d356b9a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L226_RX1_2B_EMPC_L_BPCU_L_DC_BUS_VOLT_16" Guid="a4bbde499-663b-4a46-9556-02261dacd3c1a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="226" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_227_1A" Guid="a210a405c-1f21-4bb0-9067-6f602a467635a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L227_RX1_1A_EMPC_R_BPCU_R_DC_BUS_VOLT_16" Guid="ab0b79c07-0096-487a-a251-f48c3e464da0a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="227" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_227_1B" Guid="aeb267890-f9d1-48dd-9529-594d3a4733e3a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L227_RX1_1B_EMPC_R_BPCU_R_DC_BUS_VOLT_16" Guid="a74f53932-1453-464c-ad35-b995fc90b9baa" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="227" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_227_2A" Guid="a3e9c1abf-f11a-4bf0-b54a-c81d4117007ba" Direction="Destination" SamplePeriod="200">
+    <RP Name="L227_RX1_2A_EMPC_R_BPCU_R_DC_BUS_VOLT_16" Guid="ae8f26b34-aba6-4681-9fc9-a4ab32ed38b1a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="227" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_227_2B" Guid="ac0ae96b7-240c-4c51-b429-0a53572712eea" Direction="Destination" SamplePeriod="200">
+    <RP Name="L227_RX1_2B_EMPC_R_BPCU_R_DC_BUS_VOLT_16" Guid="a9de9ff29-718d-4bca-8237-0ee849331077a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="227" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_220" Guid="a95716969-4d9a-4bb7-9a40-1e8ea6534602a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L220_RX1_LGCU1_All_Gear_WOW" Guid="a73e1ad5d-b0a1-4d91-9b50-e5fc6331f22ca" BitOffsetWithinMsg="11" DataFormatType="DIS" Label="220" ParameterSize="1" SDIExpected="1" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_221" Guid="a077e6a38-d9c8-4e77-827b-34ba9dce9681a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L221_RX1_LGCU2_All_Gear_WOW" Guid="acbbcb736-5610-4c1f-bda2-319d3cd5a99ea" BitOffsetWithinMsg="11" DataFormatType="DIS" Label="221" ParameterSize="1" SDIExpected="2" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_230_BPCU_AUX_BUS_STATE_1A" Guid="acc8b2c55-4bb3-44df-af8c-334a60f03fb4a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L230_RX1_1A_L_BPCU_ESS_BUS_TIE" Guid="ae259fb92-803f-4ebd-a62f-7e754688d5dca" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1A_L_BPCU_LEPR_AUX" Guid="a69443d5d-dc93-460e-8882-4ca4d5d3a784a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1A_L_BPCU_AGC_AUX" Guid="a63574892-6946-40c8-9f52-f3e1d4cb8b8fa" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1A_L_BPCU_LTRUC_AUX" Guid="a244696e9-b8a0-401d-b15e-770f4893ed2ca" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1A_L_BPCU_RGLC_AUX" Guid="a6b88b22f-2e16-45d4-8667-85aeb4e73c0ea" BitOffsetWithinMsg="14" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1A_R_BPCU_R_DC_ESS_BUS_OFF" Guid="a37434d94-ad27-428f-9ba7-1fc9766582cca" BitOffsetWithinMsg="15" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_230_BPCU_AUX_BUS_STATE_1B" Guid="a1b9d21ac-b002-4f45-9dfe-5f03a37435b5a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L230_RX1_1B_L_BPCU_ESS_BUS_TIE" Guid="aaf55ca37-f847-48aa-a4f0-8a44d87714f6a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1B_L_BPCU_LEPR_AUX" Guid="a3f784733-010f-4a98-a6a7-3b6474700f1ea" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1B_L_BPCU_AGC_AUX" Guid="aa24c721e-5cc1-4497-b909-0d6501913c27a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1B_L_BPCU_LTRUC_AUX" Guid="a54ef4a78-91e1-455c-801a-e13ccc9c65d8a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1B_L_BPCU_RGLC_AUX" Guid="a2d9afe40-1b47-4600-9004-f6150322b6d2a" BitOffsetWithinMsg="14" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_1B_R_BPCU_R_DC_ESS_BUS_OFF" Guid="ad61c515d-ec6c-46ec-b4c3-c3d5db6799aea" BitOffsetWithinMsg="15" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_230_BPCU_AUX_BUS_STATE_2A" Guid="a8aea1315-258d-4a5b-9aae-ceec7bfb9ff8a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L230_RX1_2A_L_BPCU_ESS_BUS_TIE" Guid="ad06c4a30-ed82-433e-a92f-af3d4ece5b9da" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2A_L_BPCU_LEPR_AUX" Guid="a308c674b-cbed-429c-9874-a0af924e8f7fa" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2A_L_BPCU_AGC_AUX" Guid="ae4cb8442-86e2-4eae-a694-153f46540ea2a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2A_L_BPCU_LTRUC_AUX" Guid="acd91becd-2f8d-4cd2-85c6-8fd340eebfdca" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2A_L_BPCU_RGLC_AUX" Guid="aa06195d4-1ea8-464a-b03c-20d64e012eeda" BitOffsetWithinMsg="14" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2A_R_BPCU_R_DC_ESS_BUS_OFF" Guid="a92a10938-7929-4bfa-98bb-aa963484552fa" BitOffsetWithinMsg="15" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_230_BPCU_AUX_BUS_STATE_2B" Guid="a3093d852-4168-48e5-84eb-9d64927c8fd0a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L230_RX1_2B_L_BPCU_ESS_BUS_TIE" Guid="a880f58be-34f5-4ed3-919b-9771422e2534a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2B_L_BPCU_LEPR_AUX" Guid="aedd462d8-7c6d-4864-a31d-4811807d7224a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2B_L_BPCU_AGC_AUX" Guid="a127eba6d-c613-4274-9812-fc28c7c19e71a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2B_L_BPCU_LTRUC_AUX" Guid="a205a9a61-113a-41d9-b85d-b64938cb5646a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2B_L_BPCU_RGLC_AUX" Guid="a944e2597-bdce-4d7f-a5c5-5a021ad253cea" BitOffsetWithinMsg="14" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX1_2B_R_BPCU_R_DC_ESS_BUS_OFF" Guid="a560d9b97-95d0-4ce1-8dad-b680c0ed0e42a" BitOffsetWithinMsg="15" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_231_LGC_AUX_STATUS_1A" Guid="a94066dd6-9038-4847-aa6a-144bb0098f1da" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L231_RX1_1A_L_GCU_LGC_AUX" Guid="a91262433-9572-4411-843b-ddac880a7d64a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="231" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_231_LGC_AUX_STATUS_1B" Guid="a2cc1ab2f-8d57-4835-b803-091e3f69e8f6a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L231_RX1_1B_L_GCU_LGC_AUX" Guid="a3169b210-1938-4283-be23-99d53c7738d1a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="231" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_231_LGC_AUX_STATUS_2A" Guid="ad0243fca-e1ca-41d0-9afa-1b486b95edaba" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L231_RX1_2A_L_GCU_LGC_AUX" Guid="a4d063327-1bd7-4a21-9e4d-6d5d8b98ddf2a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="231" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_231_LGC_AUX_STATUS_2B" Guid="a35636771-4cba-4024-9997-c23ac89739dba" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L231_RX1_2B_L_GCU_LGC_AUX" Guid="a9105caf3-ae57-4e41-afcb-ab8d6020ec0fa" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="231" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_232_RGC_AUX_STATUS_1A" Guid="a75bba8c0-96c4-4028-a5fd-1924e4d58546a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L232_RX1_1A_R_GCU_RGC_AUX" Guid="af9b58799-c205-46a5-822c-e3521f3e5e37a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="232" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_232_RGC_AUX_STATUS_1B" Guid="ae71f6d79-4bd8-4e8f-94ef-a347cadd7e43a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L232_RX1_1B_R_GCU_RGC_AUX" Guid="ac0b2fe66-7619-4e9b-b3a5-0081c653093ea" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="232" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_232_RGC_AUX_STATUS_2A" Guid="a9edff297-9fba-4055-97c4-0682f3c2e7eba" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L232_RX1_2A_R_GCU_RGC_AUX" Guid="a7d34ff0f-af53-4820-a7d3-b79227d79d47a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="232" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_232_RGC_AUX_STATUS_2B" Guid="a60d8810e-9be2-44b6-ab82-4e87efc70c6aa" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L232_RX1_2B_R_GCU_RGC_AUX" Guid="a671d74d1-4ff2-446e-bdef-b04c9d2dba56a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="232" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_233_EDP_TCB_STATUS_1A" Guid="aa8d1c3c7-f94d-4f73-9cc9-08c0551bb19aa" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L233_RX1_1A_EDP_TCB_STATUS_025" Guid="a85008b85-9984-4233-86c7-08e1a97b67caa" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_1A_EDP_TCB_VALIDITY_025" Guid="af6eab9b1-6230-447f-b07f-24088b353c3ba" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_1A_EDP_TCB_STATUS_014" Guid="a62050292-d884-4c9b-9048-c319a42fc9bda" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_1A_EDP_TCB_VALIDITY_014" Guid="ad78ffc05-f8ea-4095-968f-6189c8b6a850a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_233_EDP_TCB_STATUS_1B" Guid="a1f8b7759-b98f-403c-8fc5-380ca33d82e0a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L233_RX1_1B_EDP_TCB_STATUS_025" Guid="a71a11247-405a-478a-8f1c-b2b11fbc9bb6a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_1B_EDP_TCB_VALIDITY_025" Guid="acfbfc0e6-50c5-426c-b2c2-8358ddefbacca" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_1B_EDP_TCB_STATUS_014" Guid="a5612037b-06c3-4bb5-9585-e22964318649a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_1B_EDP_TCB_VALIDITY_014" Guid="a16ebdc2b-306e-40b0-b528-cdfd16e78789a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_233_EDP_TCB_STATUS_2A" Guid="a18bd8dd3-1548-416e-8fae-3cd031b14b85a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L233_RX1_2A_EDP_TCB_STATUS_025" Guid="a6ca72a3b-693e-4831-a714-f89b61125d0ea" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_2A_EDP_TCB_VALIDITY_025" Guid="a26799054-0038-4797-946f-9134b48ba76ea" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_2A_EDP_TCB_STATUS_014" Guid="a181057bd-ec9f-4c13-a58a-31024abb7a56a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_2A_EDP_TCB_VALIDITY_014" Guid="a09338cc5-cd77-4861-a87f-7e0362d8d91aa" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_233_EDP_TCB_STATUS_2B" Guid="a341f0fe9-799a-4cab-9e87-e4a56ea629f4a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L233_RX1_2B_EDP_TCB_STATUS_025" Guid="a0934207d-62be-473d-935a-67e185c2ad44a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_2B_EDP_TCB_VALIDITY_025" Guid="a9308e4d9-159c-4eb3-a680-b82fde4abceca" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_2B_EDP_TCB_STATUS_014" Guid="a7acde395-e56a-4bf3-9843-0aa234729e8aa" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX1_2B_EDP_TCB_VALIDITY_014" Guid="a61fa6297-b123-421c-8f05-ff427365cd7ba" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_234_RDP_TCB_STATUS_1A" Guid="a63689346-511c-4014-b90a-a2a02782021da" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L234_RX1_1A_RDP_TCB_STATUS_081" Guid="a0916dec8-b41b-43bb-bf1e-a66df4a46e81a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L234_RX1_1A_RDP_TCB_VALIDITY_081" Guid="a41ab8f87-160c-4274-96d9-6d3ce7e480d8a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_234_RDP_TCB_STATUS_1B" Guid="a28c078f2-592f-4034-8367-ebafb3218c22a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L234_RX1_1B_RDP_TCB_STATUS_081" Guid="a69ceb871-2485-489b-aa0c-2223b6ee6cc7a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L234_RX1_1B_RDP_TCB_VALIDITY_081" Guid="ac87ad2bc-6228-4e34-a28a-dabed611d018a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_234_RDP_TCB_STATUS_2A" Guid="a8a3ddf01-e4c2-4203-96d1-732d8df87e9aa" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L234_RX1_2A_RDP_TCB_STATUS_081" Guid="a1beebcc8-e530-4d54-a58d-750d0afcff84a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L234_RX1_2A_RDP_TCB_VALIDITY_081" Guid="afe343bf8-a18a-4e0b-a6c5-3803d714bc0da" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_234_RDP_TCB_STATUS_2B" Guid="a291d4193-0ef5-49c9-a903-178fc92b5caea" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L234_RX1_2B_RDP_TCB_STATUS_081" Guid="ab18e2b6e-f4c2-4e3d-8117-dea4984bd918a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L234_RX1_2B_RDP_TCB_VALIDITY_081" Guid="a9089a764-9e34-449d-b48d-8514a5d904e7a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_235_LDP_TCB_STATUS_1A" Guid="abc1462e1-53fe-4f2e-b6a4-d614f47a16a3a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L235_RX1_1A_LDP_TCB_STATUS_111" Guid="a428db6b2-1ebc-476e-b43d-b3a3fdddc7f9a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_1A_LDP_TCB_VALIDITY_111" Guid="aea3de124-fb9b-4bbc-9893-e421b590a461a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_1A_LDP_TCB_STATUS_001" Guid="a6fa97a0f-dbc5-4f0f-bd68-c862c892da13a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_1A_LDP_TCB_VALIDITY_001" Guid="ac4b544a5-cc3f-48a5-a83b-1c4e826f8020a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_235_LDP_TCB_STATUS_1B" Guid="a3287f372-2867-488b-97a0-3b30255b0086a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L235_RX1_1B_LDP_TCB_STATUS_111" Guid="a738aefb5-1fb4-4a62-bbf7-aaad25440d6aa" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_1B_LDP_TCB_VALIDITY_111" Guid="a253ecb2e-000c-464c-93e3-c09fe3fbb554a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_1B_LDP_TCB_STATUS_001" Guid="aa4771f77-800b-4191-a13f-84f69dd10a4fa" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_1B_LDP_TCB_VALIDITY_001" Guid="a27fff699-2107-45fd-86d5-4941c97b83afa" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_235_LDP_TCB_STATUS_2A" Guid="a4f147749-87a3-4ec0-aa6b-f344eb94ccd6a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L235_RX1_2A_LDP_TCB_STATUS_111" Guid="a60aec6d3-9014-435d-85aa-497ff27fe5f5a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_2A_LDP_TCB_VALIDITY_111" Guid="a440388a8-c13c-454a-a217-50d7edf762fda" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_2A_LDP_TCB_STATUS_001" Guid="ad1ea0f75-6802-4071-9f90-a2f1c2aaa90ba" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_2A_LDP_TCB_VALIDITY_001" Guid="af508eb41-61c8-4fdd-afde-c94f9827e265a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_235_LDP_TCB_STATUS_2B" Guid="ae04d8ec8-a192-4648-8484-f4b52f17af37a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L235_RX1_2B_LDP_TCB_STATUS_111" Guid="a4adf3d22-e1a6-4733-a66a-f93b3e4b4b98a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_2B_LDP_TCB_VALIDITY_111" Guid="ab72350fe-5192-4de4-a86b-94d50adb5e09a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_2B_LDP_TCB_STATUS_001" Guid="a0fe2f258-6f84-457a-a5cc-9b517c3857e1a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX1_2B_LDP_TCB_VALIDITY_001" Guid="a461b1ec2-6ffe-4860-9f81-ef8d3dc50b92a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_237_1A" Guid="aa95ed963-7258-4568-a6d9-0fa5f35d1fbaa" Direction="Destination" SamplePeriod="200">
+    <RP Name="L237_RX1_1A_EMPC_L_BPCU_AC_1PH_BUS_VOLT_16" Guid="aee5cf434-396e-412e-a604-e00e844a8be5a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="237" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_237_1B" Guid="adfeee065-20f3-4617-a212-5a4a9cf04f6da" Direction="Destination" SamplePeriod="200">
+    <RP Name="L237_RX1_1B_EMPC_L_BPCU_AC_1PH_BUS_VOLT_16" Guid="afbf2d531-089f-4fce-b933-600425d0ee4ba" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="237" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_237_2A" Guid="a020f75d9-8412-4364-b9f3-d339e85ad7e0a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L237_RX1_2A_EMPC_L_BPCU_AC_1PH_BUS_VOLT_16" Guid="ada96a418-5b6c-4e77-bb19-a8f79185cf39a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="237" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_237_2B" Guid="a94b889cc-ceee-402e-b17b-47a2c1b79eaca" Direction="Destination" SamplePeriod="200">
+    <RP Name="L237_RX1_2B_EMPC_L_BPCU_AC_1PH_BUS_VOLT_16" Guid="aaecd515c-a140-4593-b5d3-945418b1e48fa" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="237" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_222" Guid="ab2973353-ac74-4e8f-a239-21878b4c9573a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L222_RX2_EMPC_L_Air_Speed_16" Guid="af837d753-c8b1-4019-9fec-c137d6ada6aea" BitOffsetWithinMsg="10" DataFormatType="UBNR" Label="222" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_223" Guid="a0e7234a4-4e71-4d43-9a17-ae7ef3153426a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L223_RX2_EMPC_R_Air_Speed_16" Guid="aac6b5fa3-2248-40ac-8faa-3460b4f67204a" BitOffsetWithinMsg="10" DataFormatType="UBNR" Label="223" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_224_1A" Guid="ad0391a31-ffd0-456f-bf75-cd2d510a0a92a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L224_RX2_1A_EMPC_L_BPCU_L_AC_BUS_PHA_VOLT_16" Guid="af1401e24-9f05-40a1-8565-a4eb138670e2a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="224" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_224_1B" Guid="ae0d2d07d-a1f0-4ee9-a034-b3ab56a1fca9a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L224_RX2_1B_EMPC_L_BPCU_L_AC_BUS_PHA_VOLT_16" Guid="a0fbcc6f6-7170-4ce2-9c8c-a3efcc09fdd6a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="224" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_224_2A" Guid="ac54fc34f-01df-41e8-bab2-0d374196c19da" Direction="Destination" SamplePeriod="200">
+    <RP Name="L224_RX2_2A_EMPC_L_BPCU_L_AC_BUS_PHA_VOLT_16" Guid="ad7f25191-db94-4e8a-b75e-4489914b9b02a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="224" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_224_2B" Guid="acc396a63-571f-46cd-88d6-2b6eb6d158c4a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L224_RX2_2B_EMPC_L_BPCU_L_AC_BUS_PHA_VOLT_16" Guid="a7ac2bdb6-3148-47bf-ab7c-418bb35ad4bda" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="224" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_225_1A" Guid="ae735b1c5-00b0-44ef-bc3e-529b77edcf4fa" Direction="Destination" SamplePeriod="200">
+    <RP Name="L225_RX2_1A_EMPC_L_BPCU_MAIN_BATT_DIR_BUS_VOLT_16" Guid="a30fb9f64-5a7e-4cec-a191-e458b637a405a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="225" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_225_1B" Guid="a80dd661a-1658-4277-ab30-7809518a6c18a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L225_RX2_1B_EMPC_L_BPCU_MAIN_BATT_DIR_BUS_VOLT_16" Guid="ad4ee5998-beff-4f12-8b42-614f53feca89a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="225" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_225_2A" Guid="acc557fb8-ecbd-48d9-9eb3-e918953af28fa" Direction="Destination" SamplePeriod="200">
+    <RP Name="L225_RX2_2A_EMPC_L_BPCU_MAIN_BATT_DIR_BUS_VOLT_16" Guid="a9dcdfe25-9a87-4928-8753-0f7131adcec3a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="225" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_225_2B" Guid="a0bc3ab67-e7c1-45a3-8c36-54ad41e90b26a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L225_RX2_2B_EMPC_L_BPCU_MAIN_BATT_DIR_BUS_VOLT_16" Guid="ab00b2268-81d9-42a8-90c9-d6cab181e473a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="225" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_226_1A" Guid="ae2b202a2-5aee-4543-988b-43b6080abac4a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L226_RX2_1A_EMPC_L_BPCU_L_DC_BUS_VOLT_16" Guid="a5091fe09-0b63-4ae6-81a4-102a25911d22a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="226" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_226_1B" Guid="a3b8c9845-4e4f-4605-bc81-66e7e07f5940a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L226_RX2_1B_EMPC_L_BPCU_L_DC_BUS_VOLT_16" Guid="a73160184-c750-4645-81b8-48b1548e4fc0a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="226" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_226_2A" Guid="a641740d3-1928-42d3-9509-86fea8ac717ca" Direction="Destination" SamplePeriod="200">
+    <RP Name="L226_RX2_2A_EMPC_L_BPCU_L_DC_BUS_VOLT_16" Guid="a7e5b6fe5-7130-4929-94a1-03eb31110911a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="226" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_226_2B" Guid="a6355a0f1-8daf-4154-872a-bc81c161dee4a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L226_RX2_2B_EMPC_L_BPCU_L_DC_BUS_VOLT_16" Guid="ab6dc6ec9-60df-42f7-a4d7-ddf6a5b33e63a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="226" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_227_1A" Guid="a03a240b9-96f6-4cda-a7f8-c77f74574b70a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L227_RX2_1A_EMPC_R_BPCU_R_DC_BUS_VOLT_16" Guid="ab5947625-0534-498c-a39b-2cfcd68da522a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="227" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_227_1B" Guid="a126ed11e-8589-4810-9ed7-2fea36324191a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L227_RX2_1B_EMPC_R_BPCU_R_DC_BUS_VOLT_16" Guid="a7a415ebd-9733-40c0-ad3e-3bea4b6d4168a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="227" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_227_2A" Guid="a35889061-32c4-44cb-9c55-70f67107649ea" Direction="Destination" SamplePeriod="200">
+    <RP Name="L227_RX2_2A_EMPC_R_BPCU_R_DC_BUS_VOLT_16" Guid="a419590ce-4f29-4a37-94b1-755d7b9584b1a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="227" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_227_2B" Guid="a08a2f56f-fb44-42e2-8bcf-122dba999069a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L227_RX2_2B_EMPC_R_BPCU_R_DC_BUS_VOLT_16" Guid="ac45a3ca6-0007-48ba-839d-39afd75a3f64a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="227" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_220" Guid="adf8f9fab-d2c4-4626-b7ff-d06d673fb26fa" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L220_RX2_LGCU1_All_Gear_WOW" Guid="a80fb239d-2942-4d58-9b88-d4b5d802d818a" BitOffsetWithinMsg="11" DataFormatType="DIS" Label="220" ParameterSize="1" SDIExpected="1" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_221" Guid="a87002e4f-3faa-4a85-b348-168eb2430eaca" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L221_RX2_LGCU2_All_Gear_WOW" Guid="ae89ef75d-6da9-4873-8656-818059526d43a" BitOffsetWithinMsg="11" DataFormatType="DIS" Label="221" ParameterSize="1" SDIExpected="2" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_230_BPCU_AUX_BUS_STATE_1A" Guid="a9c0bb0e5-feb5-4f48-bc0a-30ce1a33612fa" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L230_RX2_1A_L_BPCU_ESS_BUS_TIE" Guid="a2e07df80-4dd1-4498-bae9-ef6bcee5ca01a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1A_L_BPCU_LEPR_AUX" Guid="acacbad1b-f116-4e16-bcab-280e47424631a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1A_L_BPCU_AGC_AUX" Guid="af15c4a29-2694-4b23-a3ac-6a6f3d8494e0a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1A_L_BPCU_LTRUC_AUX" Guid="ab0141210-2736-4940-8db8-8c7770ed0dbda" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1A_L_BPCU_RGLC_AUX" Guid="a7121000e-6d18-4332-9619-a1f3e4206f79a" BitOffsetWithinMsg="14" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1A_R_BPCU_R_DC_ESS_BUS_OFF" Guid="aa5f5b544-3ca3-4c53-b96e-ca1ebd4892fda" BitOffsetWithinMsg="15" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_230_BPCU_AUX_BUS_STATE_1B" Guid="af86aa90a-ca65-4009-8d90-c36c0cefb467a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L230_RX2_1B_L_BPCU_ESS_BUS_TIE" Guid="a26bafcb5-9755-424e-a9fc-3118cb909679a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1B_L_BPCU_LEPR_AUX" Guid="a4da63b14-9acf-45bb-a2a4-a3094127767da" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1B_L_BPCU_AGC_AUX" Guid="a7b27abaf-c7cc-4fbe-91fd-1f36cb5d3f5ba" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1B_L_BPCU_LTRUC_AUX" Guid="a373ae6c8-f94d-4751-9d46-8fcef8b7023fa" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1B_L_BPCU_RGLC_AUX" Guid="a4e704bd5-eaf4-4e95-9af5-6c6ce901f5a4a" BitOffsetWithinMsg="14" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_1B_R_BPCU_R_DC_ESS_BUS_OFF" Guid="a106627df-12b4-4a39-b903-45738d612ddba" BitOffsetWithinMsg="15" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_230_BPCU_AUX_BUS_STATE_2A" Guid="a7fafd9ea-2ccd-40bc-8ea3-e608a2614445a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L230_RX2_2A_L_BPCU_ESS_BUS_TIE" Guid="afd29df96-9d47-465d-bfcb-571db905b5a0a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2A_L_BPCU_LEPR_AUX" Guid="a7cb59d8f-fb97-4ea4-bc76-25fb94b0f3f1a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2A_L_BPCU_AGC_AUX" Guid="a106a011e-e376-4d4e-b0b8-54656d6cdc80a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2A_L_BPCU_LTRUC_AUX" Guid="af72d8618-4c9d-4cb8-b3eb-f39582ae33a4a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2A_L_BPCU_RGLC_AUX" Guid="a0e879f67-c9f4-4d3c-8d42-3b9706616523a" BitOffsetWithinMsg="14" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2A_R_BPCU_R_DC_ESS_BUS_OFF" Guid="a814c26bf-580a-44b6-856e-4e6cdae2b7d3a" BitOffsetWithinMsg="15" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_230_BPCU_AUX_BUS_STATE_2B" Guid="a8cd736b0-20b0-4b3e-be78-7b5c308d7fcda" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L230_RX2_2B_L_BPCU_ESS_BUS_TIE" Guid="a7c218884-60bd-4791-b483-bfce9d501240a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2B_L_BPCU_LEPR_AUX" Guid="ad8bd4ef1-c0d0-4be5-b8bb-8b4dc2d8c116a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2B_L_BPCU_AGC_AUX" Guid="aad1871c8-00f9-495c-84be-46a670e8ecb6a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2B_L_BPCU_LTRUC_AUX" Guid="a644c45fa-f98f-4a55-9359-2d9c3844d46aa" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2B_L_BPCU_RGLC_AUX" Guid="a602fa49a-7733-4b5f-8775-bde87e123cb7a" BitOffsetWithinMsg="14" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L230_RX2_2B_R_BPCU_R_DC_ESS_BUS_OFF" Guid="a7928140c-7dfa-4fdb-a984-8cb4372be4fba" BitOffsetWithinMsg="15" DataFormatType="BOOL" Label="230" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_231_LGC_AUX_STATUS_1A" Guid="a36715d40-d88f-4e91-bbc5-03979d208a92a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L231_RX2_1A_L_GCU_LGC_AUX" Guid="a8124cb9a-873c-4841-a015-de613c705a53a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="231" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_231_LGC_AUX_STATUS_1B" Guid="a0dde1905-f1d7-4c77-bb79-457edbd794c6a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L231_RX2_1B_L_GCU_LGC_AUX" Guid="ad3916742-cc6f-4482-9fdd-7d90706ab58ca" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="231" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_231_LGC_AUX_STATUS_2A" Guid="aecd05666-13a6-40f8-b2ee-ae919bec9ef3a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L231_RX2_2A_L_GCU_LGC_AUX" Guid="aaf1169fd-413b-4902-8098-2e664375aa65a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="231" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_231_LGC_AUX_STATUS_2B" Guid="aa439627a-4074-4c24-9720-f02f9fc6a98ca" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L231_RX2_2B_L_GCU_LGC_AUX" Guid="a0752b77f-2808-41a0-a453-6abc4a1c3168a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="231" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_232_RGC_AUX_STATUS_1A" Guid="afe36a426-b1f9-48f9-8d69-9bf738d5e107a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L232_RX2_1A_R_GCU_RGC_AUX" Guid="a3bfa8932-d76b-42fd-93b4-c93e943f7b73a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="232" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_232_RGC_AUX_STATUS_1B" Guid="a86609595-8b41-42ee-9912-023a46741385a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L232_RX2_1B_R_GCU_RGC_AUX" Guid="a25b160c5-9586-40f7-9e96-6db15edb86f0a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="232" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_232_RGC_AUX_STATUS_2A" Guid="a35cf2620-6737-4928-a6d5-7f6057a17b8ca" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L232_RX2_2A_R_GCU_RGC_AUX" Guid="a84a8aedd-8bcc-4966-8c61-f2bc3c9ca4f6a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="232" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_232_RGC_AUX_STATUS_2B" Guid="aac972d6e-4a64-47c1-ab44-85ca0d9a3701a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L232_RX2_2B_R_GCU_RGC_AUX" Guid="a8374ae1a-667b-4a77-a1dc-c3e90ec433c1a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="232" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_233_EDP_TCB_STATUS_1A" Guid="a5f026059-913f-49f4-9043-459b6b0b0c90a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L233_RX2_1A_EDP_TCB_STATUS_025" Guid="a4d222b73-d429-4a94-a0ff-b9d62cd572aea" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_1A_EDP_TCB_VALIDITY_025" Guid="a1ab4632a-8f94-4d5b-ba91-4275da5df447a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_1A_EDP_TCB_STATUS_014" Guid="a91730095-f393-4ae7-b223-86ebcbf22b41a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_1A_EDP_TCB_VALIDITY_014" Guid="a6ff8b92c-9c92-45fa-be88-0e2d7d097de1a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_233_EDP_TCB_STATUS_1B" Guid="a66cf192d-ec0d-4f56-a70c-7f169574922aa" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L233_RX2_1B_EDP_TCB_STATUS_025" Guid="a58406d04-2348-459f-9fc1-6b88e905c54ba" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_1B_EDP_TCB_VALIDITY_025" Guid="a8a1b71bc-7391-420b-bd67-1890039867d9a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_1B_EDP_TCB_STATUS_014" Guid="a17f27512-99c2-4b03-b2ee-0d9ac6ab07b8a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_1B_EDP_TCB_VALIDITY_014" Guid="aacfb265f-3e02-4dc0-a977-12ba9136e0b1a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_233_EDP_TCB_STATUS_2A" Guid="a13addb55-c347-47c8-b961-13cdcb4e6c81a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L233_RX2_2A_EDP_TCB_STATUS_025" Guid="a743625e4-8474-4c74-8a24-ce5ef429acb7a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_2A_EDP_TCB_VALIDITY_025" Guid="affe25878-95d6-4c30-a448-3f0121f1607da" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_2A_EDP_TCB_STATUS_014" Guid="a47a3f2ec-73c1-4eb6-9b85-0d8ff9a95572a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_2A_EDP_TCB_VALIDITY_014" Guid="a76fb67f1-0ff3-4ddd-a4db-8870ee43f666a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_233_EDP_TCB_STATUS_2B" Guid="a987bb3ea-9bb9-4b43-81d3-5426e05609eda" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L233_RX2_2B_EDP_TCB_STATUS_025" Guid="a363d88ba-112b-4e39-8bce-f797cc096e25a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_2B_EDP_TCB_VALIDITY_025" Guid="a0ea508e9-ac85-41ae-94d7-2781ecc38cd8a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_2B_EDP_TCB_STATUS_014" Guid="a38fef3fc-1260-4643-bdae-bcc563903527a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L233_RX2_2B_EDP_TCB_VALIDITY_014" Guid="adbc3766a-df15-4425-ac94-034cac2f9942a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="233" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_234_RDP_TCB_STATUS_1A" Guid="abd8e3d22-8ad4-4713-9ef5-1088486036a5a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L234_RX2_1A_RDP_TCB_STATUS_081" Guid="ac47034c8-eb9d-4e51-a22d-e15ba2582297a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L234_RX2_1A_RDP_TCB_VALIDITY_081" Guid="a92d66b56-b691-4378-8004-8895592a07cca" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_234_RDP_TCB_STATUS_1B" Guid="a246dc5e2-22d2-4330-9166-935dac13e5eca" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L234_RX2_1B_RDP_TCB_STATUS_081" Guid="ab4a80b66-b72e-475d-a028-caa802bd1dd7a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L234_RX2_1B_RDP_TCB_VALIDITY_081" Guid="ac95d1f0f-3239-485a-9773-4f6ad9911907a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_234_RDP_TCB_STATUS_2A" Guid="a602f5b14-5e5f-40a4-9dbd-f4069c38660aa" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L234_RX2_2A_RDP_TCB_STATUS_081" Guid="adb3d2e13-16e2-43ee-b9aa-381f46b704a1a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L234_RX2_2A_RDP_TCB_VALIDITY_081" Guid="a85416e2c-54a2-4c15-bb29-19dccdcc0f80a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_234_RDP_TCB_STATUS_2B" Guid="adc8eb9e2-5300-4b7a-8787-82afee1e055aa" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L234_RX2_2B_RDP_TCB_STATUS_081" Guid="ad8c3405a-3500-4856-8476-8de6c73d235ca" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L234_RX2_2B_RDP_TCB_VALIDITY_081" Guid="a1d095fc1-3674-4a07-baa6-4ee84a9a30d4a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="234" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_235_LDP_TCB_STATUS_1A" Guid="a5593d241-a141-413e-beb2-9c1c4f6c24fca" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L235_RX2_1A_LDP_TCB_STATUS_111" Guid="a4ac7150b-97ae-4e6a-9f56-99690e46d908a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_1A_LDP_TCB_VALIDITY_111" Guid="a020cceae-3cd6-4e1f-ac0a-dbad764fab78a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_1A_LDP_TCB_STATUS_001" Guid="a3427ffce-ccf8-4b65-bf4a-7d3b944ad865a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_1A_LDP_TCB_VALIDITY_001" Guid="a8d683e8f-2bf0-4bc9-9815-9c284717adf3a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_235_LDP_TCB_STATUS_1B" Guid="ae184bb4b-aa4c-434f-a896-1ef9367cd1a2a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L235_RX2_1B_LDP_TCB_STATUS_111" Guid="ad2b68211-a52a-4a72-9fa4-6b5f14be91d9a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_1B_LDP_TCB_VALIDITY_111" Guid="a202cca5e-fe73-4797-b476-c439a1ab6684a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_1B_LDP_TCB_STATUS_001" Guid="a9570b157-a797-4501-a68c-2f09305538faa" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_1B_LDP_TCB_VALIDITY_001" Guid="a0050d7ac-eebe-4045-8538-abc9804b88d2a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_235_LDP_TCB_STATUS_2A" Guid="a13195338-2792-4c6b-827e-d86b5f2b5c45a" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L235_RX2_2A_LDP_TCB_STATUS_111" Guid="a0c7a1ce9-4997-46c6-b861-d304f146287ea" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_2A_LDP_TCB_VALIDITY_111" Guid="aeeff0c2f-3d87-41f6-bbbd-774f306d8dffa" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_2A_LDP_TCB_STATUS_001" Guid="af2c2c777-8a25-45a3-aecc-4384b50d8ab1a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_2A_LDP_TCB_VALIDITY_001" Guid="a2697c2f9-b7ff-43df-bddc-a16a7b13b8b6a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_235_LDP_TCB_STATUS_2B" Guid="ae4f277eb-49be-42b1-8b7c-0cf719780feda" Direction="Destination" SamplePeriod="1000">
+    <RP Name="L235_RX2_2B_LDP_TCB_STATUS_111" Guid="a07fcc11e-5693-4852-a51f-1c97a0e37356a" BitOffsetWithinMsg="10" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_2B_LDP_TCB_VALIDITY_111" Guid="a73a9b44e-ebfe-42b8-88a1-3b2683b2c492a" BitOffsetWithinMsg="11" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_2B_LDP_TCB_STATUS_001" Guid="adb96fea5-9c64-48bd-9a0c-fd33a3c31576a" BitOffsetWithinMsg="12" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+    <RP Name="L235_RX2_2B_LDP_TCB_VALIDITY_001" Guid="a918cbdd6-de41-4cda-bb4e-71b008a68913a" BitOffsetWithinMsg="13" DataFormatType="BOOL" Label="235" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_237_1A" Guid="a5bf9cbab-76dd-4550-bc27-0e1596cc60c1a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L237_RX2_1A_EMPC_L_BPCU_AC_1PH_BUS_VOLT_16" Guid="a3c5f35f2-ef46-4adf-9c1d-44c9bebad55aa" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="237" ParameterSize="16" SDIExpected="0" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_237_1B" Guid="a48e6e44b-6d51-4139-970b-024bfb7986bfa" Direction="Destination" SamplePeriod="200">
+    <RP Name="L237_RX2_1B_EMPC_L_BPCU_AC_1PH_BUS_VOLT_16" Guid="abcb25543-87dc-4edd-abd4-08cfe206d582a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="237" ParameterSize="16" SDIExpected="1" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_237_2A" Guid="a03e2a01f-daf8-4697-b33c-1fc428909700a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L237_RX2_2A_EMPC_L_BPCU_AC_1PH_BUS_VOLT_16" Guid="ad7453f64-ea36-41ef-b580-48105670906ba" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="237" ParameterSize="16" SDIExpected="2" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx2_237_2B" Guid="a8e936f18-54ea-4e3e-bfb3-8a9b66e05fdca" Direction="Destination" SamplePeriod="200">
+    <RP Name="L237_RX2_2B_EMPC_L_BPCU_AC_1PH_BUS_VOLT_16" Guid="a76fe364f-37cc-4d5b-ba38-63b98a41cb80a" BitOffsetWithinMsg="10" DataFormatType="BNR" Label="237" ParameterSize="16" SDIExpected="3" SSM="BNR" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_240_1A_R_BPCU_EMER_TEST_ENABLE" Guid="aa5579a40-44bb-43f0-bfdf-ce9790e41156a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L240_RX1_1A_R_BPCU_EMER_TEST_ENABLE" Guid="af56dde5c-d88e-49e9-ab94-75d9465db877a" BitOffsetWithinMsg="10" DataFormatType="DIS" Label="240" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_240_1B_R_BPCU_EMER_TEST_ENABLE" Guid="a8c9ca59d-ac8f-4c53-b412-3a29c5175cd7a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L240_RX1_1B_R_BPCU_EMER_TEST_ENABLE" Guid="aa9ed17b3-87d6-40af-9946-0137ff74b139a" BitOffsetWithinMsg="10" DataFormatType="DIS" Label="240" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_240_2A_R_BPCU_EMER_TEST_ENABLE" Guid="a8ec70200-40a1-406d-a026-6d28dee18b82a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L240_RX1_2A_R_BPCU_EMER_TEST_ENABLE" Guid="a583885b9-3fbe-4ea6-b8f0-fe3b7cd15256a" BitOffsetWithinMsg="10" DataFormatType="DIS" Label="240" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_Rx1_240_2B_R_BPCU_EMER_TEST_ENABLE" Guid="a9d560b86-7987-4ea3-b251-9c2bdb47c2e5a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L240_RX1_2B_R_BPCU_EMER_TEST_ENABLE" Guid="a49a2e894-98b6-44d8-b098-ef2565268ef4a" BitOffsetWithinMsg="10" DataFormatType="DIS" Label="240" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_RX2_240_1A_R_BPCU_EMER_TEST_ENABLE" Guid="a827ffe67-c90b-4155-9460-70a9e8bcba32a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L240_RX2_1A_R_BPCU_EMER_TEST_ENABLE" Guid="a9105e413-f508-4853-9f8c-85a6db38fb8fa" BitOffsetWithinMsg="10" DataFormatType="DIS" Label="240" ParameterSize="1" SDIExpected="0" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_RX2_240_1B_R_BPCU_EMER_TEST_ENABLE" Guid="a7ea76730-7e90-4cc8-8be4-a677db07f34ca" Direction="Destination" SamplePeriod="200">
+    <RP Name="L240_RX2_1B_R_BPCU_EMER_TEST_ENABLE" Guid="aeea5712d-6927-42d0-a534-1f48acae45a5a" BitOffsetWithinMsg="10" DataFormatType="DIS" Label="240" ParameterSize="1" SDIExpected="1" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_RX2_240_2A_R_BPCU_EMER_TEST_ENABLE" Guid="a292f8984-6521-4007-9af9-69138c7a3583a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L240_RX2_2A_R_BPCU_EMER_TEST_ENABLE" Guid="a9c9efc1d-5ef9-41cd-b4fc-3e229cce6c30a" BitOffsetWithinMsg="10" DataFormatType="DIS" Label="240" ParameterSize="1" SDIExpected="2" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+  <A429Port Name="pi429_RX2_240_2B_R_BPCU_EMER_TEST_ENABLE" Guid="a03a19b15-07d7-42ea-99e1-3926080efcf7a" Direction="Destination" SamplePeriod="200">
+    <RP Name="L240_RX2_2B_R_BPCU_EMER_TEST_ENABLE" Guid="abe8265ed-1fd5-478f-8419-f867a065f3fda" BitOffsetWithinMsg="10" DataFormatType="DIS" Label="240" ParameterSize="1" SDIExpected="3" SSM="DIS" SysLatencyWCLimit="900" />
+  </A429Port>
+</HostedFunctionClass>

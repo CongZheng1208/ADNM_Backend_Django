@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponentClass Name="WWCLASS" Guid="ad964eaf1-b6de-4ced-a283-ffa02bf77ff3a" XsdVersion="8.8" ATA="38xxxx" ComputeTime="6" Criticality="D" FloatingPointExceptionEnable="True" MemoryBssSize="2981888" MemoryDataSize="81920" MemoryPersistentBssSize="2981888" MemoryPersistentDataSize="81920" MemoryRoDataSize="131072" MemoryTextSize="876544" PartitionId="91" PartitionType="APP_PARTITION" Period="50" RequiredMemorySize="10391552" SchedulePriority="0">
+  <A653QueuingPort Name="po_A653S_OMS_WW_Fault_Report" Guid="aec02de3d-ba1a-4a88-9acd-96da5c87a5f2a" Direction="Source" MessageSize="28" Networks="Both" QueueLength="1" RefreshPeriod="2000">
+    <A664Message Name="A664_OMS_WW_Fault_Report_Msg" Guid="af18e59c1-d7ba-4ec8-8c01-c5417bb5cac5a" EdeEnable="True" MessageOverhead="32" MessagePad="29" MessageSize="28" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="2000">
+      <DS Name="FSS1" Guid="a230734a5-a681-41f1-a67e-6b8c7e51d1a9a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a2afb57b6-99a5-4fee-9831-205a05003da9a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="2000" />
+        <DP Name="FSB2" Guid="a8c8c4a20-949f-472b-8592-753e9eb55971a" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="2000" />
+        <DP Name="FSB3" Guid="af3948200-718f-4222-9148-f9c1c3af0260a" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="2000" />
+      </DS>
+      <DS Name="DS_1_Waste_LRU_Fault" Guid="adce3bdae-ce44-4cd6-a721-d417af087e0ca" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="TA_FWD_Fault" Guid="aa8dc5d8e-6c7d-4ec0-8659-c87e31c0ee01a" BitOffsetWithinDS="0" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_FWD_Flush_SW_Fault" Guid="aadea2127-7ad2-4ab0-b24f-a49449d0569ea" BitOffsetWithinDS="1" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_FWD_Maintenance_SW_Fault" Guid="aed75835c-bd5a-474a-9c15-c78f49d8c371a" BitOffsetWithinDS="2" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_FWD_Rinse_Valve_Fault" Guid="aebd5e49b-d9ee-429f-89e6-5e6f6c90eae2a" BitOffsetWithinDS="3" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_FWD_Flush_Valve_Fault" Guid="a2fbd9878-f4b1-40d0-ad55-302a76beb9c4a" BitOffsetWithinDS="4" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_FWD_Pin_Programming_Fault" Guid="adc75d94e-db11-4cd0-8eb2-93b222642386a" BitOffsetWithinDS="5" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="FWD_TA_Loss_of_Communication" Guid="a34369ca6-79c4-4fe5-b5f6-2ad32fd6a9c1a" BitOffsetWithinDS="6" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_LH_Fault" Guid="a47d68824-d23c-4c3d-a3b4-c976258a64e0a" BitOffsetWithinDS="7" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_LH_Flush_SW_Fault" Guid="a2ee85a96-9e7e-487c-9418-59ae785a82f1a" BitOffsetWithinDS="8" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_LH_Maintenance_SW_Fault" Guid="a2c0a26d2-609a-405f-ba4d-298527b6b6a1a" BitOffsetWithinDS="9" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_LH_Rinse_Valve_Fault" Guid="a7304fcc0-d8c3-42e9-b4ef-6ff7b1304f13a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_LH_Flush_Valve_Fault" Guid="a7efbefe1-a38e-4856-8c3c-48990157b3f5a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_LH_Pin_Programming_Fault" Guid="a20ea2c0c-3f76-4b9e-a115-7d932593bc21a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="AFT_LH_TA_Loss_of_Communication" Guid="a503f4f27-9f41-4e39-9442-b5445e213ac7a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_RH_Fault" Guid="a7fc4946f-a5f9-42b8-b8e0-8e42f8d0fd7ba" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_RH_Flush_SW_Fault" Guid="ac937d90a-8a2b-4781-b091-ee549dc495eea" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_RH_Maintenance_SW_Fault" Guid="a9a5dca3b-1c02-45ef-8e90-b28338dcf255a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_RH_Rinse_Valve_Fault" Guid="ac4d6f30d-9f5b-47ca-8d90-10b7215f2448a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_RH_Flush_Valve_Fault" Guid="a5e3c786b-9d0f-4e2e-90e0-8b8f6ee7a985a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="TA_AFT_RH_Pin_Programming_Fault" Guid="a987f8a1b-0f94-4418-9e8d-ea1d2677d6a5a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="AFT_RH_TA_Loss_of_Communication" Guid="a7ac04f10-bf26-4474-aa6f-9841080e2eaca" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="PLS_75_Fault" Guid="ac27df76b-719e-4c7e-b2c6-dad6c0d2cc4ca" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="PLS_75_Pin_Programming_Fault" Guid="a350c32b4-8c56-4784-b64a-af0d4fcce9b1a" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="PLS_75_Loss_of_Communication" Guid="a0fd83133-67c8-45f3-a7cf-5e852394bd24a" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="PLS_100_Fault" Guid="a1c986247-29a1-4a5f-ab34-bdf081509fa7a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="PLS_100_Pin_Programming_Fault" Guid="ae1a51090-7448-405a-9d9d-d2f2ac79cfa5a" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="PLS_100_Loss_of_Communication" Guid="a50f5d60a-aabf-44a8-be85-00f84a92b7cda" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="PLS_75_PLS_100_Mismatch" Guid="ac64b017c-7347-42b3-a85f-d3904c7574dba" BitOffsetWithinDS="27" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_FWD_GAL_Fault" Guid="a73bc52c2-7ac7-4258-bf90-cd75e9d5563ea" BitOffsetWithinDS="28" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_FWD_GAL_Pin_Programming_Fault" Guid="aeda3c986-5af8-45f2-a71b-69169d0bb048a" BitOffsetWithinDS="29" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_FWD_GAL_Loss_of_Communication" Guid="ad500e926-74cf-4da2-bb01-e26ac31fa020a" BitOffsetWithinDS="30" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_GAL_Fault" Guid="aad07bdb2-d3af-4cf8-9b31-8c7f08a3f67ea" BitOffsetWithinDS="31" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_GAL_Pin_Programming_Fault" Guid="ac65df578-4eb3-4299-b04c-c732a720f4bca" BitOffsetWithinDS="32" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_GAL_Loss_of_Communication" Guid="a470a5309-d2be-425e-b299-34cba747482da" BitOffsetWithinDS="33" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_FWD_LAV_Fault" Guid="ab1eb2918-040b-4ec4-83ce-2b42ff745ad3a" BitOffsetWithinDS="34" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_FWD_LAV_Pin_Programming_Fault" Guid="a06861dbf-0ab2-4dad-920a-76ec25b70fa1a" BitOffsetWithinDS="35" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_FWD_LAV_Loss_of_Communication" Guid="abbcfc447-e2c1-4fe5-aebb-8dc473ad1840a" BitOffsetWithinDS="36" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_LAV_LH_Fault" Guid="a59015206-e3ae-4b01-90c5-21a51173e420a" BitOffsetWithinDS="37" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_LAV_LH_Pin_Programming_Fault" Guid="af8dbb571-c44b-41e2-864b-9124d5618cdba" BitOffsetWithinDS="38" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_LAV_LH_Loss_of_Communication" Guid="a8f49f1fb-08ac-40e7-b3bd-37eacf8eec38a" BitOffsetWithinDS="39" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_LAV_RH_Fault" Guid="a1fe5915a-50ba-4687-8b2a-27f76b6e9641a" BitOffsetWithinDS="40" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_LAV_RH_Pin_Programming_Fault" Guid="a3ff56a5d-da41-4e08-8137-8ccc1fcaa5eda" BitOffsetWithinDS="41" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="GWIV_AFT_LAV_RH_Loss_of_Communication" Guid="aaa05510f-3f14-4776-8e57-20bc08bb56a4a" BitOffsetWithinDS="42" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VFMD_Loss_of_Communication" Guid="a78863dc4-d940-4705-9280-f1632c71af7da" BitOffsetWithinDS="43" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VG_Fault" Guid="a8701346b-8e51-4ff6-be05-48ffd8230881a" BitOffsetWithinDS="44" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VG_Overheat_Fault" Guid="a5a2e0754-a114-4448-a29a-a497abb26a02a" BitOffsetWithinDS="45" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VFMD_Fault" Guid="a7028b92c-226a-4153-adbd-b7fc3b45117ca" BitOffsetWithinDS="46" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VFMD_Internal_Fault" Guid="a8b56cbfe-3d20-49c6-9f43-348c5a065c99a" BitOffsetWithinDS="47" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VFMD_Overheat_Fault" Guid="a9b1e6359-74bd-4ba3-b32a-6ea8ed53828fa" BitOffsetWithinDS="48" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VFMD_Internal_CAN_Fault" Guid="ada6742c9-797e-4672-b5e4-c910e2c9a10fa" BitOffsetWithinDS="49" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VFMD_825_Interface_Fault" Guid="af0ef1d00-5ba2-4198-903a-0f0924f4ef02a" BitOffsetWithinDS="50" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VFMD_Overcurrent_Fault" Guid="a32f7ff14-356c-4017-8402-1e3ce8a591eba" BitOffsetWithinDS="51" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="VFMD_Overvoltage_Fault" Guid="abe80771c-504f-44e3-88ac-134a6e10f626a" BitOffsetWithinDS="52" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Loss_of_115VAC_Phase_A_Fault" Guid="a92cff141-b226-4ddf-9c34-d43c1b6c87bea" BitOffsetWithinDS="53" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Loss_of_115VAC_Phase_B_Fault" Guid="abfa51982-d077-4040-957e-b21f5f2db9a8a" BitOffsetWithinDS="54" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Loss_of_115VAC_Phase_C_Fault" Guid="a2d13759d-e42b-498a-bc91-dbf91116fb10a" BitOffsetWithinDS="55" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="WST_Service_DR_SW_Fault" Guid="aee7c377e-aca0-410e-9a05-783d6404a3f4a" BitOffsetWithinDS="56" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED1" Guid="a4bead9ac-c90b-4e61-a428-be1e762375c7a" BitOffsetWithinDS="57" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED3" Guid="ae0c40e43-4ca4-4090-9c17-a2bbbbc13790a" BitOffsetWithinDS="58" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Waste_Tank_Drain_Line_Heater_Fault" Guid="a28da8867-6687-4e75-90f7-e6fbec7e0ed3a" BitOffsetWithinDS="59" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Svc_PN_DR_VLV_RINSE_NIP_HTR_Fault" Guid="a88ef79be-2726-4a92-af6c-fb514b852322a" BitOffsetWithinDS="60" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_6_Control_Fault" Guid="a17b1e77b-4d09-4566-adcb-a535e1ceb646a" BitOffsetWithinDS="61" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_9_Control_Fault" Guid="ab7169a6d-040d-4081-afbf-b7a38d3a3a05a" BitOffsetWithinDS="62" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED2" Guid="a492469ad-25b4-4806-99f5-4eb698c0176ba" BitOffsetWithinDS="63" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+      </DS>
+      <DS Name="DS_2_Water_LRU_Fault" Guid="acec3ce56-3ca1-4725-8a5c-570d646b6631a" ByteOffsetFSF="5" ByteOffsetWithinMsg="16" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="DR_VLV_Fault" Guid="ac641656d-1585-48b8-b9cf-f927f178d088a" BitOffsetWithinDS="0" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="DR_VLV_Failed_to_Open_Close_Fault" Guid="a5ea149bf-e335-415d-a076-00fa583b7723a" BitOffsetWithinDS="1" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="DR_VLV_Pin_Programming_Fault" Guid="a7b7718f9-6674-49fe-8218-07491879d74ea" BitOffsetWithinDS="2" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="DR_VLV_Loss_of_Communication" Guid="a1ce26673-d425-4ab9-8d14-1fb92fdb7306a" BitOffsetWithinDS="3" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="FD_VLV_Fault" Guid="af9bce507-e6fc-4560-8c0a-54b71562f23ea" BitOffsetWithinDS="4" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="FD_VLV_Failed_to_Open_Close_Fault" Guid="a0e65f7fe-d776-4325-b10c-33b647768a48a" BitOffsetWithinDS="5" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="FD_VLV_Pin_Programming_Fault" Guid="a70a371de-08af-4af5-a170-eb6e1bd1e2e8a" BitOffsetWithinDS="6" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="FD_VLV_Loss_of_Communication" Guid="a97b23cb0-e1ca-42e3-b7c1-f05f86512f41a" BitOffsetWithinDS="7" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="WLS_Fault" Guid="abc6d517a-a5e2-4b87-9e40-0e323ac7055ca" BitOffsetWithinDS="8" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="WLS_Loss_of_Communication" Guid="a819bcd25-25d4-4dff-a920-849223a46561a" BitOffsetWithinDS="9" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Air_Compressor_Fault" Guid="a5025e4ba-e7e1-48c6-81b0-067c584639c9a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Pressure_SW_Fault" Guid="a2822184b-fbd3-42b8-b10d-2ce537f3cc7aa" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="F_D_SW_Fault" Guid="a65ecaa71-2e0b-4c1a-8904-50b9b0a9086aa" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Pressurization_Fault" Guid="abe94e9c1-56d7-4c9f-9e18-065ec3b1d564a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Spare" Guid="a0a9b661a-da52-437b-8394-fd837c479567a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="HTD_Hose_FWD_LAV_Fault" Guid="a495c874f-7901-4933-b742-51ea91ffd91ba" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="HTD_Hose_FWD_GAL_Fault" Guid="a20007eca-e18e-40bf-9b10-5e601f192c18a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Inline_HTR_FWD_Fault" Guid="aa97f286d-5257-4fa4-a2de-25e297f29e72a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Inline_HTR_MID_Fault" Guid="a8e7320b7-0cc9-4d26-9aa5-14cd967fc4a5a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Inline_HTR_AFT_Fault" Guid="a87469d79-fdbf-4799-881d-2cbc0b1e352ca" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Inline_HTR_AFT_Dist_Fault" Guid="a7ba0cbe3-1a7e-4a95-92fc-e2891f8db893a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="HTD_Hose_AFT_GAL_Fault" Guid="a1d156185-e344-4910-96bb-0c70024d48aba" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="HTD_Hose_AFT_LAV_LH_Fault" Guid="a2f051783-6f9c-486f-bf8a-df6ca7f18e41a" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="HTD_Hose_AFT_LAV_RH_Fault" Guid="ae2c4db57-7526-4f83-b1e1-0071ed32a88da" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Water_Tank_Heater_Fault" Guid="a2af55819-9de8-4c19-bfe1-fd1bdb34f23ca" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="FD_Nipple_Heater_Fault" Guid="a1e4e5568-050b-47e7-8461-41cee312d91fa" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="FD_VLV_Heater_Fault" Guid="ab523d47d-d587-481e-a74e-cb9ad8890676a" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="DR_VLV_Heater_Fault" Guid="a152f7b3c-76aa-45b9-a534-1bb53b7d0b04a" BitOffsetWithinDS="27" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_1_Control_Fault" Guid="a14995242-c780-410b-929c-e44237a04aa6a" BitOffsetWithinDS="28" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_2_Control_Fault" Guid="a03f881f9-dece-462f-95f9-f45f4f2b11f8a" BitOffsetWithinDS="29" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_3_Control_Fault" Guid="a38994208-124b-4137-9f68-5bb0caca2208a" BitOffsetWithinDS="30" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_4_Control_Fault" Guid="a5fbe4b4a-7585-421d-9db8-340272b713eaa" BitOffsetWithinDS="31" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_5_Control_Fault" Guid="ab9056212-eb4d-4829-8ba2-ca9740d553a6a" BitOffsetWithinDS="32" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_7_Control_Fault" Guid="ab74236e3-c16b-491f-b052-03a1d4a952b1a" BitOffsetWithinDS="33" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Heater_Group_8_Control_Fault" Guid="a8d9ef293-6d22-416e-9ea9-f71f7ebaf4d5a" BitOffsetWithinDS="34" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="OVERFLOW_TANK_TO_VALVE_Heater_Fault" Guid="ab31e4d98-49bb-412e-bffb-bc3ab2747dc3a" BitOffsetWithinDS="35" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED2" Guid="a9e6d2e7d-55b9-4757-b484-91f565fbdacea" BitOffsetWithinDS="36" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_1" Guid="a2453d149-6aaa-49b0-ac84-1deeaba902d0a" BitOffsetWithinDS="37" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_2" Guid="a6e9bb8c0-7dbc-40a8-884e-b09689521f91a" BitOffsetWithinDS="38" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_3" Guid="a7f7a1768-b1a5-4b16-8b71-58456b91ffffa" BitOffsetWithinDS="39" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_4" Guid="a13ff8c5d-5d22-4452-a534-a19b6d424ebba" BitOffsetWithinDS="40" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_5" Guid="a95a637d1-14ee-42d4-9ed0-86d29b75a64ba" BitOffsetWithinDS="41" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_6" Guid="a07bd1c2a-8bf4-40fb-b0f1-e9c1c87cccf5a" BitOffsetWithinDS="42" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_7" Guid="acf49aaf3-f480-4823-a0b7-60048f1122e9a" BitOffsetWithinDS="43" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_8" Guid="afa86f780-aa9e-482c-be12-0aa08c6b50b9a" BitOffsetWithinDS="44" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_9" Guid="aca659467-4590-475e-b799-3fd9a26c7defa" BitOffsetWithinDS="45" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_10" Guid="abed0b309-f691-4811-87ad-eb2b86dd9804a" BitOffsetWithinDS="46" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_11" Guid="a0eac8ccb-3969-4446-b9ab-17e1ca2940fba" BitOffsetWithinDS="47" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_12" Guid="a5b7f4b41-3fc6-4640-8ce5-025f3fd4fb4ca" BitOffsetWithinDS="48" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_13" Guid="ac5ada225-30a2-4f10-9dec-dea5efebf4b6a" BitOffsetWithinDS="49" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_14" Guid="a4007b0c3-b856-4590-a600-f5470182e523a" BitOffsetWithinDS="50" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_15" Guid="a2084c2da-5618-4b25-ad0e-ec921e471aeaa" BitOffsetWithinDS="51" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_16" Guid="ab4cc9db8-e43f-4495-97f0-c95c00e162baa" BitOffsetWithinDS="52" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_17" Guid="a3b698e48-7d8b-4aac-a8aa-87b3d712b128a" BitOffsetWithinDS="53" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_18" Guid="abd1878d0-2cdc-461c-b4db-14ddc3e3f7cea" BitOffsetWithinDS="54" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_19" Guid="ac4b7665d-0df4-4f64-9365-99480a423915a" BitOffsetWithinDS="55" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_20" Guid="a9404156f-c603-4bbc-ac54-88a374c33bf2a" BitOffsetWithinDS="56" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_21" Guid="a27515957-4305-46a4-9853-1f68abd583ffa" BitOffsetWithinDS="57" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_22" Guid="a559d823a-3e05-43a8-99e4-5f4649db5972a" BitOffsetWithinDS="58" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_23" Guid="a9b4e2ef9-a237-485d-9a8b-83880adc4675a" BitOffsetWithinDS="59" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_24" Guid="a2cd46ca0-320d-4735-8200-343d89d6bf5ea" BitOffsetWithinDS="60" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_25" Guid="a929014e2-e2dc-488e-9a3f-b00b7752cd7ba" BitOffsetWithinDS="61" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_26" Guid="a2f3614ac-f7f4-478c-b34b-b18cdb95d3f1a" BitOffsetWithinDS="62" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="RESERVED_27" Guid="acc4feb20-2423-4f37-b31e-2100efcfb06aa" BitOffsetWithinDS="63" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+      </DS>
+      <DS Name="DS_3_Initiated_Test_Stat" Guid="a3b1abf20-292f-48d3-99ba-bc8c0f3185d0a" ByteOffsetFSF="6" ByteOffsetWithinMsg="24" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Able_to_Test" Guid="a0fdaa924-5140-4272-8b7d-8f354114666fa" BitOffsetWithinDS="0" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Inhibition_Condition_Status" Guid="a5bbdd8ea-da25-47f4-b53c-192d01fef643a" BitOffsetWithinDS="1" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+        <DP Name="Test_Complete" Guid="ae0a13750-a143-4285-a914-f1d1164694dda" BitOffsetWithinDS="2" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="2000" ZeroState="No Fault" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="po_A653S_OMS_WW_CR" Guid="a0b2f8b90-fd77-412c-a538-f681dec1620ea" Direction="Source" MessageSize="1920" Networks="Both" QueueLength="1" RefreshPeriod="4000">
+    <A664Message Name="A664_OMS_WW_Configuration_Report_Msg" Guid="ae846722d-8051-4219-8ad6-be6f259e1f69a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1920" MsgDataProtocolType="ARINC 624 Multicast" TransmissionIntervalMinimum="4000">
+      <DS Name="DS_OMS_WW_Configuration_Report_Message" Guid="aa3c6406f-13d2-4f38-aa24-3691311015ada" ByteOffsetWithinMsg="0" DataSetSize="1920" DsDataProtocolType="Parametric data">
+        <DP Name="OMS_WW_Configuration_Report" Guid="acaeaf9c8-ee08-44b4-ae5f-3fe01f4992bba" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="15360" PublishedLatency="200" TransmissionIntervalMinimum="4000" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="po_A653S_WWS_FWD_HTR_PC" Guid="a2e80e709-7a5f-48ec-b53c-f7a698a417c1a" Direction="Source" MessageSize="16" Networks="Both" RefreshPeriod="200">
+    <A664Message Name="A664_Heater_Group_FWD_RPDU_Cmd_Msg" Guid="adc767e96-0f39-4be2-996a-8556e6719f10a" EdeEnable="True" MessageOverhead="32" MessagePad="48" MessageSize="16" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1" Guid="a45555e29-135b-45a4-a4f3-55af87ab2bbea" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a465dabdc-0dd5-4f6f-bd2b-a6d99d40cfe3a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB2" Guid="adb28f1e0-443d-42f5-b6be-841544c32bdfa" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_1_RPDU_Cmd_Message" Guid="a9973f389-5270-4b4b-92da-7d1b89048dc8a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_1_RPDU_ESW_CMD" Guid="add033fe4-d5a3-4998-8368-d09c1b22b827a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_2_RPDU_Cmd_Message" Guid="ac1e239e1-a15d-45a5-9c24-baabec4017c1a" ByteOffsetFSF="5" ByteOffsetWithinMsg="12" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_2_RPDU_ESW_CMD" Guid="a21599b8a-2be4-48d6-943f-0221ff509b02a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="po_A653S_WWS_AFT1_HTR_PC" Guid="ad6c9030e-8413-4182-bd6a-33582db1a1f4a" Direction="Source" MessageSize="24" Networks="Both" RefreshPeriod="200">
+    <A664Message Name="A664_Heater_Group_AFT1_RPDU_Cmd_Msg" Guid="adae26ce4-cf96-41cf-a90b-84774ba0a1c4a" EdeEnable="True" MessageOverhead="32" MessagePad="96" MessageSize="24" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1" Guid="a6d3de2d0-02d3-4fae-b56c-f53ef80182f1a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a008f2559-bb75-4db0-aa3f-74bbab5971a8a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB2" Guid="ab42b06df-970b-44af-b7a7-fd05f5060f05a" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB3" Guid="afcef7558-f7c4-4eac-86f6-36e7b7c5df8ca" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB4" Guid="aa0f2f01c-aeed-4f63-bd73-06a3b48349eea" BitOffsetWithinDS="0" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_3_RPDU_Cmd_Message" Guid="a81dcfd14-f68f-4c19-b9d5-31f4a7758a59a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_3_RPDU_ESW_CMD" Guid="aa211f669-bfe9-4166-9773-f746e2843d36a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_4_RPDU_Cmd_Message" Guid="afd4159c3-baf4-4b01-a302-531877145866a" ByteOffsetFSF="5" ByteOffsetWithinMsg="12" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_4_RPDU_ESW_CMD" Guid="af4e3e13c-562e-4376-95df-4e2993c60263a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_5_RPDU_Cmd_Message" Guid="aa1d50828-7175-432a-aa09-4ad95e896d1ca" ByteOffsetFSF="6" ByteOffsetWithinMsg="16" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_5_RPDU_ESW_CMD" Guid="ad6ff2833-bf80-4aa6-b531-ef812ddcf4c0a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_6_RPDU_Cmd_Message" Guid="ada382220-46f5-4141-a01b-f2a3427aaaefa" ByteOffsetFSF="7" ByteOffsetWithinMsg="20" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_6_RPDU_ESW_CMD" Guid="a2111b690-625b-460e-9813-595584d97e9fa" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="po_A653S_WWS_AFT2_HTR_PC" Guid="abde13602-a5d3-4cc1-ae44-9a35191892efa" Direction="Source" MessageSize="20" Networks="Both" RefreshPeriod="200">
+    <A664Message Name="A664_Heater_Group_AFT2_RPDU_Cmd_Msg" Guid="a9f638e8c-fdd3-4fe8-993a-222bcd70ffa4a" EdeEnable="True" MessageOverhead="32" MessagePad="72" MessageSize="20" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1" Guid="a90c74ee5-3599-41eb-b0c9-11762c82721fa" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="ae063fc07-15b0-4b3e-ae07-8848431e7009a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB2" Guid="a4ed4f130-9d6d-4287-8fd4-aff2ce5d9868a" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB3" Guid="af7c18042-a298-4e14-b1d8-5a21b3521e1ea" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_7_RPDU_Cmd_Message" Guid="a5cb242e5-c37a-4c5b-b4b8-2af43783c259a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_7_RPDU_ESW_CMD" Guid="a326be421-e8ca-437b-bd90-377b5043ee0aa" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_8_RPDU_Cmd_Message" Guid="abacc14bd-83f2-4b87-a2a6-1d748ca2d3eaa" ByteOffsetFSF="5" ByteOffsetWithinMsg="12" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_8_RPDU_ESW_CMD" Guid="a8ffe4d52-ccb9-4950-8345-4b11fb46445da" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Heater_Group_9_RPDU_Cmd_Message" Guid="a45b94e4e-556a-43ef-8404-b6710122223da" ByteOffsetFSF="6" ByteOffsetWithinMsg="16" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Heater_Group_9_RPDU_ESW_CMD" Guid="af7bea93c-0af6-4d87-b968-4b9fd89a7d98a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="po_A653S_WW_LRU_PC" Guid="a23b7e70f-5b58-4eec-bf6c-e3b35b994bbaa" Direction="Source" MessageSize="56" Networks="Both" RefreshPeriod="200">
+    <A664Message Name="A664_Water_Waste_LRU_Power_Control_Msg" Guid="a871939fb-ed39-4798-b9b2-3c900ad351a9a" EdeEnable="True" MessageOverhead="32" MessagePad="176" MessageSize="56" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1" Guid="a2ddc57b1-42bc-42b3-afdb-246fbd2934bda" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a992c4141-4eec-4530-a1c7-aac185a08f1ea" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB2" Guid="a72d5ed81-5f2a-4313-966b-c483e6a95b3da" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB3" Guid="aae9fe862-7f61-4b2f-83d7-e7e3956a6d4ba" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB4" Guid="a730c9ab2-953a-439c-89c2-e4a4060f6827a" BitOffsetWithinDS="0" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_PLS100_TA_AFT_LAV_RH_Power_Command_Message" Guid="aa5aacc3e-7e63-4a19-9513-6986b5b5c8d1a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="PLS100_TA_AFT_LAV_RH_RPDU_ESW_CMD" Guid="ac6a6ca4c-7c7d-4119-9c76-21c2804dd98da" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_GWIV_AFT_LAV_RH_WLS_Power_Command_Message" Guid="ac1641045-355f-468e-a355-fc77e2e03247a" ByteOffsetFSF="5" ByteOffsetWithinMsg="12" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="GWIV_AFT_LAV_RH_WLS_RPDU_ESW_CMD" Guid="a414eb468-0323-4bad-b2f5-ea83cfbd6a72a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_GWIV_FWD_LAV_GAL_Power_Command_Message" Guid="a60cea9d7-560b-4788-bc94-022fe1839619a" ByteOffsetFSF="6" ByteOffsetWithinMsg="16" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="GWIV_FWD_LAV_GAL_RPDU_ESW_CMD" Guid="a28490918-089c-48e7-aec2-fb064700cde4a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_TA_FWD_LAV_Power_Command_Message" Guid="a298fd9c3-8f6b-4d44-8ff4-eb9406f2aae8a" ByteOffsetFSF="7" ByteOffsetWithinMsg="20" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="TA_FWD_LAV_RPDU_ESW_CMD" Guid="a8e7c586a-c443-4e07-96c6-4892a084e589a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="FSS2" Guid="a58b8e88b-e476-407d-83f0-04d29bf7965fa" ByteOffsetFSF="0" ByteOffsetWithinMsg="24" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB5" Guid="ac936b4a7-e7fb-479e-a3a2-5b81e284451ea" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB6" Guid="a3467434c-c0fb-4c11-b068-2bc0a65f233fa" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB7" Guid="a5382ca80-336e-4412-82f7-53a8fa1f43a8a" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB8" Guid="a0e49467b-0183-4573-b300-f25b08757dcba" BitOffsetWithinDS="0" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_PLS75_TA_AFT_LAV_LH_Power_Command_Message" Guid="a557a5b62-24d8-4580-b770-2f7143ecd598a" ByteOffsetFSF="24" ByteOffsetWithinMsg="28" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="PAD" Guid="a1468e559-d4fc-41ed-bf1e-bee7debc6395a" BitOffsetWithinDS="0" DataFormatType="PAD" ParameterSize="32" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="PLS75_TA_AFT_LAV_LH_RPDU_ESW_CMD" Guid="af4f8adcc-b95c-46d6-ba4d-7deb0b7ebf32a" BitOffsetWithinDS="32" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_GWIV_AFT_LAV_LH_GAL_Power_Command_Message" Guid="a3401baa7-f281-4f54-9626-bf583a011b82a" ByteOffsetFSF="25" ByteOffsetWithinMsg="36" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="GWIV_AFT_LAV_LH_GAL_RPDU_ESW_CMD" Guid="a16df4c02-a3d6-4b59-9ca5-1bea966fc244a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Spare_1" Guid="a6d49405e-baaf-4ae2-9c4f-1573b89410efa" ByteOffsetFSF="26" ByteOffsetWithinMsg="40" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="Spare" Guid="a8349f151-bdd0-41ec-89a6-c52ecc8cb65ca" BitOffsetWithinDS="0" DataFormatType="SPAR" ParameterSize="64" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Spare_2" Guid="a6f132e8d-1611-49af-97d2-8cbefa098549a" ByteOffsetFSF="27" ByteOffsetWithinMsg="48" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="Spare" Guid="a98ca1a02-b57f-47d2-8772-e4fbf521ca60a" BitOffsetWithinDS="0" DataFormatType="SPAR" ParameterSize="64" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="po_A653S_VFMD_Power_Control" Guid="a66329209-0928-4156-89c9-e6b43414219aa" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="200">
+    <A664Message Name="A664_VFMD_Power_Control_Msg" Guid="a54f8cad4-8bc9-4a6e-b682-fed3eb7d7727a" EdeEnable="True" MessageOverhead="32" MessagePad="24" MessageSize="12" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1" Guid="a9d889aaf-3604-4401-8e85-97db01bfd355a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a73d97260-ad09-4dd4-9bd4-9f8a62d18007a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_VFMD_Power_Command_Message" Guid="a2904423d-c30f-4590-872c-122072f5c977a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="VFMD_RPDU_ESW_CMD" Guid="a1dabf244-5908-4d3c-b902-fc91955bd960a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653QueuingPort Name="po_A653Q_FTS_DATA_SESSION" Guid="a5abcdfee-2566-4018-ab8e-10d40d1c3c6fa" Direction="Source" MessageSize="12" Networks="Both" QueueLength="5" RefreshPeriod="200">
+    <A664Message Name="A664_FTS_DATA_SESSION_OUT_Msg" Guid="aca47eafd-5780-4e8f-a801-ea0c8e1a31c4a" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="12" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1" Guid="aa540c878-90ae-491c-9fb0-f409682d5376a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a9fed60e0-3748-4285-97f3-3f133e556370a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_FTS_DATA_SESSION_OUT_Message" Guid="ae7bc0a79-e28a-4cd2-b09d-330c41ea5cada" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="FTS_DATA_SESSION_OUT" Guid="afd8f93bd-7b83-4710-bc3c-db191bde74faa" BitOffsetWithinDS="0" DataFormatType="UINT" ParameterSize="32" PublishedLatency="50" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="po_A653S_WWS_CCS_Ouput" Guid="acc96031a-252a-43a6-888d-ee8a059366f1a" Direction="Source" MessageSize="20" Networks="Both" RefreshPeriod="1000">
+    <A664Message Name="A664_WWS_CCS_Output_Msg" Guid="a7fd67f95-0f25-4c3a-b9ef-6366bab33ae1a" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="20" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="1000">
+      <DS Name="FSS1" Guid="a0fb87a80-0e5d-4c15-b4fc-6e7bb3e474dda" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="aadb7cf73-747a-4c37-9b67-9e8519a6f3c7a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+        <DP Name="FSB2" Guid="a78ba712d-11c3-4e04-939f-eca22635344ca" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+        <DP Name="FSB3" Guid="a20a15052-f345-43b6-814a-d201c84f2ef7a" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+      </DS>
+      <DS Name="DS_A429_WWS_Water_Level_Status" Guid="ac4d7ea39-9668-4c46-a581-77e1d606b0dda" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <A429Word Name="WWS_Water_Level_Status" Guid="a21a77a90-0613-4b6f-8a8d-1da8f3891a3aa" BitOffsetWithinDS="0">
+          <DP Name="Label" Guid="aa9094e47-300c-4a09-80aa-7df1610af2b8a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="261" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="SDI" Guid="a6aad50a1-ed3f-4742-93f6-d8405145671ea" BitOffsetWithinDS="8" CodedSet="0=Not Used;1=Available;2=Not Used;3=Not Used" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="WWS_WTR_LVL_QUANT" Guid="a76138b6d-0b46-4b77-ac1b-4cbf953aabd5a" BitOffsetWithinDS="10" DataFormatType="UBNR" FullScaleRngMax="255" FullScaleRngMin="0" FuncRngMax="253" FuncRngMin="0" LsbRes="1" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="1000" Units="liters" />
+          <DP Name="WWS_WTR_LVL_QUANT_VALID" Guid="a911a300a-c16d-433a-a7eb-50867566cd53a" BitOffsetWithinDS="18" DataFormatType="UBNR" FullScaleRngMax="1" FullScaleRngMin="0" FuncRngMax="1" FuncRngMin="0" LsbRes="1" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="WWS_WTR_LVL_PERCENT" Guid="af573cf17-eb43-4527-a1c4-a670eca01c6ca" BitOffsetWithinDS="19" DataFormatType="UBNR" FullScaleRngMax="127" FullScaleRngMin="0" FuncRngMax="100" FuncRngMin="0" LsbRes="1" ParameterSize="7" PublishedLatency="50" TransmissionIntervalMinimum="1000" Units="percent" />
+          <DP Name="WWS_WTR_LVL_PER_VALID" Guid="a3195238f-f2ec-4ee4-9ab8-cefa4139ef94a" BitOffsetWithinDS="26" DataFormatType="UBNR" FullScaleRngMax="1" FullScaleRngMin="0" FuncRngMax="1" FuncRngMin="0" LsbRes="1" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="SSM" Guid="a1d56692c-084a-48d2-b23a-c4b08d5f1db2a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="PARITY" Guid="a371523e3-1448-469f-9144-29779576cff7a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+        </A429Word>
+      </DS>
+      <DS Name="DS_A429_Water_and_Waste_System_Status_and_Faults" Guid="a08d36063-f065-4fc5-8727-0d363d8d7333a" ByteOffsetFSF="5" ByteOffsetWithinMsg="12" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <A429Word Name="Water_and_Waste_System_Status_and_Faults" Guid="a74a104dc-1ad5-4280-b4b2-e9a345738f21a" BitOffsetWithinDS="0">
+          <DP Name="Label" Guid="a7a17e437-2f04-4a39-9725-07103681f35da" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="262" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="SDI" Guid="a46a3ca1d-23ad-44ba-b43d-000ae6a6b8c0a" BitOffsetWithinDS="8" CodedSet="0=Not Used;1=Available;2=Not Used;3=Not Used" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="WWS_WST_SYS_IN_SVC" Guid="ad46a7d57-7634-407c-90d3-47e159377bb7a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_WTR_SYS_IN_SVC" Guid="aed91913b-3801-477a-96fc-234ae369d1cda" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_WST_SYS_PAR_INOP" Guid="aac4f7598-af92-42fa-9ea0-211da9347b75a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_WST_SYS_TOT_INOP" Guid="a0a75a10f-6d95-480c-ab2a-7ec97b053262a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_WTR_SYS_PAR_INOP" Guid="a22338d01-d189-477e-bd10-de91726b3135a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_WTR_SYS_TOT_INOP" Guid="adc82a194-0860-4763-ba72-ac79a3701e84a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_TA_FWD_LAV_FLT" Guid="aa22e6e34-f8d6-4b54-bc39-28a64c919a6ca" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="No Fault" />
+          <DP Name="WWS_TA_AFT_LH_LAV_FLT" Guid="aa13c6b5c-36fe-4929-8a67-05af9f0992ada" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="No Fault" />
+          <DP Name="WWS_TA_AFT_RH_LAV_FLT" Guid="af13bc914-f602-4a21-8961-6307668bd3a8a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="Fault" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="No Fault" />
+          <DP Name="WWS_WST_TANK_75_FULL" Guid="a1baf5400-e71b-47a9-9b3a-fb01e160e9a4a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_WST_TANK_100_FULL" Guid="a3b211f55-7b9a-4d94-bb20-4c8f42967393a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_WST_TANK_75_FULL_VALID" Guid="a094d80d0-88d2-4d99-9a30-11222d7532aba" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="WWS_WST_TANK_100_FULL_VALID" Guid="a36eef1cf-7972-4f7a-a867-d7a7741915fea" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="Condition True" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" ZeroState="Condition False" />
+          <DP Name="SSM" Guid="a313daeef-eee8-4755-be33-f67562b329f6a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="PARITY" Guid="a8f4b6f27-90b2-4851-b1f8-88a71ec684c5a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+        </A429Word>
+      </DS>
+      <DS Name="DS_A429_WWS_Water_Level_Display" Guid="acd70eadd-c296-4fb5-a989-cc41c81205aba" ByteOffsetFSF="6" ByteOffsetWithinMsg="16" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <A429Word Name="WWS_Water_Level_Display" Guid="a145877a3-94a7-4e25-8221-f63d72874feaa" BitOffsetWithinDS="0">
+          <DP Name="Label" Guid="ac467ca0c-1ae7-48ec-8848-cf5248336142a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="263" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="SDI" Guid="a1f186712-86f0-4bc2-827d-ea59b94d90a2a" BitOffsetWithinDS="8" CodedSet="0=Not Used;1=Available;2=Not Used;3=Not Used" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="WWS_WTR_LVL_DEC" Guid="a305d69ba-bfea-4235-91b3-853e1fc1d1a8a" BitOffsetWithinDS="10" DataFormatType="UBNR" FullScaleRngMax="3" FullScaleRngMin="0" FuncRngMax="3" FuncRngMin="0" LsbRes="1" ParameterSize="2" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="WWS_WTR_LVL_DEC_VALID" Guid="ac0bf7d99-f96e-485d-ad28-a8c56f849896a" BitOffsetWithinDS="12" DataFormatType="UBNR" FullScaleRngMax="1" FullScaleRngMin="0" FuncRngMax="1" FuncRngMin="0" LsbRes="1" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="SSM" Guid="a7b58c1ce-b3c4-45c1-a4b0-63f4abb36fa6a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+          <DP Name="PARITY" Guid="a9b877b02-4d92-4f8e-b8e7-6d6ba9af5603a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="50" TransmissionIntervalMinimum="1000" />
+        </A429Word>
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="po_A653S_VFMD_AC_Data" Guid="abf55d5a2-2d12-43d8-9a1d-e87ed05de0c6a" Direction="Source" MessageSize="40" Networks="Both" RefreshPeriod="500">
+    <A664Message Name="A664_VFMD_AC_Data_Msg" Guid="aabf3c9b6-f802-45a4-b000-f46bb9cb48bca" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="40" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="500">
+      <DS Name="FSS1" Guid="a6ec94155-49df-495a-a6bc-b6090df70db1a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a21d00e12-2659-449a-b9f6-23a3b4e09a6ea" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="500" />
+        <DP Name="FSB2" Guid="a24d6a174-772e-437a-882b-31684a691636a" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="500" />
+        <DP Name="FSB3" Guid="a07921509-06e9-4ff5-b434-407b8196c4eba" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="500" />
+        <DP Name="FSB4" Guid="afa9d7d62-edfd-45c9-8793-e70e23f8b4fea" BitOffsetWithinDS="0" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="500" />
+      </DS>
+      <DS Name="DS_1_AC_Data_1" Guid="a0cf88ead-614c-420a-a61e-5d36e5fed966a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="AC_Data_1" Guid="aeb33dff4-c897-4d4e-8bb9-d119151153dca" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="64" PublishedLatency="50" TransmissionIntervalMinimum="500" />
+      </DS>
+      <DS Name="DS_1_AC_Data_2" Guid="a72140111-d695-4bcb-81b9-80d34348893ea" ByteOffsetFSF="5" ByteOffsetWithinMsg="16" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="AC_Data_2" Guid="a1f5afe3b-351d-4de4-b4d7-b4b47f4f598aa" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="64" PublishedLatency="50" TransmissionIntervalMinimum="500" />
+      </DS>
+      <DS Name="DS_1_AC_Data_3" Guid="a67e49b08-2c8b-4dec-8d96-1e6b832f9df5a" ByteOffsetFSF="6" ByteOffsetWithinMsg="24" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="AC_Data_3" Guid="a6aee8ab7-40b1-455d-b3cb-688436acdd14a" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="64" PublishedLatency="50" TransmissionIntervalMinimum="500" />
+      </DS>
+      <DS Name="DS_1_AC_Data_4" Guid="a3481547e-d261-4396-b4ed-fc5c46a75439a" ByteOffsetFSF="7" ByteOffsetWithinMsg="32" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="AC_Data_4" Guid="a6d10840b-427d-4c6e-82c4-6c43be8704aaa" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="64" PublishedLatency="50" TransmissionIntervalMinimum="500" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653QueuingPort Name="WWS_OMS_Resp" Guid="aec4228cc-95a4-4264-81b9-6e9d8f74f159a" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="1" RefreshPeriod="500">
+    <A664Message Name="OMS_Response" Guid="a27f4c052-5550-435b-aad6-7dfaab446859a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 624 Multicast" TransmissionIntervalMinimum="500">
+      <DS Name="DS_1" Guid="a637e4016-edb0-4bdd-b63e-c980497e0922a" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="OMS_Response" Guid="a7ab9f0f6-71a9-4383-a863-8476f19d86bda" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="0" TransmissionIntervalMinimum="500" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="pi_A653S_Statistics_Basis" Guid="a52b82dad-9ea0-484a-8a0d-dd4f66ab142da" Direction="Destination" MessageSize="100" Networks="Both" RefreshPeriod="1000" SamplePeriod="400">
+    <RP Name="Departure_Airport_Char_1" Guid="ad118b0d4-18f6-4ffa-9ffb-15bf984cd80ca" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Departure_Airport_Char_2" Guid="ab719ecc9-e655-411c-9891-1017835ca2eba" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Departure_Airport_Char_3" Guid="a23b848dc-7403-4bf5-a342-1549f54282e2a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Departure_Airport_Char_4" Guid="a99614e9b-4e07-41d4-87bb-1e0ecedac877a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Destination_Airport_Char_1" Guid="a16fe4a0e-862a-466a-ba7d-3ce9b8fa046fa" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Destination_Airport_Char_2" Guid="a9e4ee810-bcd5-4073-89fa-d35e463388c3a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Destination_Airport_Char_3" Guid="aeef42d55-da5a-4638-954c-b0f0e3eef6e3a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Destination_Airport_Char_4" Guid="a5cbfa644-b7e9-478a-b6f7-3efb2d411638a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Num_Char_1" Guid="a9ed6bac8-d8fb-4ec7-8dca-230b6133b8efa" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Num_Char_2" Guid="a2350819e-f6d6-470c-821f-9a363cebe2c7a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Num_Char_3" Guid="a0195d1d2-99ed-4849-837a-4c0641656d08a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Num_Char_4" Guid="abbbf7785-bf11-4ab4-8ab9-c883731c3f11a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Num_Char_5" Guid="a5a84d49c-ffb4-4033-8d95-fd8dbb2d8997a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Num_Char_6" Guid="a8f00d3fc-febf-4900-b572-0bfa7f474c07a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Num_Char_7" Guid="af03c7149-aa43-47ac-b11e-455b8877e975a" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Num_Char_8" Guid="a795b9cdd-7a73-4288-95d3-cbb75f43f84fa" DataFormatType="ISO-5" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Leg" Guid="a9f833856-addc-4711-8bf2-882a767c9e9da" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="1000" />
+    <RP Name="Flight_Phase" Guid="adfbdcffd-c910-429a-bc1e-e1ddbff3cea2a" DataFormatType="UBNR" LsbRes="1" ParameterSize="16" SysLatencyWCLimit="1000" />
+    <RP Name="UTC_Days" Guid="a3de166ea-33e4-44db-8d00-d1ad906ecfd6a" DataFormatType="UBNR" LsbRes="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="UTC_Hours" Guid="a08ecd21a-bc83-4a8d-b34f-da362567d19fa" DataFormatType="UBNR" LsbRes="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="UTC_Minutes" Guid="a752b3e27-02e7-4cd0-b1aa-10fb05addecda" DataFormatType="UBNR" LsbRes="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="UTC_Months" Guid="ac9d656cf-5b34-4f26-9241-962f392f6f7fa" DataFormatType="UBNR" LsbRes="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="UTC_Seconds" Guid="ad4484a00-3ce5-478e-9559-2630cdc0f8b4a" DataFormatType="UBNR" LsbRes="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="UTC_Years" Guid="a665fe880-6405-40e6-bd05-747df0cc7210a" DataFormatType="UBNR" LsbRes="1" ParameterSize="8" SysLatencyWCLimit="1000" />
+    <RP Name="Global_Abort_Flag" Guid="a655a47bc-2f7e-4a90-8bc6-4540e16cfa5fa" DataFormatType="BOOL" ParameterSize="8" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_AC_Status" Guid="a1cd59460-7f85-4486-b870-e7ddb13285a8a" Direction="Destination" MessageSize="116" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="roll_attitude_voted_fcm_l" Guid="a556383cb-82f7-4a5e-830b-b99b6854420aa" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="1000" />
+    <RP Name="pitch_attitude_voted_fcm_l" Guid="a8f3f6699-d052-403b-ba55-43d865b57519a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="1000" />
+    <RP Name="body_long_accel_voted_fcm_l" Guid="ac59a7efb-6e35-4b12-aa2e-931c2947a55aa" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="1000" />
+    <RP Name="body_lat_accel_voted_fcm_l" Guid="a177c2bf0-6b31-4442-9a0a-0fcac5acc1f7a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="1000" />
+    <RP Name="body_norm_accel_voted_fcm_l" Guid="a5df9d25b-fbf8-4243-81e9-944fa7db793da" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_ON_Ground_1" Guid="ab1727cf0-b0ea-4188-b19a-161fa0499889a" Direction="Destination" MessageSize="88" Networks="Both" RefreshPeriod="1000" SamplePeriod="100">
+    <RP Name="ON_Ground_1_IN" Guid="a4d85e931-81a5-49b8-8554-44cb7a716615a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_ON_Ground_2" Guid="ad6310cb5-4461-413e-916b-12a6ee4c8bf5a" Direction="Destination" MessageSize="48" Networks="Both" RefreshPeriod="1000" SamplePeriod="100">
+    <RP Name="ON_Ground_2_IN" Guid="a046f8475-90be-471d-8770-5a760452661fa" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Cab_Dif_Pressure_1" Guid="a1d37f325-3162-4294-9bb7-e32f9df19cb3a" Direction="Destination" MessageSize="52" Networks="Both" RefreshPeriod="1000" SamplePeriod="100">
+    <RP Name="Cabin_Differential_Pressure_1_IN" Guid="a17a1f7c7-4234-4e4d-8556-d59186ccf6c8a" DataFormatType="BNR" ParameterSize="16" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Cab_Dif_Pressure_2" Guid="a788ee6f6-a464-4b41-b221-5edf39a5bb27a" Direction="Destination" MessageSize="44" Networks="Both" RefreshPeriod="1000" SamplePeriod="100">
+    <RP Name="Cabin_Differential_Pressure_2_IN" Guid="a022808e0-b28f-4141-8852-19f19c41b6a7a" DataFormatType="BNR" ParameterSize="16" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_VLV_Partition_Command" Guid="a0b6aafdc-1283-4db6-ba1c-56869c58e5b6a" Direction="Destination" MessageSize="48" Networks="Both" RefreshPeriod="1000" SamplePeriod="50">
+    <RP Name="VLV_Partition_Command_IN" Guid="a81e27759-f715-4f5e-b2ce-28dae9f5a25ba" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_GPM_Redundancy_Report" Guid="aa8c53195-d811-421b-9c8c-0c350008724ea" Direction="Destination" MessageSize="52" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="CCR_Power_Warning" Guid="aa6dece95-29a3-432a-afe5-27dbc0379017a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="600" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_WWS_FWDHTR_Power_FB" Guid="ad529b221-d5c9-4a18-8d59-cd8788d6db31a" Direction="Destination" MessageSize="620" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="Heater_Group_2_LOAD_STATUS" Guid="aaf18a429-6963-435d-8541-44f4e740027fa" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_WWS_AFT1HTR_Power_FB" Guid="a9ca16a0c-9b95-4562-900e-ddaa6ac15fd4a" Direction="Destination" MessageSize="668" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="Heater_Group_4_LOAD_STATUS" Guid="a80371e9a-7970-49a3-9632-77aa634e0244a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Group_5_LOAD_STATUS" Guid="aa16f9424-2251-45b4-998a-38d6601bc35ca" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Group_7_LOAD_STATUS" Guid="a92c356a1-1ce1-43df-bd38-2c0155add3b7a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="GWIV_AFT_LAV_LH_GAL_LOAD_STATUS" Guid="a213202a3-2559-404d-9dfb-a0dca4e40062a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="PLS75_TA_AFT_LH_LOAD_STATUS" Guid="a3500ac9b-e477-471c-b021-8725d1bbbc2da" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_WWS_AFT2HTR_Power_FB" Guid="a1af00d0b-1041-4b9c-bd2b-93da3a4405e4a" Direction="Destination" MessageSize="668" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="Heater_Group_3_LOAD_STATUS" Guid="a4963d454-b5c1-4741-a417-bc5474fcfc93a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Group_6_LOAD_STATUS" Guid="ac7bacc51-21d7-4189-9fc0-038c4032d963a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Group_8_LOAD_STATUS" Guid="ab05cfdb9-09ef-4b90-9d1d-a18a02e6b2dfa" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Group_9_LOAD_STATUS" Guid="a05dd09b3-eada-4044-b41e-5a6b926fe835a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Fill_Drain_VLV_LOAD_STATUS" Guid="a621ce1c7-8b57-4dc0-be09-e9ef5f1f841ba" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="VFMD_VDC" Guid="a58052a2d-3e10-406d-9d14-d1e515bf88bea" DataFormatType="OPAQUE" Label="-1" LsbRes="-1" Multiplier="1" ParameterSize="64" SysLatencyWCLimit="2000" />
+    <RP Name="PLS100_TA_AFT_LAV_RH_LOAD_STATUS" Guid="a071ea355-42dc-4c7b-b3cb-4f58aedeff45a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="GWIV_AFT_LAV_RH_WLS_LOAD_STATUS" Guid="a34b713b7-ce07-4e53-a057-7bd7483eac1ca" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Waste_AFTTempSen" Guid="af993d208-544a-4dd4-b0f4-1f548af2115ea" Direction="Destination" MessageSize="48" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="Heater_Temp_RNH" Guid="a97af0ea2-b820-4373-971d-bc3c94b92491a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Temp_Overflow_Tank_To_Valve" Guid="a8d5f0026-da8b-48dc-a25d-c3e9990e42a5a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_WW_LRU_Power_FB2" Guid="af5a0a4ba-87b3-42bf-9fe2-34b0dd658bb4a" Direction="Destination" MessageSize="620" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="GWIV_FWD_LAV_GAL_LOAD_STATUS" Guid="a4556eef7-29e2-489a-be4f-3145ab679a35a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Water_VLV_PFB" Guid="a5bdc9869-3e44-4a2c-b8a6-7bbafbe51938a" Direction="Destination" MessageSize="668" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="TA_FWD_LAV_LOAD_STATUS" Guid="ab0a84023-0c46-4a8c-a092-f5a2f0aa4509a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Group_1_LOAD_STATUS" Guid="ae5b91d12-9741-492f-b27c-5a41352372e8a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Drain_VLV_LOAD_STATUS" Guid="ac8f37fe5-fe49-4a8d-b671-b16f0afa27eda" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Water_TempSen1" Guid="a319ea451-3682-49fa-824a-a8444bd34d2fa" Direction="Destination" MessageSize="52" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="FWDInlineHeaterTempSensor" Guid="ae79b02f2-6cf3-4fed-acb6-c0211b411687a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Temp_Waste_Tank_Drain_Line" Guid="aafccc69f-11a8-42a3-95ac-ade6964102cfa" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Water_AFTTempSen_s1" Guid="a33478b79-2db9-46cf-9d7f-e5bc4228b22ba" Direction="Destination" MessageSize="52" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="Heater_Temp_Fill_Drain_VLV" Guid="ad782c93a-33d1-4d95-8271-cf4f7e582860a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Temp_Water_Tank" Guid="a09d699e1-3b22-49ca-9507-83409fc34ae2a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+    <RP Name="AFTDistInlineHtrTempSensor" Guid="ab68ef434-fbda-4481-9658-584672780077a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Water_AFTTempSen_s2" Guid="a465209d5-9906-495c-9c99-4f3bcbb5bc1da" Direction="Destination" MessageSize="328" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="Heater_Temp_AFT_F_D_Nipple" Guid="af1ee691a-60d7-4f4a-84e6-c22082216ceea" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Temp_Hose_AFT_GAL" Guid="a9632a13f-b8b9-47f4-8101-8018eebee90ca" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Water_AFTTempSen_s3" Guid="a7c25d3e4-3f61-48a5-9002-fda648eb624da" Direction="Destination" MessageSize="48" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="Heater_Temp_Hose_AFT_LAV_LH" Guid="a5b913892-880e-480c-8ae4-b3a33cfb1897a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+    <RP Name="Heater_Temp_Hose_AFT_LAV_RH" Guid="a88998bc5-4e14-4249-8852-b85525c0955ca" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Water_MIDTempSen" Guid="aac2d81a1-c99e-4bbb-a9d6-bbaddb86f5b6a" Direction="Destination" MessageSize="48" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="MIDInlineHtrTempSensor" Guid="a8efb5f95-fd16-4c35-951e-5b55019fd3f4a" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+    <RP Name="AFTInlineHtrTempsensor" Guid="aeee53825-c628-47fe-9a31-83741cca85eaa" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_Water_TempSen2" Guid="af76ab993-93c3-4a75-a324-b2d66a5bff34a" Direction="Destination" MessageSize="44" Networks="Both" RefreshPeriod="1000" SamplePeriod="200">
+    <RP Name="Heater_Temp_Drain_VLV" Guid="a96cd0a49-380f-4846-91e9-278339a9776da" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="pi_A653Q_CCS_PRESEL_A" Guid="aaf9db984-eff9-49cf-8bd9-8ea31459f989a" Direction="Destination" MessageSize="48" Networks="Both" QueueLength="5" SamplePeriod="1000">
+    <RP Name="L264_WWS_preselection_CCS_WTR_LVL_IOC_A" Guid="a749a8d9b-5bd6-4d79-96f2-4f2103b3b16ba" DataFormatType="UBNR" ParameterSize="2" SysLatencyWCLimit="3000" />
+    <RP Name="L264_WWS_preselection_CCS_WTR_LVL_IOC_A_valid" Guid="ae1c173bf-bd9e-4907-a66e-7007060c4aeaa" DataFormatType="UBNR" ParameterSize="1" SysLatencyWCLimit="3000" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="pi_A653Q_CCS_PRESEL_B" Guid="a336f2049-cb09-4d3a-9baf-520ddf7eb0d6a" Direction="Destination" MessageSize="48" Networks="Both" QueueLength="5" SamplePeriod="1000">
+    <RP Name="L264_WWS_preselection_CCS_WTR_LVL_IOC_B" Guid="adaaba3ee-baa8-4bcd-a0f9-5ccfca9c3267a" DataFormatType="UBNR" ParameterSize="2" SysLatencyWCLimit="3000" />
+    <RP Name="L264_WWS_preselection_CCS_WTR_LVL_IOC_B_valid" Guid="a56e7272e-d73a-4a3e-94a7-e10134edd259a" DataFormatType="UBNR" ParameterSize="1" SysLatencyWCLimit="3000" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="pi_A653S_VFMD_ID_Health" Guid="a844d5771-f79c-4d28-a447-302cb7178f8aa" Direction="Destination" MessageSize="328" Networks="Both" RefreshPeriod="1920" SamplePeriod="600">
+    <RP Name="GWIV_FWD_GAL_ID" Guid="acc58c4b7-d26b-4c81-ae30-4367fe99f718a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_FWD_LAV_ID" Guid="a5a0054d6-931b-4ba4-812f-a200f9b45ef9a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_AFT_GAL_ID" Guid="ab0f00fb5-dda3-4a5f-bbba-4234175f6751a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_AFT_LAV_LH_ID" Guid="a2f038363-a6d5-4c7f-9825-0db17e882b89a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_AFT_LAV_RH_ID" Guid="aeb783527-1c69-4320-becd-82d187ab51f2a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_FWD_GAL_ID_Ext" Guid="ad7e806ea-8f40-4eb7-8538-a44455ed3c76a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_FWD_LAV_ID_Ext" Guid="a2cb28e5a-fe94-4af5-9763-f0de0e79fc56a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_AFT_GAL_ID_Ext" Guid="aeb590d9a-4131-4b97-a723-9c67f5c0ebeda" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_AFT_LAV_LH_ID_Ext" Guid="ab95053be-4ec7-4306-b089-de166d9df79ca" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="GWIV_AFT_LAV_RH_ID_Ext" Guid="adddd1efd-dd65-442b-b31b-357ffa724e2da" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="2560" />
+    <RP Name="Waste_LRU_Fault" Guid="a0f67df3f-435f-41a6-a629-c0e2735c5370a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1280" />
+    <RP Name="Water_LRU_Fault" Guid="a397f8350-d86a-4c36-9a8c-080ecabdfac5a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1280" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_WWS_Status_System" Guid="ab6b3f144-d1a5-42a2-ba39-5789d2d5d43ba" Direction="Destination" MessageSize="328" Networks="Both" RefreshPeriod="480" SamplePeriod="150">
+    <RP Name="System_Status" Guid="a78018a64-18ea-4fe2-a5ad-499095bf61b4a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="550" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="WWS_OMS_cmd" Guid="a8df47a9b-1845-44aa-a9c7-816f15f186cfa" Direction="Destination" MessageSize="44" Networks="Both" QueueLength="1" SamplePeriod="500">
+    <RP Name="OMS_Command" Guid="a68311be2-a43c-4507-bd95-6dec5966ed42a" DataFormatType="BLK" ParameterSize="96" SysLatencyWCLimit="500" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="pi_A653S_WWS_LRU_Data" Guid="aa6553dfe-b20c-4b96-9b7c-cab56d6c7145a" Direction="Destination" MessageSize="328" Networks="Both" RefreshPeriod="1000" SamplePeriod="100">
+    <RP Name="Fill_Drain_Valve_ID" Guid="a68394bd9-5b0d-458b-8e6e-545515e1f865a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="WLS_ID" Guid="a161c556c-ccb5-4bf4-a5ac-6b9f24b3103ca" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="WLS_ID_Ext" Guid="aa1a53f56-3639-4771-a06e-9dd83ceae659a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="Drain_Valve_ID" Guid="a4e2cb654-2aa8-4328-95f7-a41d6310e2b8a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="Toilet_Assy_FWD_ID" Guid="ab4d8200e-ba55-4243-acd3-1cd29a824bd0a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="Toilet_Assy_FWD_ID_Ext" Guid="a6cce4a4f-0938-45f9-b883-bcbc672592b1a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="Toilet_Assy_AFT_LH_ID" Guid="a9d121c8e-f270-42dd-ae2c-20e0271f0750a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="Toilet_Assy_AFT_LH_ID_Ext" Guid="a1323f1fa-67d0-40dc-b53b-1a8743153313a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="Toilet_Assy_AFT_RH_ID" Guid="a427860a0-884e-4d67-a6dd-875f19ec95b9a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="Toilet_Assy_AFT_RH_ID_Ext" Guid="a60b4ee09-fe09-4604-bb5d-020f10360bb5a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="PLS_100_ID" Guid="a5c6fada8-8652-4d7c-aa43-07520304e9a8a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="PLS_75_ID" Guid="a48f92286-2941-48e3-8c6b-8515497a05cfa" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="VFMD_ID" Guid="ae04ded5c-2c63-42fe-b8c5-4edf70a6800ba" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="VFMD_ID_Ext" Guid="abd567be7-2b0f-4b89-9d7b-725ebb40efaca" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="VFMD_Status" Guid="a0c5f0dd1-8c5b-4cd5-b274-4c5a68cec5e6a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+    <RP Name="Drain_Valve_ID_Ext" Guid="a88a90abb-e724-4146-8200-5765b2224daea" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+    <RP Name="Fill_Drain_Valve_ID_Ext" Guid="aa47546bb-c488-464d-a7b8-6840b4725efca" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+</A653ApplicationComponentClass>

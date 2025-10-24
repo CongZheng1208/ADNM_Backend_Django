@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponentClass Name="VALVEAPPCLASS" Guid="a6a6dcfee-5313-436f-a06b-8662bb42ee74a" XsdVersion="8.8" ATA="3819xx" ComputeTime="6" Criticality="C" FloatingPointExceptionEnable="True" MemoryBssSize="16384" MemoryDataSize="16384" MemoryPersistentBssSize="0" MemoryPersistentDataSize="0" MemoryRoDataSize="16384" MemoryTextSize="49152" PartitionId="90" PartitionType="APP_PARTITION" Period="50" RequiredMemorySize="5144576" SchedulePriority="0">
+  <A653SamplingPort Name="po_A653S_VLV_Command_CAN" Guid="a1e3109fc-d5f8-4bf8-8d2a-3f2291f12cc5a" Direction="Source" MessageSize="16" Networks="Both" RefreshPeriod="100">
+    <A664Message Name="A664_VLV_Command_CAN_Msg" Guid="aacee1280-097b-4973-b30c-5ef0a78847a7a" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="16" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="100">
+      <DS Name="FSS1" Guid="a01326003-0e18-4d02-8cf7-5bfd0b5569f9a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a036fba2e-33fc-427d-8cf8-58656a19b614a" Notes="Assumed TV: PL=0; TIM=50" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="50" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS_CAN_VLV_Command_Message" Guid="a90e1da94-2fcc-42ed-98f5-fa2882a62881a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="8" DsDataProtocolType="Parametric data">
+        <DP Name="VLV_Command_Message" Guid="a40209a6b-f8ec-4920-b36b-eaa85fb8952da" Notes="Assumed TV: PL=0; TIM=50" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="64" PublishedLatency="50" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="po_A653S_RPDU_VLV_PC" Guid="ae5505271-f9cc-4496-997c-345642f80a33a" Direction="Source" MessageSize="16" Networks="Both" RefreshPeriod="200">
+    <A664Message Name="A664_RPDU_VLV_Power_Control_Msg" Guid="a524a72a1-4119-442b-a4ca-6cbc2263841fa" EdeEnable="True" MessageOverhead="32" MessagePad="48" MessageSize="16" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="200">
+      <DS Name="FSS1" Guid="a2302dca0-cb54-43d9-8d94-61275569c823a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="ac4eb1106-7bb1-4c4f-9b9b-07609abfbcb8a" Notes="Assumed TV: PL=0; TIM=50" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+        <DP Name="FSB2" Guid="a35b212f8-12de-409e-9493-300679640571a" Notes="Assumed TV: PL=0; TIM=50" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Drain_VLV_Power_Command_Message" Guid="a8ca3de49-0593-40ee-aced-4f53dffc9204a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Drain_VLV_RPDU_ESW_CMD" Guid="ae5ed860e-645d-4841-be2a-de755a2b7cbca" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+      <DS Name="DS_Fill_Drain_VLV_Power_Command_Message" Guid="adcb36b7c-d022-43ba-853a-837379d02698a" ByteOffsetFSF="5" ByteOffsetWithinMsg="12" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Fill_Drain_VLV_RPDU_ESW_CMD" Guid="af737e2ab-edba-4b33-9d01-e7c78b2c3f28a" BitOffsetWithinDS="0" CodedSet="5=OFF;10=ON" DataFormatType="COD" ParameterSize="8" PublishedLatency="150" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_ON_Gnd_1" Guid="af1614b7d-1d1d-4acc-95a3-bcfb87e8f28ba" Direction="Destination" MessageSize="88" Networks="Both" RefreshPeriod="1000" SamplePeriod="50">
+    <RP Name="ON_Gnd_1" Guid="a99c7c415-bd9d-46fd-83e7-660841ea07eaa" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="700" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_ON_Gnd_2" Guid="a71a03085-3728-40dd-9f58-d5ec5d245a42a" Direction="Destination" MessageSize="48" Networks="Both" RefreshPeriod="1000" SamplePeriod="50">
+    <RP Name="ON_Gnd_2" Guid="a1cd2e65a-fd2e-49ca-b380-3c2a030768bca" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="700" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_GPM_Redundancy_Report" Guid="afacfacb5-a2c2-42d6-9da2-75b09be51e07a" Direction="Destination" MessageSize="52" Networks="Both" RefreshPeriod="1000" SamplePeriod="50">
+    <RP Name="CCR_Power_Warning" Guid="ab7d7b59f-ac77-4290-b351-e27f1991a5cea" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="0" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_WWS_Health_2" Guid="a6c2f766c-31de-459d-a7b8-741a6ff1265fa" Direction="Destination" MessageSize="328" Networks="Both" RefreshPeriod="1920" SamplePeriod="600">
+    <RP Name="Water_LRU_Fault" Guid="a415f10c0-d9d5-45c3-aab6-64900b489519a" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="pi_A653S_VLV_Proposal" Guid="a9cbe0b0a-2596-4d51-99dd-abb33f4107cca" Direction="Destination" MessageSize="328" Networks="Both" RefreshPeriod="480" SamplePeriod="150">
+    <RP Name="VLV_Proposal" Guid="a14a9e0cd-1665-4900-a99a-a4650ccd686fa" DataFormatType="OPAQUE" ParameterSize="64" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+</A653ApplicationComponentClass>

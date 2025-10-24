@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE" Guid="a70b87010-60bb-480f-a01e-84d965f2cac1a" XsdVersion="8.8" Hardware="RDIU_16" UpdatePeriod="640">
+  <DesignConstant Name="DIS1_ZERO_NO" Guid="a47fef1a5-ebd9-42d5-a0ef-3f651d621c46a" DataFormatType="DIS" ParameterSize="1" />
+  <DesignConstant Name="DIS1_ZERO_ND" Guid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" DataFormatType="DIS" ParameterSize="1" />
+  <DesignConstant Name="BYTE8_ZERO_NO" Guid="a7529a31d-2e5e-489c-973f-b75c6518b08aa" DataFormatType="UINT" ParameterSize="8" />
+  <DesignConstant Name="BYTE8_ZERO_ND" Guid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" DataFormatType="UINT" ParameterSize="8" />
+  <DesignConstant Name="ANS16_ZERO_NO" Guid="adaf947aa-107a-4500-b674-13c42f71d5e7a" DataFormatType="BNR" ParameterSize="16" />
+  <DesignConstant Name="ANS16_ONE_NO" Guid="aa5addb3c-59a1-4f69-8de5-a26c85cc7a01a" DataFormatType="BNR" ParameterSize="16" />
+  <DataInPort Name="APPLICATION_TAG_R1" Guid="ad617eff3-b91a-4908-9e45-0a2d49bf3513a" DataFormatType="COD" ParameterSize="8">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_1_Type" SrcGuid="a189c9955-6b77-4d16-b94c-6e5a47e5b782a" />
+  </DataInPort>
+  <DataInPort Name="APPLICATION_LENGTH_R1" Guid="a35ebe486-606b-46a1-aaf1-0de3b136b1eaa" DataFormatType="UINT" ParameterSize="8">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_1_Length" SrcGuid="a9e925a6a-b074-4e9e-a4ae-d34d905dea04a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_TAG_R1" Guid="a7202bcbb-c21d-4dee-bf73-a7c17510ee77a" DataFormatType="COD" ParameterSize="8">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Type" SrcGuid="aac97b48e-9dc8-4091-ab7b-e4b961436b86a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_LENGTH_R1" Guid="a9ec05eaa-2146-445b-a4c4-89effa235d84a" DataFormatType="UINT" ParameterSize="8">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Length" SrcGuid="a7419c7a7-d0c3-4834-bbea-bb7a2155e8d6a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_01_R1" Guid="aa2e0a9d8-b59c-4b3d-a4e4-80246d9eeb60a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_01" SrcGuid="ab8a565a8-9006-4a1f-b6bc-0accfc712bffa" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_02_R1" Guid="a411fd818-fb35-4790-a40f-df3f74884708a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_02" SrcGuid="a8c0a4de6-62ec-4cd6-90d1-cf9e4997f49ea" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_03_R1" Guid="a583b03cf-92a0-42dd-8333-1330e1ec503fa" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_03" SrcGuid="ad9ca3ccc-d69a-4675-b48c-2fdf0836459fa" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_04_R1" Guid="a051f0552-996a-4d1f-ae15-02174b218cdca" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_04" SrcGuid="a93f2beed-806e-4dc5-bc7b-3aa8ddf219a6a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_05_R1" Guid="adaed033f-ae51-46a2-bdc8-e0329697ae64a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_05" SrcGuid="af6cba014-1143-450a-b1df-00e77ff8030aa" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_06_R1" Guid="aa9b5c221-0453-46a9-af47-c27a3521f1e9a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_06" SrcGuid="a5bcc93c4-1dea-40cb-9c6b-97d06fa7cfdca" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_07_R1" Guid="a90913e5c-3acd-4765-bed0-d616d2d3f6fca" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_07" SrcGuid="a24881362-0821-4c33-a291-479eb535c661a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_08_R1" Guid="adef201b2-65e9-4fb8-a4c7-93066458207aa" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_08" SrcGuid="a47c6c021-843c-4bcb-aa32-d31e48145581a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_09_R1" Guid="a7871aef2-ca5d-45fd-b801-f62294e9b2dba" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_09" SrcGuid="aa6a27830-c491-4f56-bebf-3db0d925f360a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_10_R1" Guid="aa6a74cd5-3c10-473a-b071-adbeab53202ca" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_10" SrcGuid="ab61e31f2-1246-4e91-9043-8b915a9470bca" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_11_R1" Guid="ac1c813d8-fd72-4fcc-b385-59ee7f9cd98ca" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_11" SrcGuid="aa309169b-ea4d-4657-8112-11e826e8bebda" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_12_R1" Guid="adf5717b0-a17b-4152-9975-c9ff8fff3f44a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_12" SrcGuid="a27079ae2-aae8-459d-9e74-8d031f80400da" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_13_R1" Guid="a92ef7a15-323e-45d2-a794-b407b70eb891a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_13" SrcGuid="a7bd5cb75-3567-4e72-8e8b-154676c98591a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_14_R1" Guid="a758f5b80-b99e-4efa-bf6c-c4ddd9a409b7a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_14" SrcGuid="a3a843920-7773-468a-b164-e4f72f5f2728a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_15_R1" Guid="a54ffe1aa-93dc-4747-a29a-0bd251fdee5ea" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_R1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_15" SrcGuid="a1350c2f3-7dde-4d64-b2ab-56f73ff675d0a" />
+  </DataInPort>
+  <DataInPort Name="APPLICATION_TAG_L1" Guid="abc419603-ff19-40ca-a555-f4ee2b9845dea" DataFormatType="COD" ParameterSize="8">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_1_Type" SrcGuid="a57ab4d1b-9b67-48b9-851d-e689334c30baa" />
+  </DataInPort>
+  <DataInPort Name="APPLICATION_LENGTH_L1" Guid="a735e2023-cfc1-4930-8605-9ab4e846d824a" DataFormatType="UINT" ParameterSize="8">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_1_Length" SrcGuid="ac5282eda-53bf-40d2-871c-cc6d50ff99b2a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_TAG_L1" Guid="ac5711873-bdc3-436c-b2fa-3b2aecaa9f87a" DataFormatType="COD" ParameterSize="8">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Type" SrcGuid="a05834a74-dcfc-4ad9-b1c3-9c3af56dd2f3a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_LENGTH_L1" Guid="a79cf2c9b-7021-400b-ab7f-77834961cf1da" DataFormatType="UINT" ParameterSize="8">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Length" SrcGuid="a86921d7d-31ac-43f6-ac4d-0992544359f3a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_01_L1" Guid="ab95449af-679f-4bbb-9167-8e65ed5b11bfa" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_01" SrcGuid="acc94b073-0e03-4dfe-a3bf-8829ed8ca4cca" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_02_L1" Guid="a349825a8-1e26-4381-a92d-ad6125c1d4a0a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_02" SrcGuid="a10ee0132-9c0c-41db-a9ae-e4d355cb43aba" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_03_L1" Guid="a32c2a72b-bc49-425b-a823-b032a5a5add1a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_03" SrcGuid="a236c66d2-b0b3-4ac8-8fe2-e0e627aacc3ea" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_04_L1" Guid="a23ccad4f-95ff-4bda-a8fa-173fa16e568da" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_04" SrcGuid="ada3fcb03-ea6d-4594-9d59-d4934c66c6c1a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_05_L1" Guid="a7ec8f7cf-33bd-40c2-b198-6ba8d36514b4a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_05" SrcGuid="af03b1c8a-f663-4795-baf9-6d6af4bd3e24a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_06_L1" Guid="a2d46cb0e-7179-455d-a76b-10f9b3b6305ba" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_06" SrcGuid="a95133041-f116-463e-ab2b-0f96ed2c3c76a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_07_L1" Guid="a45bc1841-da57-4a1c-a0bd-ce87f5eaf63da" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_07" SrcGuid="a276ed31d-327e-40a7-aa67-d569d3b60aeca" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_08_L1" Guid="a2f8cc5e4-41dd-43a0-97f8-c9e000cd531aa" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_08" SrcGuid="aad52bedf-9e0e-40f9-b947-95884b5a1531a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_09_L1" Guid="a0bd23a5b-462b-475b-a39b-5265e906d11ca" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_09" SrcGuid="a5d5251e9-b31c-44af-8a0f-bf29552f4479a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_10_L1" Guid="a4e62e502-a88c-44cd-b09b-67f58ddd2171a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_10" SrcGuid="a8dd7274e-056a-47b0-836b-cf0812e4b0e1a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_11_L1" Guid="a61f050e0-7d85-4e17-8b90-7d1e4bcb6cf0a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_11" SrcGuid="ae6124b6a-2272-42d0-95f1-f96c031a0d1da" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_12_L1" Guid="ac87881ee-cf16-4bf0-a31f-94c205ec4894a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_12" SrcGuid="a0800b505-77d2-4932-8a57-e0c4aae69f90a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_13_L1" Guid="aa22e5d11-11bd-4f0e-8dfe-34f1e64cc156a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_13" SrcGuid="ac4d48a6c-c091-4c51-b94e-4bf3c3b55bfaa" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_14_L1" Guid="a13ce0e85-96a3-41d9-84dc-0f42f943c4f0a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_14" SrcGuid="a520a6eb2-4b8a-4be9-ac2e-09b92cbae168a" />
+  </DataInPort>
+  <DataInPort Name="CONTEXT_VALUE_15_L1" Guid="a371a5dd5-7514-4eed-a534-25e4e5c2d32aa" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="HM_L1.IMA_LRU_Aperiodic_Command_Action.IMA_LRU_Aperiodic_Command_Action.Level_2_Value_15" SrcGuid="a46dfa120-9741-473f-ac02-7ee5ce278092a" />
+  </DataInPort>
+  <DataOutPort Name="CUSTOMER_CONFIGURABLE_FAULT_1" Guid="a18e9586d-bf69-41f7-ae9b-92f80fb40b25a" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ENSURE_FAULT_1_HAS_VALIDITY.Output" SrcGuid="aadb4fb3c-7523-4f99-86a2-d47f78ad3829a" />
+  </DataOutPort>
+  <DataOutPort Name="CUSTOMER_CONFIGURABLE_FAULT_2" Guid="ad7a95d27-c312-4780-88a6-965762268c6ea" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ENSURE_FAULT_2_HAS_VALIDITY.Output" SrcGuid="a82387d89-5b30-4fda-b275-c38a53a61b0fa" />
+  </DataOutPort>
+  <DataOutPort Name="CUSTOMER_CONFIGURABLE_FAULT_3" Guid="a5a5468c3-dacd-4136-83ce-670285048ee2a" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ENSURE_FAULT_3_HAS_VALIDITY.Output" SrcGuid="a33133af0-79cd-4101-9cb4-bea56c6d0214a" />
+  </DataOutPort>
+  <DataOutPort Name="CUSTOMER_CONFIGURABLE_FAULT_4" Guid="a0cccf981-75a2-43a6-863d-54eaf62450f1a" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ENSURE_FAULT_4_HAS_VALIDITY.Output" SrcGuid="a35bc4b63-a579-41f2-8cc1-7e3472afd927a" />
+  </DataOutPort>
+  <DataOutPort Name="CUSTOMER_CONFIGURABLE_FAULT_5" Guid="a38d6861d-12d6-495c-911e-34201ef19e8da" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ENSURE_FAULT_5_HAS_VALIDITY.Output" SrcGuid="aab4431d4-f424-4979-8a72-78ec47c3eed4a" />
+  </DataOutPort>
+  <TransFcn Name="SOURCE_REVERT_APPLICATION_TAG" Guid="a9a669c37-99a6-4787-98e2-fbc265c32183a" RIUTemplate="41075" SequenceNumber="1" TemplateInstance="41075_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="acfe72b3f-0396-4c31-acee-a6dddba2ae82a" DataFormatType="COD" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.APPLICATION_TAG_R1" SrcGuid="ad617eff3-b91a-4908-9e45-0a2d49bf3513a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a0ac1f1ab-0a27-478e-a870-14ff93e88054a" DataFormatType="COD" ParameterSize="8" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.APPLICATION_TAG_L1" SrcGuid="abc419603-ff19-40ca-a555-f4ee2b9845dea" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a9e11b462-7150-4375-862a-11a2d5207e08a" DataFormatType="UINT" ParameterSize="8" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_ND" SrcGuid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a89c3bf7d-7966-4f85-bf58-52a73720dedea" DataFormatType="UINT" ParameterSize="8" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_ND" SrcGuid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="acf0c93a2-ab9d-4ce0-a035-2e9b65ef801aa" DataFormatType="COD" ParameterSize="8" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="SOURCE_REVERT_APPLICATION_LENGTH" Guid="a58a1d590-7ede-4ae0-8028-45d6fd9f95bba" RIUTemplate="41075" SequenceNumber="2" TemplateInstance="41075_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="a5809a03b-fff9-489e-95fa-4dd0f54698a6a" DataFormatType="UINT" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.APPLICATION_LENGTH_R1" SrcGuid="a35ebe486-606b-46a1-aaf1-0de3b136b1eaa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a9feb27c8-4a1d-4af2-a40c-5bd6d151ab37a" DataFormatType="UINT" ParameterSize="8" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.APPLICATION_LENGTH_L1" SrcGuid="a735e2023-cfc1-4930-8605-9ab4e846d824a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a239137d9-0b09-4098-a6ea-839af4f290d2a" DataFormatType="UINT" ParameterSize="8" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_ND" SrcGuid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a41484852-955e-4598-9ba6-0b1cab33e181a" DataFormatType="UINT" ParameterSize="8" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_ND" SrcGuid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ad3c89e37-03c5-4e70-bc8a-92caf982f126a" DataFormatType="UINT" ParameterSize="8" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="SOURCE_REVERT_CONTEXT_TAG" Guid="adbfd451b-2238-42b0-b265-628fedc0d40da" RIUTemplate="41075" SequenceNumber="3" TemplateInstance="41075_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="a6455b23c-5cd3-447a-8a04-13378bde7b4ea" DataFormatType="COD" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_TAG_R1" SrcGuid="a7202bcbb-c21d-4dee-bf73-a7c17510ee77a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="aa10a5ffb-ad3a-4cb5-8bba-4a3aa726a03ba" DataFormatType="COD" ParameterSize="8" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_TAG_L1" SrcGuid="ac5711873-bdc3-436c-b2fa-3b2aecaa9f87a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="afba87e85-5361-47ea-a5e2-7bd33b0319b3a" DataFormatType="UINT" ParameterSize="8" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_ND" SrcGuid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a555e4d17-a5cd-4905-ad68-34a7906953d7a" DataFormatType="UINT" ParameterSize="8" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_ND" SrcGuid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a70a38c6b-4618-40b8-88bf-da49d911876aa" DataFormatType="COD" ParameterSize="8" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="SOURCE_REVERT_CONTEXT_LENGTH" Guid="a0d8fe517-a2f3-4504-afe4-8e3c4b0f571ea" RIUTemplate="41075" SequenceNumber="4" TemplateInstance="41075_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="aca7edbbf-e87a-4b52-bb87-efd6c0805e23a" DataFormatType="UINT" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_LENGTH_R1" SrcGuid="a9ec05eaa-2146-445b-a4c4-89effa235d84a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a7bfb2f2b-9b95-40b9-ab59-545221324adea" DataFormatType="UINT" ParameterSize="8" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_LENGTH_L1" SrcGuid="a79cf2c9b-7021-400b-ab7f-77834961cf1da" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a2ac32b81-65e6-4239-a935-cf6cf19a67e6a" DataFormatType="UINT" ParameterSize="8" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_ND" SrcGuid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="aec775243-72ff-4e47-845a-a67641bbdae7a" DataFormatType="UINT" ParameterSize="8" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_ND" SrcGuid="a29db64c3-060e-4081-b89a-2b6bd9cdf5cba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aa9b56c98-3ef0-408d-bcca-303b948e5aada" DataFormatType="UINT" ParameterSize="8" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="TAG_LOOKUP" Guid="a7c9283b5-76f1-413c-b19e-72cc83d28d10a" RIUTemplate="41035" SequenceNumber="5" TemplateInstance="41035_T01" UDC="Constant=30877;">
+    <DataOutPort Name="Output" Guid="a0e4d8f46-835b-4b2c-862b-e6072343528aa" DataFormatType="UBNR" ParameterSize="16" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_APPLICATION_AND_CONTEXT_TAG" Guid="a0de321f5-a043-484e-8639-09a5d435977aa" RIUTemplate="41052" SequenceNumber="6" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="a51df3230-1045-4efa-a549-c4940fddedbfa" DataFormatType="COD" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_CONTEXT_TAG.Output" SrcGuid="a70a38c6b-4618-40b8-88bf-da49d911876aa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a99419014-f409-4e74-a9dc-5b27c46679a3a" DataFormatType="COD" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_APPLICATION_TAG.Output" SrcGuid="acf0c93a2-ab9d-4ce0-a035-2e9b65ef801aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ace3778c0-e4d1-4b10-9ea0-92d236021ccda" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="CAST_TAGS_TO_UINT" Guid="a2a562fcf-e6e3-4267-b7fc-5ea961616621a" RIUTemplate="41058" SequenceNumber="7" TemplateInstance="41058_T01">
+    <DataInPort Name="Input" Guid="a23a68655-ee7e-4cd6-bb21-91092ecb2a67a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMBINE_APPLICATION_AND_CONTEXT_TAG.Output" SrcGuid="ace3778c0-e4d1-4b10-9ea0-92d236021ccda" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ab50365c1-6837-457b-8790-9fc77e1cf557a" DataFormatType="UBNR" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMPARE_TAGS_TO_TAG_LOOKUP" Guid="a71c09cf4-9da2-484a-bcc5-8bda218d12e7a" RIUTemplate="41013" SequenceNumber="8" TemplateInstance="41013_T01" UDC="Hold Time=0;Acknowledge Time=0;Tolerance=0;">
+    <DataInPort Name="Input_1" Guid="a55d64859-1d01-4ea6-b6d0-d77366cd5868a" DataFormatType="UBNR" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CAST_TAGS_TO_UINT.Output" SrcGuid="ab50365c1-6837-457b-8790-9fc77e1cf557a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="ad109de56-e7a6-4a97-aacd-8c811516a838a" DataFormatType="UBNR" ParameterSize="16" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.TAG_LOOKUP.Output" SrcGuid="a0e4d8f46-835b-4b2c-862b-e6072343528aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a824766ce-1f0c-402a-900a-56b4ddb04bb3a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_CONTEXT_LENGTH_TO_OPQ16" Guid="aef9c684a-ea42-44d7-9607-b9cbcf41c558a" RIUTemplate="41052" SequenceNumber="9" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="a0069f007-753d-4471-ab95-b99ed8f9c72ea" DataFormatType="UINT" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_CONTEXT_LENGTH.Output" SrcGuid="aa9b56c98-3ef0-408d-bcca-303b948e5aada" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="ac66c3a91-59e8-40bf-8cef-a3e50dca0ed2a" DataFormatType="UINT" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_NO" SrcGuid="a7529a31d-2e5e-489c-973f-b75c6518b08aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a2634c363-828c-40bf-9ee9-b9dd742be5f8a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="CAST_CONTEXT_LENGTH_TO_ANS16" Guid="a61d7f127-6ccd-4bee-adaf-ae9394e4fa1fa" RIUTemplate="41057" SequenceNumber="10" TemplateInstance="41057_T01">
+    <DataInPort Name="Input" Guid="a97f8a06e-ec6a-4171-be4f-8dac8c7738f8a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMBINE_CONTEXT_LENGTH_TO_OPQ16.Output" SrcGuid="a2634c363-828c-40bf-9ee9-b9dd742be5f8a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ab12df756-fb36-4b0b-9610-42be0cb0c0a1a" DataFormatType="BNR" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="CONSTANT_SINT_2" Guid="a01978391-7687-40aa-9ebe-21e38234bce2a" RIUTemplate="41007" SequenceNumber="11" TemplateInstance="41007_T01" UDC="Constant=2;">
+    <DataOutPort Name="Output" Guid="adbd1a9fa-67cf-422f-b262-fa5046205da8a" DataFormatType="BNR" ParameterSize="16" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="CONVERT_CONTEXT_LENGTH_TO_INPUT_COUNT" Guid="ac24b649c-c720-4a95-85d5-44e3089a2744a" RIUTemplate="41006" SequenceNumber="12" TemplateInstance="41006_T01" UDC="Denominator Range Check=2;Denominator Sum=1;Numerator Sum=1;C=0;M=1;N=0;Output Validity Control=2;">
+    <DataInPort Name="X1" Guid="ac1785002-00d6-458d-a321-0d7f9f1dfb41a" DataFormatType="BNR" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CAST_CONTEXT_LENGTH_TO_ANS16.Output" SrcGuid="ab12df756-fb36-4b0b-9610-42be0cb0c0a1a" />
+    </DataInPort>
+    <DataInPort Name="X2" Guid="a4f00cc64-8e3d-49a5-a483-110f43a96be7a" DataFormatType="BNR" ParameterSize="16" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ANS16_ZERO_NO" SrcGuid="adaf947aa-107a-4500-b674-13c42f71d5e7a" />
+    </DataInPort>
+    <DataInPort Name="X3" Guid="a866bee01-c408-4fdd-b69b-e9ccfa4deaada" DataFormatType="BNR" ParameterSize="16" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONSTANT_SINT_2.Output" SrcGuid="adbd1a9fa-67cf-422f-b262-fa5046205da8a" />
+    </DataInPort>
+    <DataInPort Name="X4" Guid="a9cdc3768-d96e-4077-9274-9913fcb80740a" DataFormatType="BNR" ParameterSize="16" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONSTANT_SINT_2.Output" SrcGuid="adbd1a9fa-67cf-422f-b262-fa5046205da8a" />
+    </DataInPort>
+    <DataOutPort Name="Y" Guid="a84b21646-af8c-4e26-a2ef-92f7ca71029ca" DataFormatType="BNR" ParameterSize="16" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="COMPARE_R1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST" Guid="a6b42beaf-1472-4a4e-bd99-b95c67e69d01a" RIUTemplate="41095" SequenceNumber="13" TemplateInstance="41095_T01" UDC="Reference 1=1073741825;Reference 2=1073741826;Reference 3=1073741856;Reference 4=0;Reference 5=0;">
+    <DataOutPort Name="Output_1" Guid="a9f1bcd07-d5e8-4a0e-9c85-4455f5a15255a" DataFormatType="DIS" ParameterSize="1" RIULabel="c01" />
+    <DataOutPort Name="Output_2" Guid="a3928bf96-9e95-40ff-99e5-de135864fafba" DataFormatType="DIS" ParameterSize="1" RIULabel="c02" />
+    <DataOutPort Name="Output_3" Guid="a3841ed99-d82b-4c23-a258-e50eb1953622a" DataFormatType="DIS" ParameterSize="1" RIULabel="c03" />
+    <DataOutPort Name="Output_4" Guid="a5b672b8c-e2f5-4257-81b8-5a5b9ed580b0a" DataFormatType="DIS" ParameterSize="1" RIULabel="c04" />
+    <DataOutPort Name="Output_5" Guid="a407826f4-ce00-4f7b-9f50-064a8cb97b7da" DataFormatType="DIS" ParameterSize="1" RIULabel="c05" />
+    <DataInPort Name="Input_Count" Guid="a326e85c5-350d-439b-9aba-03247055789da" DataFormatType="BNR" ParameterSize="16" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONVERT_CONTEXT_LENGTH_TO_INPUT_COUNT.Y" SrcGuid="a84b21646-af8c-4e26-a2ef-92f7ca71029ca" />
+    </DataInPort>
+    <DataInPort Name="Input_1" Guid="a81134868-6806-4adc-8a6a-d2d8d7abb10ca" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_01_R1" SrcGuid="aa2e0a9d8-b59c-4b3d-a4e4-80246d9eeb60a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="aa4f4186c-2d5b-4ab5-af8d-8f4e27acc3d5a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_02_R1" SrcGuid="a411fd818-fb35-4790-a40f-df3f74884708a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="af3cb46ce-6f6b-474d-80a1-f88e24ae7844a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a03">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_03_R1" SrcGuid="a583b03cf-92a0-42dd-8333-1330e1ec503fa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a8065f14b-d7fa-4921-b870-ea4b1fc7d18ca" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a04">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_04_R1" SrcGuid="a051f0552-996a-4d1f-ae15-02174b218cdca" />
+    </DataInPort>
+    <DataInPort Name="Input_5" Guid="a18c848cd-c7a7-49c8-80e9-77da1d6962aaa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a05">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_05_R1" SrcGuid="adaed033f-ae51-46a2-bdc8-e0329697ae64a" />
+    </DataInPort>
+    <DataInPort Name="Input_6" Guid="a39c71bac-82f1-4e90-98c6-cc11321955d4a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a06">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_06_R1" SrcGuid="aa9b5c221-0453-46a9-af47-c27a3521f1e9a" />
+    </DataInPort>
+    <DataInPort Name="Input_7" Guid="ac00ea946-16df-4ead-97d3-da68d014b978a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a07">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_07_R1" SrcGuid="a90913e5c-3acd-4765-bed0-d616d2d3f6fca" />
+    </DataInPort>
+    <DataInPort Name="Input_8" Guid="a3ce81a47-c275-4b04-bca8-f7f06cbf6069a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a08">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_08_R1" SrcGuid="adef201b2-65e9-4fb8-a4c7-93066458207aa" />
+    </DataInPort>
+    <DataInPort Name="Input_9" Guid="a12f0ef42-67d6-4608-be0d-1e0c092e4e4ea" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a09">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_09_R1" SrcGuid="a7871aef2-ca5d-45fd-b801-f62294e9b2dba" />
+    </DataInPort>
+    <DataInPort Name="Input_10" Guid="a5c5640c2-6dd6-4d51-b572-a2b1f7e16d85a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a10">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_10_R1" SrcGuid="aa6a74cd5-3c10-473a-b071-adbeab53202ca" />
+    </DataInPort>
+    <DataInPort Name="Input_11" Guid="a6f8ca938-86b6-432f-bf67-f604a0a97728a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a11">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_11_R1" SrcGuid="ac1c813d8-fd72-4fcc-b385-59ee7f9cd98ca" />
+    </DataInPort>
+    <DataInPort Name="Input_12" Guid="a7893fbf9-3e4d-45f0-b02c-318437659cb8a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a12">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_12_R1" SrcGuid="adf5717b0-a17b-4152-9975-c9ff8fff3f44a" />
+    </DataInPort>
+    <DataInPort Name="Input_13" Guid="a88f6d3c3-18dd-42ae-8bbe-d308db3b615da" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a13">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_13_R1" SrcGuid="a92ef7a15-323e-45d2-a794-b407b70eb891a" />
+    </DataInPort>
+    <DataInPort Name="Input_14" Guid="a3f44a361-f3d1-4963-bb32-159dfb5d5713a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a14">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_14_R1" SrcGuid="a758f5b80-b99e-4efa-bf6c-c4ddd9a409b7a" />
+    </DataInPort>
+    <DataInPort Name="Input_15" Guid="abb3646c7-0d9e-47d2-b213-9e16e0309d9aa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a15">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_15_R1" SrcGuid="a54ffe1aa-93dc-4747-a29a-0bd251fdee5ea" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="COMPARE_L1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST" Guid="a3de418b1-12b5-4d08-aa36-0061cb00e284a" RIUTemplate="41095" SequenceNumber="14" TemplateInstance="41095_T01" UDC="Reference 1=1073741825;Reference 2=1073741826;Reference 3=1073741856;Reference 4=0;Reference 5=0;">
+    <DataOutPort Name="Output_1" Guid="a462e61fa-fa85-4aa8-9840-6fc31c0a1a25a" DataFormatType="DIS" ParameterSize="1" RIULabel="c01" />
+    <DataOutPort Name="Output_2" Guid="af87a7156-cca2-40de-a06d-31d187eee829a" DataFormatType="DIS" ParameterSize="1" RIULabel="c02" />
+    <DataOutPort Name="Output_3" Guid="a455780dc-4888-410f-91fe-8f6472aee390a" DataFormatType="DIS" ParameterSize="1" RIULabel="c03" />
+    <DataOutPort Name="Output_4" Guid="ac024868d-61af-4f31-b815-688945210a04a" DataFormatType="DIS" ParameterSize="1" RIULabel="c04" />
+    <DataOutPort Name="Output_5" Guid="af6026c3c-b43d-468e-b864-7a66921e78b3a" DataFormatType="DIS" ParameterSize="1" RIULabel="c05" />
+    <DataInPort Name="Input_Count" Guid="ad85a0dbb-b2ab-4bae-b4df-de1984f56a1fa" DataFormatType="BNR" ParameterSize="16" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONVERT_CONTEXT_LENGTH_TO_INPUT_COUNT.Y" SrcGuid="a84b21646-af8c-4e26-a2ef-92f7ca71029ca" />
+    </DataInPort>
+    <DataInPort Name="Input_1" Guid="ab24a05a4-0fe2-4f0a-9601-2386de6e4dfea" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_01_L1" SrcGuid="ab95449af-679f-4bbb-9167-8e65ed5b11bfa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a493324f7-a231-445e-a545-bb7033f85a9fa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_02_L1" SrcGuid="a349825a8-1e26-4381-a92d-ad6125c1d4a0a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a845dbef7-976c-4049-af48-aabb5e2b17e7a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a03">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_03_L1" SrcGuid="a32c2a72b-bc49-425b-a823-b032a5a5add1a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="ab7f6a756-4271-458b-aff5-d0598ba926bba" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a04">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_04_L1" SrcGuid="a23ccad4f-95ff-4bda-a8fa-173fa16e568da" />
+    </DataInPort>
+    <DataInPort Name="Input_5" Guid="a73502991-5d74-454d-8310-e3e4a0b4892ba" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a05">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_05_L1" SrcGuid="a7ec8f7cf-33bd-40c2-b198-6ba8d36514b4a" />
+    </DataInPort>
+    <DataInPort Name="Input_6" Guid="a24a02892-9d6a-4dbf-a574-b4c344c81d33a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a06">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_06_L1" SrcGuid="a2d46cb0e-7179-455d-a76b-10f9b3b6305ba" />
+    </DataInPort>
+    <DataInPort Name="Input_7" Guid="a3398a559-24e7-4457-893e-7a30e6993b61a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a07">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_07_L1" SrcGuid="a45bc1841-da57-4a1c-a0bd-ce87f5eaf63da" />
+    </DataInPort>
+    <DataInPort Name="Input_8" Guid="a22493870-a9d2-46a0-912c-5edce405f29ca" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a08">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_08_L1" SrcGuid="a2f8cc5e4-41dd-43a0-97f8-c9e000cd531aa" />
+    </DataInPort>
+    <DataInPort Name="Input_9" Guid="a3c9cf863-e5f2-4313-b9ce-032372f83150a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a09">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_09_L1" SrcGuid="a0bd23a5b-462b-475b-a39b-5265e906d11ca" />
+    </DataInPort>
+    <DataInPort Name="Input_10" Guid="a69638e93-a5bd-46b4-b4e1-6c591d70e3cda" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a10">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_10_L1" SrcGuid="a4e62e502-a88c-44cd-b09b-67f58ddd2171a" />
+    </DataInPort>
+    <DataInPort Name="Input_11" Guid="aacb58259-a9af-4d02-8d00-ab20773da325a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a11">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_11_L1" SrcGuid="a61f050e0-7d85-4e17-8b90-7d1e4bcb6cf0a" />
+    </DataInPort>
+    <DataInPort Name="Input_12" Guid="a1944a4cb-e7b2-4266-b530-911490dc2443a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a12">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_12_L1" SrcGuid="ac87881ee-cf16-4bf0-a31f-94c205ec4894a" />
+    </DataInPort>
+    <DataInPort Name="Input_13" Guid="a7045c0b3-67e8-462d-bcbb-c757316602c7a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a13">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_13_L1" SrcGuid="aa22e5d11-11bd-4f0e-8dfe-34f1e64cc156a" />
+    </DataInPort>
+    <DataInPort Name="Input_14" Guid="ad68c5250-36c5-418f-95e7-45f739755e63a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a14">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_14_L1" SrcGuid="a13ce0e85-96a3-41d9-84dc-0f42f943c4f0a" />
+    </DataInPort>
+    <DataInPort Name="Input_15" Guid="a1e3b1b54-9426-4bf3-9c16-3684d1af9274a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a15">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONTEXT_VALUE_15_L1" SrcGuid="a371a5dd5-7514-4eed-a534-25e4e5c2d32aa" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="SOURCE_REVERT_FAULT_LOG_1" Guid="afee415d9-d9b8-453b-82a0-bb5c5106f0c0a" RIUTemplate="41071" SequenceNumber="15" TemplateInstance="41071_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="adc115d31-ed87-4504-b7f3-873d4a95702ca" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_R1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_1" SrcGuid="a9f1bcd07-d5e8-4a0e-9c85-4455f5a15255a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a44d90f22-0d99-4ae8-9fab-cebc3d28bae2a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_L1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_1" SrcGuid="a462e61fa-fa85-4aa8-9840-6fc31c0a1a25a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a7c949dce-5545-412b-8fe4-45bef2494e76a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="acb302a53-ad1a-47df-967f-ac1709b45a5fa" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a7a63518f-7d4c-4757-be9b-53f874eda410a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="SOURCE_REVERT_FAULT_LOG_2" Guid="a0f0289e9-f421-477b-82c3-c15c749d993ca" RIUTemplate="41071" SequenceNumber="16" TemplateInstance="41071_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="a4d4262ae-5a2f-4dd3-98ac-601f36b2eaaca" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_R1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_2" SrcGuid="a3928bf96-9e95-40ff-99e5-de135864fafba" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a3bff9c93-a1d8-40c5-96cb-5dbe4c9a0700a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_L1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_2" SrcGuid="af87a7156-cca2-40de-a06d-31d187eee829a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="ae42c4ad6-fcd4-46de-ac48-2f01ae42ef3ba" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a65b32ee3-56d5-41e5-8241-900b25a93a69a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a19e8913f-dbbe-4853-9d3a-23417c06d722a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="SOURCE_REVERT_FAULT_LOG_3" Guid="a79a52dff-28ba-4b33-955a-fbc344b0607ca" RIUTemplate="41071" SequenceNumber="17" TemplateInstance="41071_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="aaf04ba31-e877-4e50-b85e-86b37365b8a0a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_R1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_3" SrcGuid="a3841ed99-d82b-4c23-a258-e50eb1953622a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a68fe09bb-46fa-49fa-b5c9-199f6cd5b9aba" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_L1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_3" SrcGuid="a455780dc-4888-410f-91fe-8f6472aee390a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a1b30308b-dcc3-49b3-9057-05680d76fda5a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a6061e2a3-1330-4051-bb91-0e8a1c5ea555a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a9d8ecd1e-0f0d-4e12-bd9d-0e603fef3f99a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="SOURCE_REVERT_FAULT_LOG_4" Guid="a7e1f513a-10f4-4d44-a9e3-8ea89409f022a" RIUTemplate="41071" SequenceNumber="18" TemplateInstance="41071_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="aa07b171f-dc10-4e11-89ca-7734d42f4fe5a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_R1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_4" SrcGuid="a5b672b8c-e2f5-4257-81b8-5a5b9ed580b0a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a16d40e16-2baf-4aca-bcfc-ce98770dcadea" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_L1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_4" SrcGuid="ac024868d-61af-4f31-b815-688945210a04a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a17adc165-5e90-48a6-b043-882917f6c05ca" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a6440407c-dd12-4ab0-a51d-7135fd87b0e3a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a23a62570-d520-4725-ac9a-000fc8d5fa76a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="SOURCE_REVERT_FAULT_LOG_5" Guid="a952f537c-567d-4e2f-b18b-dde7b5bc4066a" RIUTemplate="41071" SequenceNumber="19" TemplateInstance="41071_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="a15e9fbcd-8ca5-426b-adb4-56d3eb0ff9d2a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_R1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_5" SrcGuid="a407826f4-ce00-4f7b-9f50-064a8cb97b7da" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a38a5c0b9-0724-4ef2-abb8-2dfca6cea946a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_L1_MESSAGE_CONTENT_TO_CUSTOMER_FAULT_LIST.Output_5" SrcGuid="af6026c3c-b43d-468e-b864-7a66921e78b3a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a521b7ce3-1e6e-49be-9fe8-17a3cacc7101a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="ac4d4aaa6-4066-4234-881c-f413ad7a53f0a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_ND" SrcGuid="a3bd6d46b-c0a4-4449-9938-c929a13128faa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a4a40edcc-8596-41d4-a0b5-e4c8ec55c3f4a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_APPLICATION_LENGTH_TO_OPQ16" Guid="ab55d9ca1-740f-4763-8edf-119f2849bf85a" RIUTemplate="41052" SequenceNumber="20" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="acdf060e9-3ab3-4221-be9d-1d1f5bbe03dca" DataFormatType="UINT" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_APPLICATION_LENGTH.Output" SrcGuid="ad3c89e37-03c5-4e70-bc8a-92caf982f126a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a9ca2df21-ba31-486c-832a-c0e6f47def40a" DataFormatType="UINT" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.BYTE8_ZERO_NO" SrcGuid="a7529a31d-2e5e-489c-973f-b75c6518b08aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a059dfa74-0e01-49b9-871a-c2a2743261f3a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="CAST_APPLICATION_LENGTH_TO_ANS16" Guid="aeb8cf5a2-1abf-447e-bc9c-c2609dd3c2f7a" RIUTemplate="41057" SequenceNumber="21" TemplateInstance="41057_T01">
+    <DataInPort Name="Input" Guid="ad42d6ccc-aba8-497d-abd7-efb51a535a37a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMBINE_APPLICATION_LENGTH_TO_OPQ16.Output" SrcGuid="a059dfa74-0e01-49b9-871a-c2a2743261f3a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a81a3f668-a8b5-442b-bc3f-4b3ba0e17eaaa" DataFormatType="BNR" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SUBTRACT_2_APPLICATION_LENGTH" Guid="ac01e7e93-fe47-4d65-855c-627b4756cc02a" RIUTemplate="41006" SequenceNumber="22" TemplateInstance="41006_T01" UDC="Denominator Range Check=2;Denominator Sum=1;Numerator Sum=2;C=0;M=1;N=0;Output Validity Control=2;">
+    <DataInPort Name="X1" Guid="acbfa761a-e715-4c7d-8d95-0ffb5fda4496a" DataFormatType="BNR" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CAST_APPLICATION_LENGTH_TO_ANS16.Output" SrcGuid="a81a3f668-a8b5-442b-bc3f-4b3ba0e17eaaa" />
+    </DataInPort>
+    <DataInPort Name="X2" Guid="a9419d832-93e0-46f0-8610-01b1c693c282a" DataFormatType="BNR" ParameterSize="16" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CONSTANT_SINT_2.Output" SrcGuid="adbd1a9fa-67cf-422f-b262-fa5046205da8a" />
+    </DataInPort>
+    <DataInPort Name="X3" Guid="a0bb76e49-6bbc-4509-99cd-45448233c3a2a" DataFormatType="BNR" ParameterSize="16" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ANS16_ONE_NO" SrcGuid="aa5addb3c-59a1-4f69-8de5-a26c85cc7a01a" />
+    </DataInPort>
+    <DataInPort Name="X4" Guid="a07623e53-e136-4162-b05a-c15f4e316cf4a" DataFormatType="BNR" ParameterSize="16" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ANS16_ZERO_NO" SrcGuid="adaf947aa-107a-4500-b674-13c42f71d5e7a" />
+    </DataInPort>
+    <DataOutPort Name="Y" Guid="aa871d0b5-821d-4ecb-9a4e-0a51e8c336e6a" DataFormatType="BNR" ParameterSize="16" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="CHECK_APPLICATION_LENGTH" Guid="aff0126b2-42d7-408d-8270-f7ac51f8d70ca" RIUTemplate="41002" SequenceNumber="23" TemplateInstance="41002_T01" UDC="Tolerance=0;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a7afd8b87-ef83-4c94-ba3f-f370cc438365a" DataFormatType="BNR" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SUBTRACT_2_APPLICATION_LENGTH.Y" SrcGuid="aa871d0b5-821d-4ecb-9a4e-0a51e8c336e6a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="aea5122b6-1cf7-425b-a787-6e27ba23bc94a" DataFormatType="BNR" ParameterSize="16" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CAST_CONTEXT_LENGTH_TO_ANS16.Output" SrcGuid="ab12df756-fb36-4b0b-9610-42be0cb0c0a1a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ab97f6bdf-57df-4601-96f6-6d2a8b069499a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="CHECK_CONTEXT_LENGTH" Guid="a08bec96e-9b30-4d8c-98a9-dccb73e7927ca" RIUTemplate="41002" SequenceNumber="24" TemplateInstance="41002_T01" UDC="Tolerance=60;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a0b111828-ffd0-49da-830f-f237751f3328a" DataFormatType="BNR" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CAST_CONTEXT_LENGTH_TO_ANS16.Output" SrcGuid="ab12df756-fb36-4b0b-9610-42be0cb0c0a1a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a0b31e043-42fe-4069-a9e9-ade7776793b0a" DataFormatType="BNR" ParameterSize="16" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.ANS16_ZERO_NO" SrcGuid="adaf947aa-107a-4500-b674-13c42f71d5e7a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a09f844e4-30bf-46de-b5b0-a2c0281e143fa" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="LOG_CUSTOMER_FAULT_1" Guid="a9f7f3a4b-1fa6-4c3e-9366-411389504719a" RIUTemplate="41000" SequenceNumber="25" TemplateInstance="41000_T01" UDC="Logic criteria=0x00100h;Acknowledge time=0;Hold time=6;">
+    <DataInPort Name="Input_1" Guid="a45efae54-54c3-4c51-97c1-4a46309ec8f9a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_TAGS_TO_TAG_LOOKUP.Output" SrcGuid="a824766ce-1f0c-402a-900a-56b4ddb04bb3a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a54a6497c-e0df-46c8-aef7-c67c0b569757a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CHECK_APPLICATION_LENGTH.Output" SrcGuid="ab97f6bdf-57df-4601-96f6-6d2a8b069499a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="aba77d6c6-161a-4a48-9b0d-0420fe87bb9fa" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CHECK_CONTEXT_LENGTH.Output" SrcGuid="a09f844e4-30bf-46de-b5b0-a2c0281e143fa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a9b324833-2991-48b6-b258-707411c5a094a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_FAULT_LOG_1.Output" SrcGuid="a7a63518f-7d4c-4757-be9b-53f874eda410a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="af57fc14e-8f8c-4d20-925a-8b1639644c4da" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="LOG_CUSTOMER_FAULT_2" Guid="aaac5aeae-cc18-4444-82fb-b7679762afefa" RIUTemplate="41000" SequenceNumber="26" TemplateInstance="41000_T01" UDC="Logic criteria=0x00100h;Acknowledge time=0;Hold time=6;">
+    <DataInPort Name="Input_1" Guid="af099f040-71ab-409b-a473-9dbbbd7431f1a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_TAGS_TO_TAG_LOOKUP.Output" SrcGuid="a824766ce-1f0c-402a-900a-56b4ddb04bb3a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a4871071d-b229-47b2-a490-9071e01d456ea" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CHECK_APPLICATION_LENGTH.Output" SrcGuid="ab97f6bdf-57df-4601-96f6-6d2a8b069499a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a2daadd67-0d33-4fd0-8ba4-261da958fb10a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CHECK_CONTEXT_LENGTH.Output" SrcGuid="a09f844e4-30bf-46de-b5b0-a2c0281e143fa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a26870908-7ceb-4b4c-91b6-b88fca1de6fba" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_FAULT_LOG_2.Output" SrcGuid="a19e8913f-dbbe-4853-9d3a-23417c06d722a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ae4f1a269-44e2-4439-99aa-88a9513c98b2a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="LOG_CUSTOMER_FAULT_3" Guid="a98f80f82-b460-49fd-a422-bb08c24526d0a" RIUTemplate="41000" SequenceNumber="27" TemplateInstance="41000_T01" UDC="Logic criteria=0x00100h;Acknowledge time=0;Hold time=6;">
+    <DataInPort Name="Input_1" Guid="aec8b5bcd-5b9c-45d0-8c45-988b273d373aa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.COMPARE_TAGS_TO_TAG_LOOKUP.Output" SrcGuid="a824766ce-1f0c-402a-900a-56b4ddb04bb3a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a70dddf6a-23c0-4c9d-a00e-1e86b9238a2ea" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CHECK_APPLICATION_LENGTH.Output" SrcGuid="ab97f6bdf-57df-4601-96f6-6d2a8b069499a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a9ada9b1b-50f5-433c-bce3-c0c5cc45e31ba" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.CHECK_CONTEXT_LENGTH.Output" SrcGuid="a09f844e4-30bf-46de-b5b0-a2c0281e143fa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a431a1a4d-7d9a-4846-8fa6-e2a010c9839aa" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_FAULT_LOG_3.Output" SrcGuid="a9d8ecd1e-0f0d-4e12-bd9d-0e603fef3f99a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a00179b94-570a-4a6c-8305-79be3a7142faa" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="LOG_CUSTOMER_FAULT_4" Guid="aa89c0a4f-21fd-4143-a3d9-7704b8e62a34a" RIUTemplate="41065" SequenceNumber="28" TemplateInstance="41065_T01" UDC="Hold Time=0;Acknowledge Time=0;Logic=2;">
+    <DataInPort Name="Input_1" Guid="a189f5129-0a68-4078-b3d5-909c548546cda" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_FAULT_LOG_4.Output" SrcGuid="a23a62570-d520-4725-ac9a-000fc8d5fa76a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a2db7be17-8c1d-4c50-be4e-cd54a23fdeb0a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_NO" SrcGuid="a47fef1a5-ebd9-42d5-a0ef-3f651d621c46a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ac4c3ed7b-6aae-4070-9a6e-acc73f79d071a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="LOG_CUSTOMER_FAULT_5" Guid="a9d05e27f-dfd6-4d18-b6a9-0118f9ba861ca" RIUTemplate="41065" SequenceNumber="29" TemplateInstance="41065_T01" UDC="Hold Time=0;Acknowledge Time=0;Logic=2;">
+    <DataInPort Name="Input_1" Guid="ae8659cdf-3ffb-44b7-bed6-566f0774857ea" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.SOURCE_REVERT_FAULT_LOG_5.Output" SrcGuid="a4a40edcc-8596-41d4-a0b5-e4c8ec55c3f4a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a14f41bb6-6153-47b2-bf8d-7b5beca7883ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.DIS1_ZERO_NO" SrcGuid="a47fef1a5-ebd9-42d5-a0ef-3f651d621c46a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a888a92e1-dcce-44e3-8d83-068a3882c8e0a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="ENSURE_FAULT_1_HAS_VALIDITY" Guid="a46d261ea-31fa-41f2-922c-953a756be0b5a" RIUTemplate="41043" SequenceNumber="30" TemplateInstance="41043_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Data" Guid="a249dc4c3-b29e-451a-9d78-5e685ccd3f34a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_1.Output" SrcGuid="af57fc14e-8f8c-4d20-925a-8b1639644c4da" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="ab4c5b3e2-cb98-413b-b211-49f5bac897f4a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_1.Output" SrcGuid="af57fc14e-8f8c-4d20-925a-8b1639644c4da" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aadb4fb3c-7523-4f99-86a2-d47f78ad3829a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="ENSURE_FAULT_2_HAS_VALIDITY" Guid="a9103afc9-ebb5-487f-b6ff-154169c49644a" RIUTemplate="41043" SequenceNumber="31" TemplateInstance="41043_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Data" Guid="a6bbc42ee-3b7e-4246-a9c7-327377b947f8a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_2.Output" SrcGuid="ae4f1a269-44e2-4439-99aa-88a9513c98b2a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="ac8889063-b1a0-4785-ab34-c4e47e71b2e8a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_2.Output" SrcGuid="ae4f1a269-44e2-4439-99aa-88a9513c98b2a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a82387d89-5b30-4fda-b275-c38a53a61b0fa" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="ENSURE_FAULT_3_HAS_VALIDITY" Guid="a4ca75d69-2e06-4b3d-ad98-acf378a15a67a" RIUTemplate="41043" SequenceNumber="32" TemplateInstance="41043_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Data" Guid="ad94016b9-6cd3-49e6-8937-4026a5cb287fa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_3.Output" SrcGuid="a00179b94-570a-4a6c-8305-79be3a7142faa" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="a3fc2cea4-dd67-44fd-b7c1-0dce994446c7a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_3.Output" SrcGuid="a00179b94-570a-4a6c-8305-79be3a7142faa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a33133af0-79cd-4101-9cb4-bea56c6d0214a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="ENSURE_FAULT_4_HAS_VALIDITY" Guid="ada096c23-7182-46e0-99d6-28d65664e02da" RIUTemplate="41043" SequenceNumber="33" TemplateInstance="41043_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Data" Guid="ae29e1c03-0820-47af-8d2d-4fab2a1fc8cda" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_4.Output" SrcGuid="ac4c3ed7b-6aae-4070-9a6e-acc73f79d071a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="a7e646be4-01e8-466b-b0ad-89f5fc55b13ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_4.Output" SrcGuid="ac4c3ed7b-6aae-4070-9a6e-acc73f79d071a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a35bc4b63-a579-41f2-8cc1-7e3472afd927a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="ENSURE_FAULT_5_HAS_VALIDITY" Guid="a1ab31869-dc6f-44e6-929f-9ec038309ce8a" RIUTemplate="41043" SequenceNumber="34" TemplateInstance="41043_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Data" Guid="a08c716fe-3374-4481-96eb-efd91b5342c8a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_5.Output" SrcGuid="a888a92e1-dcce-44e3-8d83-068a3882c8e0a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="a6427706c-8098-40d0-b60b-9380516e9613a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS027_RDIU_16_NETWORK_FAULT_LOGGING_SERVICE.LOG_CUSTOMER_FAULT_5.Output" SrcGuid="a888a92e1-dcce-44e3-8d83-068a3882c8e0a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aab4431d4-f424-4979-8a72-78ec47c3eed4a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+</EmbFcn>

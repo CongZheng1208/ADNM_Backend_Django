@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_EPS_Embeddedfunction5" Guid="a1d510fc1-6072-4a03-922e-ee17ebcd165ca" XsdVersion="8.8" ChangeAuthority="UnknownOwner" Hardware="RDIU_08" UpdatePeriod="160">
+  <DataInPort Name="Channel_2_Calibrated_Airspeed" Guid="a620d7ae8-bbec-4c10-9013-7f4f2b5c59a9a" DataFormatType="FLOAT" ParameterSize="32">
+    <Emb_Ref SrcName="HF_FCM_1.FCS_Output_ADA20.DS25.Channel_2_Calibrated_Airspeed" SrcGuid="a007d8c72-9800-448d-898a-398ec9b66614a" />
+  </DataInPort>
+  <DataOutPort Name="L222_RX2_EMPC_L_Air_Speed" Guid="a0eea2a70-3824-45fe-80d2-1643f6414c56a" DataFormatType="UBNR" ParameterSize="16" Units="knots">
+    <Trans_Ref SrcName="EF_EPS_Embeddedfunction5.INSTANCE_6.Output" SrcGuid="a02623dba-cccb-44d4-9a47-5f02053c163ca" />
+  </DataOutPort>
+  <TransFcn Name="INSTANCE_1" Guid="a7626460b-9372-4ca5-b98f-b375095811eca" RIUTemplate="41010" SequenceNumber="1" TemplateInstance="41010_T01" UDC="Output lsb value=0.0078125f;Limit Output=1;Min Output Value=3840;Max Output Value=57600;">
+    <DataOutPort Name="Output" Guid="a7cc9a49d-e721-46b4-a94a-fa15b4fc0afaa" DataFormatType="UBNR" ParameterSize="16" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a46db5a62-8487-4a02-8c3a-3a18d49a35f4a" DataFormatType="FLOAT" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_EPS_Embeddedfunction5.Channel_2_Calibrated_Airspeed" SrcGuid="a620d7ae8-bbec-4c10-9013-7f4f2b5c59a9a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="INSTANCE_2" Guid="ad2b5d269-47b9-47bc-9866-5d11ef1fe537a" RIUTemplate="41062" SequenceNumber="2" TemplateInstance="41062_T01">
+    <DataOutPort Name="Output" Guid="aacc9f96d-f322-426f-9fd4-2bededc0f18fa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="b" />
+    <DataInPort Name="Input" Guid="ab8d1b2ba-e36f-424f-b840-392b8f7c9539a" DataFormatType="FLOAT" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_EPS_Embeddedfunction5.Channel_2_Calibrated_Airspeed" SrcGuid="a620d7ae8-bbec-4c10-9013-7f4f2b5c59a9a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="INSTANCE_3" Guid="aaf40daca-a3a9-4ce0-9269-5c076aac10d0a" RIUTemplate="41042" SequenceNumber="3" TemplateInstance="41042_T01" UDC="FT Treatment=1;">
+    <DataOutPort Name="Validity_Parameter" Guid="ac48ed9cb-c3e4-4257-8482-1317893b99e9a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a2aca1599-5999-4e45-a1c1-cd75fe07d740a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_EPS_Embeddedfunction5.INSTANCE_2.Output" SrcGuid="aacc9f96d-f322-426f-9fd4-2bededc0f18fa" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="INSTANCE_4" Guid="a4241cb61-a4ca-460e-9327-e44aa988839da" RIUTemplate="41061" SequenceNumber="4" TemplateInstance="41061_T01">
+    <DataInPort Name="Input" Guid="ab1462af2-1eaa-49ab-9df3-ae5f0cbc6464a" DataFormatType="UBNR" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_EPS_Embeddedfunction5.INSTANCE_1.Output" SrcGuid="a7cc9a49d-e721-46b4-a94a-fa15b4fc0afaa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a0b20b093-caf6-448e-9658-6df77e9bc0f2a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_5" Guid="a6afef4c9-50c5-4243-b918-17cb87ead350a" RIUTemplate="41045" SequenceNumber="5" TemplateInstance="41045_T01" UDC="True Method=3;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="aa5ee2b7e-bb60-4008-a57c-02ba1653a5e4a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_EPS_Embeddedfunction5.INSTANCE_3.Validity_Parameter" SrcGuid="ac48ed9cb-c3e4-4257-8482-1317893b99e9a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="a5457b51b-322f-47c3-aae6-163eb4e02bc2a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_EPS_Embeddedfunction5.INSTANCE_4.Output" SrcGuid="a0b20b093-caf6-448e-9658-6df77e9bc0f2a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ab6ce5481-2f3d-4ae4-bca6-6a1757eb7f82a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_6" Guid="a25775fab-b1f6-4589-bec2-f07248bb7a8da" RIUTemplate="41058" SequenceNumber="6" TemplateInstance="41058_T01">
+    <DataOutPort Name="Output" Guid="a02623dba-cccb-44d4-9a47-5f02053c163ca" DataFormatType="UBNR" ParameterSize="16" RIULabel="b" />
+    <DataInPort Name="Input" Guid="aabbfe16e-1312-4e20-9da1-f57a512ad58ca" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_EPS_Embeddedfunction5.INSTANCE_5.Output" SrcGuid="ab6ce5481-2f3d-4ae4-bca6-6a1757eb7f82a" />
+    </DataInPort>
+  </TransFcn>
+</EmbFcn>

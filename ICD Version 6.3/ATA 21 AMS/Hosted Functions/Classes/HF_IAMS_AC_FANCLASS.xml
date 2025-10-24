@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<HostedFunctionClass Name="HF_IAMS_AC_FANCLASS" Guid="a8eda2445-5403-4faf-87ad-ff839ebdeb64a" XsdVersion="8.8" ATA="21XXXX">
+  <CANPort Name="po825_FAN_STATUS1" Guid="a626f0c89-beaf-4831-8b4f-767524a75aa3a" ActivityTimeout="3000" CANMessageProtocolType="Parametric" Direction="Source" RefreshPeriod="1000">
+    <CANMessage Name="po825_FAN_STATUS_MSG" Guid="ae91ec4e0-4e5f-47c8-9c9c-d8e6fd66da0ba" MessageSize="8" TransmissionIntervalMinimum="1000">
+      <DP Name="UNDERSPEED" Guid="a4478b06f-ba90-498b-bf15-dae191b30675a" BitOffsetWithinDS="56" DataFormatType="DIS" OneState="1=Underspeed" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=No underspeed" />
+      <DP Name="OVERHEAT_FAULT" Guid="a9bf4aaaf-86a3-4c2a-b462-ee56a3dcf2b5a" BitOffsetWithinDS="57" DataFormatType="DIS" OneState="1=Overheat" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=No overheat" />
+      <DP Name="RESTART_POSSIBLE" Guid="a8baba0b4-7f96-475c-bfcc-e29ce4239570a" BitOffsetWithinDS="58" DataFormatType="DIS" OneState="1=Restart possible" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=Restart not possible" />
+      <DP Name="TEMPORARY_INOP" Guid="ade830b5a-b373-46e8-a46b-17b08d75184ba" BitOffsetWithinDS="59" DataFormatType="DIS" OneState="1=Temporary inoperational" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=Operational" />
+      <DP Name="PERMANENT_INOP" Guid="a25d8ee30-4311-40ad-b5d8-515218a550ada" BitOffsetWithinDS="60" DataFormatType="DIS" OneState="1=Permanently inoperational" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=Operational" />
+      <DP Name="FAN_ON_OR_OFF" Guid="a1a8cc4ad-e1f5-4365-91ca-f1345c99299ba" BitOffsetWithinDS="61" DataFormatType="DIS" OneState="1=ON" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=OFF" />
+      <DP Name="CURRENT_LIMITATION" Guid="ad4d04d15-a26c-47da-bfe2-b1460a278a82a" BitOffsetWithinDS="62" DataFormatType="DIS" OneState="1=Limitation" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=No limitation" />
+      <DP Name="DEFAULT_MODE" Guid="ab9d330e8-09a1-49d4-a1f7-54e0c85ae44aa" BitOffsetWithinDS="63" DataFormatType="DIS" OneState="1=Default" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=Normal" />
+      <DP Name="Pad1" Guid="a5ebb7435-cb2d-4352-a66d-6e8df27902daa" BitOffsetWithinDS="40" DataFormatType="PAD" ParameterSize="16" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+      <DP Name="CURRENT" Guid="a941157b7-a2eb-4559-8004-18ca71840285a" BitOffsetWithinDS="32" DataFormatType="SINT" FullScaleRngMax="31.75" FullScaleRngMin="-32" FuncRngMax="31.75" FuncRngMin="-32" ParameterSize="8" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+      <DP Name="SPEED" Guid="ad9526c34-9a60-4807-9f71-258284124a74a" BitOffsetWithinDS="16" DataFormatType="SINT" FullScaleRngMax="32767" FullScaleRngMin="-32768" FuncRngMax="32767" FuncRngMin="-32768" ParameterSize="16" PublishedLatency="2000" TransmissionIntervalMinimum="1000" Units="RPM" />
+      <DP Name="Pad2" Guid="ab64c43b1-b5a0-4aa8-bee7-caa1b7a063e0a" BitOffsetWithinDS="0" DataFormatType="PAD" ParameterSize="16" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+    </CANMessage>
+  </CANPort>
+  <CANPort Name="po825_FAN_STATUS2" Guid="ac199c41c-f280-4209-a553-70cca0d4c8e7a" ActivityTimeout="3000" CANMessageProtocolType="Parametric" Direction="Source" RefreshPeriod="2000">
+    <CANMessage Name="STAT2_FRAME_PAYLOAD" Guid="aeb63a4da-0cfd-4ad0-8959-6609ba852b2da" MessageSize="8" TransmissionIntervalMinimum="2000">
+      <DP Name="Pad1" Guid="a780c8352-69c2-402c-9716-f4f25e308d3ba" BitOffsetWithinDS="56" DataFormatType="PAD" ParameterSize="6" PublishedLatency="4000" TransmissionIntervalMinimum="2000" />
+      <DP Name="INVERTER_TEMP_PROTECTION" Guid="adb022453-b166-4485-9865-7d6522b6616fa" BitOffsetWithinDS="62" DataFormatType="DIS" OneState="1=Protection" ParameterSize="1" PublishedLatency="4000" TransmissionIntervalMinimum="2000" ZeroState="0=No protection" />
+      <DP Name="INVERTER_TEMP_LIMITATION" Guid="af74bb3ac-bd41-4e72-b97a-5036749dc6d2a" BitOffsetWithinDS="63" DataFormatType="DIS" OneState="1=Limitation" ParameterSize="1" PublishedLatency="4000" TransmissionIntervalMinimum="2000" ZeroState="0=No limitation" />
+      <DP Name="Pad2" Guid="a3d87c2a0-ddba-4eda-9b7e-21365c452ceca" BitOffsetWithinDS="48" DataFormatType="PAD" ParameterSize="2" PublishedLatency="4000" TransmissionIntervalMinimum="2000" />
+      <DP Name="DSx_2_FEEDBACK" Guid="a895b7d01-c3ae-4ebe-a4ee-d1da07a4349fa" BitOffsetWithinDS="50" DataFormatType="DIS" OneState="1=ON" ParameterSize="1" PublishedLatency="4000" TransmissionIntervalMinimum="2000" ZeroState="0=OFF" />
+      <DP Name="DSx_1_FEEDBACK" Guid="a5f063960-e598-402e-b7c9-f2d526211137a" BitOffsetWithinDS="51" DataFormatType="DIS" OneState="1=ON" ParameterSize="1" PublishedLatency="4000" TransmissionIntervalMinimum="2000" ZeroState="0=OFF" />
+      <DP Name="DSI_4_FEEDBACK" Guid="a4ee796d6-4043-489d-adb4-0e2adcd5a84da" BitOffsetWithinDS="52" DataFormatType="DIS" OneState="1=ON" ParameterSize="1" PublishedLatency="4000" TransmissionIntervalMinimum="2000" ZeroState="0=OFF" />
+      <DP Name="DSI_3_FEEDBACK" Guid="a6d7137e8-cca4-4278-aea4-1121f9525f88a" BitOffsetWithinDS="53" DataFormatType="DIS" OneState="1=ON" ParameterSize="1" PublishedLatency="4000" TransmissionIntervalMinimum="2000" ZeroState="0=OFF" />
+      <DP Name="DSI_2_FEEDBACK" Guid="aee3a87f8-2a44-4d99-86d0-e7d01ea08ee0a" BitOffsetWithinDS="54" DataFormatType="DIS" OneState="1=ON" ParameterSize="1" PublishedLatency="4000" TransmissionIntervalMinimum="2000" ZeroState="0=OFF" />
+      <DP Name="DSI_1_FEEDBACK" Guid="af8ea1cf7-f242-44bc-b8cb-bb63c460828ba" BitOffsetWithinDS="55" DataFormatType="DIS" OneState="1=ON" ParameterSize="1" PublishedLatency="4000" TransmissionIntervalMinimum="2000" ZeroState="0=OFF" />
+      <DP Name="DC_VOLTAGE" Guid="a0aae5e68-9791-4138-8727-1ade9d3efa60a" BitOffsetWithinDS="40" DataFormatType="SINT" FullScaleRngMax="1016" FullScaleRngMin="-1024" FuncRngMax="1016" FuncRngMin="-1024" ParameterSize="8" PublishedLatency="4000" TransmissionIntervalMinimum="2000" />
+      <DP Name="INVERTER_TEMP" Guid="adc60e66e-60c9-49d6-9594-118bebdb145fa" BitOffsetWithinDS="32" DataFormatType="SINT" FullScaleRngMax="254" FullScaleRngMin="-256" FuncRngMax="254" FuncRngMin="-256" ParameterSize="8" PublishedLatency="4000" TransmissionIntervalMinimum="2000" />
+      <DP Name="Pad3" Guid="a8b792ca9-713f-458c-9b19-b491c4c71f8fa" BitOffsetWithinDS="0" DataFormatType="PAD" ParameterSize="32" PublishedLatency="4000" TransmissionIntervalMinimum="2000" />
+    </CANMessage>
+  </CANPort>
+  <AnalogPort Name="poDISC_Fault" Guid="a0b2828bb-6feb-4fe2-bcb6-3a4d152a4597a" Direction="Source" RefreshPeriod="1000" RIUTemplate="40022" UDC="Confirmation period=1;Status inversion=2">
+    <AnalogDiscreteParameter Name="DISC_Fault" Guid="aad7f6902-3580-4155-ab9f-8905c9872ba0a" PublishedLatency="0">
+      <DP Name="Status" Guid="a0f026054-3bb3-43b0-b813-eec10d644b30a" BitOffsetWithinDS="0" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+    </AnalogDiscreteParameter>
+  </AnalogPort>
+  <CANPort Name="pi825" Guid="abe009fb2-dd63-431e-ad13-aff2dfafe683a" CANMessageProtocolType="Parametric" Direction="Destination" SamplePeriod="1000">
+    <RP Name="CAN_ON_OR_OFF" Guid="ae28ed732-b554-4f3b-b196-2d12ea6bfab2a" BitOffsetWithinMsg="63" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="1500" />
+    <RP Name="SPEED_CMD" Guid="a6c587a06-775d-444f-a187-478613362384a" BitOffsetWithinMsg="40" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="1500" />
+  </CANPort>
+  <CANPort Name="po825_RFAN_STATUS1" Guid="ab5c0304b-32b6-441c-a621-31c87c21adc7a" ActivityTimeout="3000" CANMessageProtocolType="Parametric" Direction="Source" RefreshPeriod="1000">
+    <CANMessage Name="po825_MOTOR_DRIVE_STATUS_1_MSG6" Guid="a7f3e66ab-699c-4d03-8e08-71ac8ecc09dda" MessageSize="8" TransmissionIntervalMinimum="1000">
+      <DP Name="Pad1" Guid="a10d97039-ba81-43a6-9fd1-b6133fe06fcca" BitOffsetWithinDS="0" DataFormatType="PAD" ParameterSize="51" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+      <DP Name="OVERSPEED" Guid="af2e7101d-7486-4e3d-9338-c2fc1fc2bdf6a" BitOffsetWithinDS="58" DataFormatType="DIS" OneState="1=OVERSPEED" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=No OVERSPEED" />
+      <DP Name="Pad2" Guid="a4f884bc1-4830-4203-bbba-38a6faf260e6a" BitOffsetWithinDS="52" DataFormatType="PAD" ParameterSize="6" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+      <DP Name="MOTOR_DRIVER_CURRENT_WARNING" Guid="a3fd4ccfb-b562-47f2-807d-e3e135976b76a" BitOffsetWithinDS="60" DataFormatType="DIS" OneState="1=CURRENT_WARNING" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=No CURRENT_WARNING" />
+      <DP Name="Pad3" Guid="ab5739f95-00d7-4eaa-bfe4-ff27201e85aca" BitOffsetWithinDS="59" DataFormatType="PAD" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+      <DP Name="MOTOR_OVERHEAT" Guid="ab1f3862f-a245-4453-9a86-1c3107ce9021a" BitOffsetWithinDS="51" DataFormatType="DIS" OneState="1=Overheat" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=No overheat" />
+      <DP Name="Pad4" Guid="a75e7df81-1fc1-4897-89cb-c910075feb3fa" BitOffsetWithinDS="61" DataFormatType="PAD" ParameterSize="3" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+    </CANMessage>
+  </CANPort>
+  <CANPort Name="po825_RFAN_STATUS3" Guid="a6c019948-cf86-4dd3-a268-3ad91c6cb82fa" ActivityTimeout="3000" CANMessageProtocolType="Parametric" Direction="Source" RefreshPeriod="1000">
+    <CANMessage Name="po825_MOTOR_DRIVE_STATUS_3_MSG8" Guid="ae2bfc953-8b73-41dd-b85f-5bfb83cbcfa8a" MessageSize="8" TransmissionIntervalMinimum="1000">
+      <DP Name="Pad1" Guid="aa5060e20-0637-4f53-85fb-a6eab56c7886a" BitOffsetWithinDS="0" DataFormatType="PAD" ParameterSize="58" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+      <DP Name="DEFAULT_STATE" Guid="a5ab31faf-2ca9-476d-acae-b46b63668012a" BitOffsetWithinDS="58" DataFormatType="DIS" OneState="1=Default" ParameterSize="1" PublishedLatency="2000" TransmissionIntervalMinimum="1000" ZeroState="0=Normal" />
+      <DP Name="Pad2" Guid="a9c211a68-d737-449f-8e84-e9a4cd86532fa" BitOffsetWithinDS="59" DataFormatType="PAD" ParameterSize="5" PublishedLatency="2000" TransmissionIntervalMinimum="1000" />
+    </CANMessage>
+  </CANPort>
+  <CANPort Name="pi825_SPEED_COMMAND_MSG1" Guid="a4df1033b-1c37-4228-8f13-ec82c865239fa" CANMessageProtocolType="Parametric" Direction="Destination" SamplePeriod="1000">
+    <RP Name="RFAN_SPEED_CMD" Guid="ac9729197-37b6-44f2-89a3-58126f51242da" BitOffsetWithinMsg="32" DataFormatType="SINT" ParameterSize="16" SysLatencyWCLimit="1500" />
+  </CANPort>
+</HostedFunctionClass>

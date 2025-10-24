@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE" Guid="ae48cd860-e769-4402-a6b3-30f6d39c9c40a" XsdVersion="8.8" Hardware="RDIU_15" UpdatePeriod="320">
+  <DesignConstant Name="DIS1_ONE_NO" Guid="a29555306-d96f-400b-b5c5-764f24860005a" DataFormatType="DIS" ParameterSize="1" />
+  <DataInPort Name="IMA_Platform_Current_RU_State_L1" Guid="ae70a28b0-0f77-4b2c-87e4-43614b475332a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="SM_I2C_L1.IMA_State.IMA_Platform_Current_State.IMA_Platform_Current_RU_State" SrcGuid="a6e6cb207-770b-45ea-a672-0baaef914cb6a" />
+  </DataInPort>
+  <DataInPort Name="IMA_Platform_Current_RU_State_L4" Guid="ae9ffceb0-604a-46fc-86ba-de20aca3ff41a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="SM_I2C_L4.IMA_State.IMA_Platform_Current_State.IMA_Platform_Current_RU_State" SrcGuid="a8271883c-b688-4677-b3bc-a06f4efd3b53a" />
+  </DataInPort>
+  <DataInPort Name="IMA_Platform_Current_RU_State_R1" Guid="af3fa7e9d-6294-4316-a994-929883e8dfd2a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="SM_I2C_R1.IMA_State.IMA_Platform_Current_State.IMA_Platform_Current_RU_State" SrcGuid="ada4d4fde-d506-4419-9952-45be8867c803a" />
+  </DataInPort>
+  <DataInPort Name="IMA_Platform_Current_RU_State_R4" Guid="a607eac11-cb5a-43ee-84b3-8700f0aeebeea" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="SM_I2C_R4.IMA_State.IMA_Platform_Current_State.IMA_Platform_Current_RU_State" SrcGuid="a3489560e-cb56-41cd-8d3b-26d540e401f9a" />
+  </DataInPort>
+  <DataOutPort Name="RDIU_UNRESTRICTED_STATE" Guid="a0c155a67-1cd8-453c-8199-5d36d026dc3da" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.Set_Output_To_RU_Bit_Only_if_Valid.Output" SrcGuid="a4113fa02-7aa4-49cd-ad0b-4ff1947bc5a5a" />
+  </DataOutPort>
+  <DataOutPort Name="IMA_State_Unavailable" Guid="ad1ee0c73-6093-412c-a392-00d02bb9a535a" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.Inverted_RU_State_Validity.Output" SrcGuid="aa8d77fcf-49f8-4afd-9471-c3d071e6803ca" />
+  </DataOutPort>
+  <TransFcn Name="Select_Current_RU_State_bit" Guid="ae032775e-0dc8-4b28-8985-a46eb21b82d5a" RIUTemplate="41071" SequenceNumber="1" TemplateInstance="41071_T01" UDC="Mode=1;">
+    <DataInPort Name="Input_1" Guid="aa6668af0-2926-4e0b-82a6-d5afef34cda7a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.IMA_Platform_Current_RU_State_L1" SrcGuid="ae70a28b0-0f77-4b2c-87e4-43614b475332a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a2d618b21-485d-4826-bcb0-3de6b1809099a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.IMA_Platform_Current_RU_State_L4" SrcGuid="ae9ffceb0-604a-46fc-86ba-de20aca3ff41a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="aa50c3360-4aa6-4472-92e7-377b72532097a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.IMA_Platform_Current_RU_State_R1" SrcGuid="af3fa7e9d-6294-4316-a994-929883e8dfd2a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="ae56dae53-53f2-44f0-b0b9-86daa19038caa" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.IMA_Platform_Current_RU_State_R4" SrcGuid="a607eac11-cb5a-43ee-84b3-8700f0aeebeea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aa1a83e15-3074-4651-bc04-fa7cd490c67ba" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="Evaulate_Selected_RU_State_Validity" Guid="a30d75313-d865-4220-a208-b5c9175815d4a" RIUTemplate="41039" SequenceNumber="2" TemplateInstance="41039_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="a9c6f624d-ea7d-458c-bdd9-5cc022fc83cda" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.Select_Current_RU_State_bit.Output" SrcGuid="aa1a83e15-3074-4651-bc04-fa7cd490c67ba" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="a277b7fdb-c7ba-45ac-a3b9-173c48420d78a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Inverted_RU_State_Validity" Guid="a56e1aeb1-8360-49e6-bffa-57413c9bee39a" RIUTemplate="41004" SequenceNumber="5" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a7734987c-25da-4aa1-8621-65b0d0929b70a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.Evaulate_Selected_RU_State_Validity.Validity_Parameter" SrcGuid="a277b7fdb-c7ba-45ac-a3b9-173c48420d78a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aa8d77fcf-49f8-4afd-9471-c3d071e6803ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Set_Output_To_RU_Bit_Only_if_Valid" Guid="a8d463e57-9ba4-4fb8-b5ae-e839c5b100a1a" RIUTemplate="41065" SequenceNumber="7" TemplateInstance="41065_T01" UDC="Hold Time=0;Acknowledge Time=0;Logic=2;">
+    <DataInPort Name="Input_1" Guid="a23e1d04d-3b2e-4e82-9a47-e189aac9dc98a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.ENSURE_RU_STATE_BIT_HAS_NO_VALIDITY.Output" SrcGuid="ac239a855-e391-43e1-aaa8-b93cf7a053d3a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a2f0734a7-6dc6-4185-b327-99bbda55a8e5a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.Inverted_RU_State_Timeout.Output" SrcGuid="ac600badb-8978-4853-84c3-a8d64b0e3e97a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a4113fa02-7aa4-49cd-ad0b-4ff1947bc5a5a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="ENSURE_RU_STATE_BIT_HAS_NO_VALIDITY" Guid="a3827745f-97fa-47d8-ac85-23b95ef6caf1a" RIUTemplate="41043" SequenceNumber="6" TemplateInstance="41043_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Data" Guid="ab62187a1-a231-46f4-ac91-f5a63bfb7ae3a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.Select_Current_RU_State_bit.Output" SrcGuid="aa1a83e15-3074-4651-bc04-fa7cd490c67ba" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="a21747674-a864-4f1b-8206-78f37e0a61b4a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.DIS1_ONE_NO" SrcGuid="a29555306-d96f-400b-b5c5-764f24860005a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ac239a855-e391-43e1-aaa8-b93cf7a053d3a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Timer_Reset_When_RU_State_is_NO_FT" Guid="a715de623-9e99-4cac-9d66-bbd0d0f4875ca" RIUTemplate="41033" SequenceNumber="3" TemplateInstance="41033_T01" UDC="Timeout Value=4;Automatic Reset=1;">
+    <DataInPort Name="Run" Guid="ab9a4ee85-92a2-40a7-96b0-1f00701e7d92a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.DIS1_ONE_NO" SrcGuid="a29555306-d96f-400b-b5c5-764f24860005a" />
+    </DataInPort>
+    <DataInPort Name="Reset" Guid="aad837c94-b9c0-4979-9476-6b7dab567811a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.Evaulate_Selected_RU_State_Validity.Validity_Parameter" SrcGuid="a277b7fdb-c7ba-45ac-a3b9-173c48420d78a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="af3ad9cb1-4c49-484f-a5f8-39a1bcdfef19a" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="Inverted_RU_State_Timeout" Guid="a171dcb2b-6231-43e0-8a87-f3466fbeb20ba" RIUTemplate="41004" SequenceNumber="4" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a427ef4a5-8fe8-4ce4-9438-a973d7203988a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS003_RDIU_15_RESTRICTED_STATE_MANAGEMENT_SERVICE.Timer_Reset_When_RU_State_is_NO_FT.Output" SrcGuid="af3ad9cb1-4c49-484f-a5f8-39a1bcdfef19a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ac600badb-8978-4853-84c3-a8d64b0e3e97a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+</EmbFcn>

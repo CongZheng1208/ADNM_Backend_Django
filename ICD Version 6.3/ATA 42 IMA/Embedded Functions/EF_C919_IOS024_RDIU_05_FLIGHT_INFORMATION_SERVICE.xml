@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE" Guid="aae392c4e-f436-4e92-b7b9-44a0b0653af2a" XsdVersion="8.8" Hardware="RDIU_05" UpdatePeriod="1280">
+  <DesignConstant Name="DIS1_ONE_NO" Guid="a2b28e586-0b71-4a29-945a-d79b6d388246a" DataFormatType="DIS" ParameterSize="1" />
+  <DataInPort Name="FLIGHT_LEG_INPUT" Guid="a7ac01070-0e55-4651-bf6f-5dae83c5b6c8a" DataFormatType="SINT" ParameterSize="16">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_1.Flight_Leg" SrcGuid="a985013dd-92da-4317-a55e-c9a596370eeda" />
+  </DataInPort>
+  <DataInPort Name="PHASE_OF_FLIGHT_INPUT" Guid="aecba1037-b58d-4529-9550-457809108705a" DataFormatType="UBNR" ParameterSize="16">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_2.Flight_Phase" SrcGuid="a6a536eda-725e-4d61-91b2-9e7973d18840a" />
+  </DataInPort>
+  <DataInPort Name="ICAO_ADDRESS_INPUT" Guid="ac7013ec4-1366-41b6-a998-0a629924954ba" DataFormatType="UINT" ParameterSize="24">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_4.ICAO_Code" SrcGuid="a75ef6b48-ee20-474d-aa96-d09af402086aa" />
+  </DataInPort>
+  <DataInPort Name="UNRESTRICTED_STATE" Guid="aa38a673e-ca65-4ca7-943e-946952cb8bb0a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="EF_C919_IOS003_RDIU_05_RESTRICTED_STATE_MANAGEMENT_SERVICE.RDIU_UNRESTRICTED_STATE" SrcGuid="a23e11e3d-54f2-4a9d-bb05-34df7e3cfe33a" />
+  </DataInPort>
+  <DataOutPort Name="FLIGHT_LEG" Guid="a3494acd1-a5bb-45c9-8534-4e6a62a85580a" DataFormatType="OPAQUE" ParameterSize="8">
+    <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.SET_FLIGHT_LEG_VALIDITY.Output" SrcGuid="a8a6783ca-1b12-46df-9db6-46f35c85c2fca" />
+  </DataOutPort>
+  <DataOutPort Name="PHASE_OF_FLIGHT" Guid="ac85cf2b6-20aa-4f25-a144-0ad55f4456fda" DataFormatType="OPAQUE" ParameterSize="8">
+    <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.SET_PHASE_OF_FLIGHT_VALIDITY.Output" SrcGuid="acef1b10c-f2f6-4714-bc26-5b88a47b9eafa" />
+  </DataOutPort>
+  <DataOutPort Name="ICAO_ADDRESS" Guid="a5b96042c-6944-4280-a89c-602f5dc41e7ba" DataFormatType="OPAQUE" ParameterSize="32">
+    <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.SET_ICAO_ADDRESS_VALIDITY.Output" SrcGuid="ad8a099b3-2a2e-47b1-bb6c-6e08f78fbb96a" />
+  </DataOutPort>
+  <DataOutPort Name="FLIGHT_TIME_COUNT_ENABLED" Guid="a61acc94b-7586-4c19-af46-1a316a07b23ca" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.SET_FLIGHT_TIME_COUNT_ENABLED_VALIDITY.Output" SrcGuid="a00c4fa8d-11a3-46f2-a524-bd2ceeb6afcca" />
+  </DataOutPort>
+  <TransFcn Name="INVERT_UNRESTRICTED_STATE" Guid="a9e65c687-f8d3-46e3-b8bd-b7fa27a8ed59a" RIUTemplate="41004" SequenceNumber="8" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a736d4b57-f786-4f1d-a56d-96961656b916a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.UNRESTRICTED_STATE" SrcGuid="aa38a673e-ca65-4ca7-943e-946952cb8bb0a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ad3300847-490d-4f5c-b66c-ee8f4f52a1c8a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="GET_ICAO_ADDRESS_VALIDITY" Guid="aa21afec2-db8f-454e-82a5-5cedf31044c0a" RIUTemplate="41084" SequenceNumber="6" TemplateInstance="41084_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="a714dd22e-97b4-4760-99d8-4a13d944e209a" DataFormatType="UINT" ParameterSize="24" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.ICAO_ADDRESS_INPUT" SrcGuid="ac7013ec4-1366-41b6-a998-0a629924954ba" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="a6176a721-ebb2-4f1e-8b15-3f922ab79d3da" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="GET_FLIGHT_LEG_VALIDITY" Guid="a64d080ce-af98-41e2-a3c4-52782b646196a" RIUTemplate="41041" SequenceNumber="3" TemplateInstance="41041_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="aa9fad244-f0c4-4dc0-a421-872f60ee5189a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.CAST_FLIGHT_LEG_TO_OPQ16.Output" SrcGuid="aa04e55a5-fe3a-43c2-a710-819877a80382a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="a5b75ecf7-159a-4b34-b9ff-458b631336a2a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="CAST_FLIGHT_LEG_TO_OPQ16" Guid="a24b9b2ee-d809-4b07-8947-e08211e531afa" RIUTemplate="41060" SequenceNumber="1" TemplateInstance="41060_T01">
+    <DataInPort Name="Input" Guid="a9bec0bbc-ff7c-428a-ab48-ffa3ca58ba5ca" DataFormatType="SINT" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.FLIGHT_LEG_INPUT" SrcGuid="a7ac01070-0e55-4651-bf6f-5dae83c5b6c8a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aa04e55a5-fe3a-43c2-a710-819877a80382a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_PHASE_OF_FLIGHT_VALIDITY" Guid="a1502f898-d0bc-4e2d-890a-859df21b78a0a" RIUTemplate="41044" SequenceNumber="13" TemplateInstance="41044_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="ad0c61e0a-1fef-483d-b8f6-3f8d15359b0ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.GET_PHASE_OF_FLIGHT_VALIDITY.Validity_Parameter" SrcGuid="a0d65248a-5ce0-400c-8490-fc4385cae3eca" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="a1f8f9cf2-2a8a-4c94-b85e-229ec8d1b934a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.PARTITION_PHASE_OF_FLIGHT_TO_BYTE.Output" SrcGuid="a4e0113cd-9ae1-4fd8-844c-5a668514cdb7a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="acef1b10c-f2f6-4714-bc26-5b88a47b9eafa" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="PARTITION_FLIGHT_LEG_TO_BYTE" Guid="a0bb1e897-b886-463c-a11b-4658a1f21abba" RIUTemplate="41055" SequenceNumber="2" TemplateInstance="41055_T01" UDC="Index=0;">
+    <DataInPort Name="Input" Guid="a604e5af9-e33e-4b38-852e-ce02d84913b9a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.CAST_FLIGHT_LEG_TO_OPQ16.Output" SrcGuid="aa04e55a5-fe3a-43c2-a710-819877a80382a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a6a9c6295-71c4-493f-a8de-fb00c8a3a027a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_FLIGHT_LEG_VALIDITY" Guid="a39bb75a2-c6f2-4ed0-96c6-57e54f474843a" RIUTemplate="41044" SequenceNumber="4" TemplateInstance="41044_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="a89c15e3a-4157-4b35-8c3c-413f117f3ddea" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.GET_FLIGHT_LEG_VALIDITY.Validity_Parameter" SrcGuid="a5b75ecf7-159a-4b34-b9ff-458b631336a2a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="ab2b35856-3406-41bb-98ab-578441d0d276a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.PARTITION_FLIGHT_LEG_TO_BYTE.Output" SrcGuid="a6a9c6295-71c4-493f-a8de-fb00c8a3a027a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a8a6783ca-1b12-46df-9db6-46f35c85c2fca" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="SET_ICAO_ADDRESS_VALIDITY" Guid="a34621e5d-869f-4eb5-ba65-b2ead9243585a" RIUTemplate="41046" SequenceNumber="7" TemplateInstance="41046_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="aa755b263-d265-4324-a920-11eeadfc6b23a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.GET_ICAO_ADDRESS_VALIDITY.Validity_Parameter" SrcGuid="a6176a721-ebb2-4f1e-8b15-3f922ab79d3da" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="aa14ebe8b-0011-4946-9592-bab91479f2f8a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.CONVERT_ICAO_ADDRESS_TO_WORD32.Output" SrcGuid="a997ff9a3-97aa-4e95-bd6b-08d18d5adda5a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ad8a099b3-2a2e-47b1-bb6c-6e08f78fbb96a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="CONVERT_ICAO_ADDRESS_TO_WORD32" Guid="a11465b63-bd3a-485c-a222-e4221dd462cba" RIUTemplate="41082" SequenceNumber="5" TemplateInstance="41082_T01" UDC="Offset=0;">
+    <DataInPort Name="Input" Guid="abea675b6-11f9-4c25-bd6e-b94d67f448a7a" DataFormatType="UINT" ParameterSize="24" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.ICAO_ADDRESS_INPUT" SrcGuid="ac7013ec4-1366-41b6-a998-0a629924954ba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a997ff9a3-97aa-4e95-bd6b-08d18d5adda5a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="GET_PHASE_OF_FLIGHT_VALIDITY" Guid="a3f5cd798-32c7-49eb-8340-ed78dc75761fa" RIUTemplate="41040" SequenceNumber="12" TemplateInstance="41040_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="a1e92496c-ec09-42b2-87e4-b62dc9716967a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.PARTITION_PHASE_OF_FLIGHT_TO_BYTE.Output" SrcGuid="a4e0113cd-9ae1-4fd8-844c-5a668514cdb7a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="a0d65248a-5ce0-400c-8490-fc4385cae3eca" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="PARTITION_PHASE_OF_FLIGHT_TO_BYTE" Guid="a67bc66c1-988b-426d-b854-4803d30f10e8a" RIUTemplate="41055" SequenceNumber="11" TemplateInstance="41055_T01" UDC="Index=0;">
+    <DataOutPort Name="Output" Guid="a4e0113cd-9ae1-4fd8-844c-5a668514cdb7a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a53d2ebde-ea51-4360-adc0-23cb9d629a77a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.CAST_PHASE_OF_FLIGHT_TO_OPQ16.Output" SrcGuid="a91bb292f-7f58-4e11-a750-967a536adc39a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="CAST_PHASE_OF_FLIGHT_TO_OPQ16" Guid="ab3c484e1-7034-4bc4-80b6-2ba645dfd3dda" RIUTemplate="41061" SequenceNumber="10" TemplateInstance="41061_T01">
+    <DataInPort Name="Input" Guid="aa14894e5-946c-4513-8e5f-c06f1728cc4aa" DataFormatType="UBNR" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.PHASE_OF_FLIGHT_INPUT" SrcGuid="aecba1037-b58d-4529-9550-457809108705a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a91bb292f-7f58-4e11-a750-967a536adc39a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_FLIGHT_TIME_COUNT_ENABLED_VALIDITY" Guid="a825d06d1-6886-409f-b949-b050b320ce40a" RIUTemplate="41043" SequenceNumber="9" TemplateInstance="41043_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Data" Guid="abfb1cdb0-2469-4b80-b88c-475353939040a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.INVERT_UNRESTRICTED_STATE.Output" SrcGuid="ad3300847-490d-4f5c-b66c-ee8f4f52a1c8a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="a6373cbad-7bb3-48df-8e90-1bee3723aaffa" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS024_RDIU_05_FLIGHT_INFORMATION_SERVICE.DIS1_ONE_NO" SrcGuid="a2b28e586-0b71-4a29-945a-d79b6d388246a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a00c4fa8d-11a3-46f2-a524-bd2ceeb6afcca" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+</EmbFcn>

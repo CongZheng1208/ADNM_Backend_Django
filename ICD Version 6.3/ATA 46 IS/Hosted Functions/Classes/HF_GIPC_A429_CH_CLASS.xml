@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<HostedFunctionClass Name="HF_GIPC_A429_CH_CLASS" Guid="a02d3d649-1bbd-46ae-9cb6-b80b8d5c4de8a" XsdVersion="8.8" ATA="461002">
+  <A429Port Name="po429_GIPC_1" Guid="a7d358c7a-7bf3-4ae8-8b2b-4d8b1606b012a" ActivityTimeout="1500" Direction="Source" RefreshPeriod="500">
+    <A429Channel Name="po429_GIPC_1_Msg" Guid="a3d65d75b-ab57-4837-822a-ed6909cdcaaaa" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="1000">
+      <A429Word Name="L301_CPPT_Status" Guid="adcd9fc76-5660-413a-baa6-21f98a56b55ea">
+        <DP Name="LABEL" Guid="ad21ef5ef-8f48-4d0f-982e-d5e21f6f8072a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="301" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="adbcc0a73-99e1-475a-9876-2adf80cec32da" BitOffsetWithinDS="8" CodedSet="0=FMS_L;1=FMS_R;2=OMS;3=Datalink" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Job_ID" Guid="a48d35248-9f50-4dc8-94fe-8c8fa57b728da" BitOffsetWithinDS="10" DataFormatType="CHAR" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Job_Status" Guid="a1d39ebe3-67be-4b2f-a58d-e44ee59768f0a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=Fail " ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Accomplish" />
+        <DP Name="Ready_Busy" Guid="ad8e4a935-cbb7-4d15-9b3c-db38f0749dc9a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=Busy" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Ready" />
+        <DP Name="Paper_Status" Guid="a5898d8f0-532d-4847-9bf8-6b0690d9004ba" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=Paper Out" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Paper In" />
+        <DP Name="Door_Status" Guid="aaf387d76-9cbd-43e4-8f24-62ec45570626a" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=Door Open" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Door Close" />
+        <DP Name="Printhead_Status" Guid="a77715fec-708e-4607-8824-ff490bd73d1da" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="1= Printhead Over Temperature" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Printhead Normal" />
+        <DP Name="POST" Guid="a975500b5-a52f-4723-a319-a804c41701a3a" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=POST Failure" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=POST Normal" />
+        <DP Name="Functional_test" Guid="adede3977-8142-43bd-84b1-fc9cfcb26613a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=Functional test failure" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Functional test normal" />
+        <DP Name="Data_Loading_Status" Guid="ab549a054-4d2e-4f5b-ab03-dd0c637eaa29a" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=Data Loading Active" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Data Loading Inactive" />
+        <DP Name="Printer_in_Test" Guid="a939118eb-ca18-4dbb-8564-9e349b61d6f8a" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="1=Printer in Test Active" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Printer in Test Inactive" />
+        <DP Name="Fixed_Bit" Guid="aeb436f22-306c-4d75-8804-af5bbf0dce4ba" BitOffsetWithinDS="27" DataFormatType="SPAR" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a683b205c-9bba-48bd-b267-180efb2536a7a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a0fb6c366-bd16-4183-9373-920e351ed0e9a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L302_AWCU_Status" Guid="ab8e655a7-c973-40d7-bc9e-b20dc852a992a">
+        <DP Name="LABEL" Guid="a204d615b-58c2-48f4-92dd-18b71be5f333a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="302" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a16dded7d-8a35-452b-aa6b-2978f1ed8b8ca" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="AWCU_XCVR_ABN_ON" Guid="a6033a5d0-c3ee-4db3-8cbc-1bffdf28e807a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=AWCU_XCVR_ABN_ON" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=AWCU is No Fault" />
+        <DP Name="Reserved" Guid="a703494ef-b207-40e4-97d6-9008a30d6faba" BitOffsetWithinDS="11" DataFormatType="RESV" ParameterSize="18" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a7dfae740-82a1-450d-89cb-421b3068cbbba" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a11a4a515-bd71-488f-bce4-df8d240f77c9a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="po429_GIPC_To_Engine" Guid="a207137da-04f7-46fa-b5ba-4efc2e01bb5fa" ActivityTimeout="1500" Direction="Source" RefreshPeriod="500">
+    <A429Channel Name="po429_GIPC_To_Engine_Msg" Guid="a84dd8c18-e266-43d1-aac0-1d54e5d04822a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="1000">
+      <A429Word Name="L331_To_Engine_WACK" Guid="a8b2a32f2-b01b-4c1f-8b75-adfc851526bda">
+        <DP Name="LABEL" Guid="a0a956589-e42a-4eb9-a3ef-cd4c252bec21a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="331" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a598fa180-33aa-4d86-9673-5ad4ff55e4b7a" BitOffsetWithinDS="8" CodedSet="0=Left_Engine_Channel_A;1=Left_Engine_Channel_B;2=Right_Engine_Channel_A;3=Right_Engine_Channel_B" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Opt_code" Guid="af9080c7a-9c9e-43b5-afcd-a20f8a455963a" BitOffsetWithinDS="10" CodedSet="0=WACK;1=WNAK;2=Info;3=RData;4=WRQ;5=RRQ;6=DataHeader;7=Word;8=RACK" DataFormatType="COD" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Present_Block" Guid="aab1dc65e-bf2d-45b0-96c3-fac12065debba" BitOffsetWithinDS="12" DataFormatType="UBNR" LsbRes="1" ParameterSize="16" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Reserved" Guid="accb4a8a3-b767-4cd9-8ff4-33e39bbd8d72a" BitOffsetWithinDS="28" DataFormatType="RESV" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a779c8bfe-a542-4b71-81eb-b0a2e4a209f6a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a9729d0ac-cade-47d3-8971-86e4ae586299a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L332_To_Engine_WNAK1" Guid="a9f1babb6-ee36-4b44-ac89-6e7907c82dc9a">
+        <DP Name="LABEL" Guid="a0c5adfd0-bc8d-41c1-9924-5e8b6ddb99c8a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="332" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="ae0552d83-3413-4f49-8244-99b3b67b3639a" BitOffsetWithinDS="8" CodedSet="0=Left_Engine_Channel_A;1=Left_Engine_Channel_B;2=Right_Engine_Channel_A;3=Right_Engine_Channel_B" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Opt_code" Guid="acb0a52b3-dc6d-4d11-942f-e804c291e125a" BitOffsetWithinDS="10" CodedSet="0=WACK;1=WNAK;2=Info;3=RData;4=WRQ;5=RRQ;6=DataHeader;7=Word;8=RACK" DataFormatType="COD" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Present_Block" Guid="ae005e88f-ff0e-49c4-b64f-4fa34601a1c8a" BitOffsetWithinDS="12" DataFormatType="UBNR" LsbRes="1" ParameterSize="16" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Reserved" Guid="a6f934331-0ccb-4fb6-bc96-d11dfdfaa1e2a" BitOffsetWithinDS="28" DataFormatType="RESV" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="ab745f4f8-1ae2-49c7-b434-3671a9da7884a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a2520536e-d818-47a0-88dc-e8f428d50106a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L333_To_Engine_WNAK2" Guid="aa9aa58ef-5a51-461f-b47d-28c75729d1dfa">
+        <DP Name="LABEL" Guid="aa4357e5c-c3bd-4b49-b918-283203d14026a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="333" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="aa401e584-c0d7-46fc-ac96-d8dbf3d15d13a" BitOffsetWithinDS="8" CodedSet="0=Left_Engine_Channel_A;1=Left_Engine_Channel_B;2=Right_Engine_Channel_A;3=Right_Engine_Channel_B" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Opt_code" Guid="a6c88ea04-dadc-4886-a808-757138809adca" BitOffsetWithinDS="10" CodedSet="0=WACK;1=WNAK;2=Info;3=RData;4=WRQ;5=RRQ;6=DataHeader;7=Word;8=RACK" DataFormatType="COD" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Error_Code" Guid="a7fb46515-44e3-405e-8632-c5e3a65f1e83a" BitOffsetWithinDS="12" CodedSet="0=Timeout;1=CRC_Error;2=BlockNum_Error;3=File_Not_Available;4=Disk_Full;5=Illegal_TFTP_Operate;6=Unknown_Folder_ID;7=3rd_WNAK" DataFormatType="COD" ParameterSize="3" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Reserved" Guid="afa8784fa-b136-4a63-b305-9be2cd468a2aa" BitOffsetWithinDS="15" DataFormatType="RESV" ParameterSize="14" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="ab49b1d5e-268b-40e9-8482-65383db8d273a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="ae829692b-5623-43df-92c3-e9cd21622669a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L334_To_Engine_Info1" Guid="a807a2856-b56c-47de-8e58-238dc4917e5ea">
+        <DP Name="LABEL" Guid="a4dff4be2-e07c-4378-a60e-de01158664ada" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="334" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a8de7f2ee-c9b4-4b31-822f-948cdefc92a0a" BitOffsetWithinDS="8" CodedSet="0=Left_Engine_Channel_A;1=Left_Engine_Channel_B;2=Right_Engine_Channel_A;3=Right_Engine_Channel_B" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Opt_code" Guid="a65b152a8-54d0-469d-bb41-131112ea237fa" BitOffsetWithinDS="10" CodedSet="0=WACK;1=WNAK;2=Info;3=RData;4=WRQ;5=RRQ;6=DataHeader;7=Word;8=RACK" DataFormatType="COD" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="CRC32_Char1" Guid="a5cbd2195-c9bb-4ee6-912f-c09cd752572ba" BitOffsetWithinDS="12" DataFormatType="UBNR" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="CRC32_Char2" Guid="a4568f882-c009-4351-b0a6-fe746d4fee40a" BitOffsetWithinDS="20" DataFormatType="UBNR" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Status" Guid="acab49fd0-99ab-4d1d-8dd8-ff566dac9221a" BitOffsetWithinDS="28" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="aa66c02bc-49ae-4508-a40c-c4ffcecba263a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a324e585a-a4bd-4610-b7da-afb8b213c90ea" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L335_To_Engine_Info2" Guid="a18cd0764-8988-4236-8732-ade07c972b12a">
+        <DP Name="LABEL" Guid="a8ac43fbd-7969-43b2-a4ea-10a28cba692ea" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="335" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a0990804f-06ad-454b-945c-db334a14e154a" BitOffsetWithinDS="8" CodedSet="0=Left_Engine_Channel_A;1=Left_Engine_Channel_B;2=Right_Engine_Channel_A;3=Right_Engine_Channel_B" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Opt_code" Guid="a8908b2b0-287f-4f5e-9f32-16295d3f3531a" BitOffsetWithinDS="10" CodedSet="0=WACK;1=WNAK;2=Info;3=RData;4=WRQ;5=RRQ;6=DataHeader;7=Word;8=RACK" DataFormatType="COD" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="CRC32_Char3" Guid="a6ad69719-60d4-4783-b4a4-aecd29dd9fa8a" BitOffsetWithinDS="12" DataFormatType="UBNR" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="CRC32_Char4" Guid="acc6b5685-a2f3-4d9f-8825-8d90895ffb7ba" BitOffsetWithinDS="20" DataFormatType="UBNR" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Status" Guid="a3baeed43-14ce-485d-9320-6f83b5b6a613a" BitOffsetWithinDS="28" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="af3083ce5-51b8-4a5f-901c-f98d3cc6519fa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="adfe8797a-dbdd-4258-8756-f38a86b24077a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L336_To_Engine_RData" Guid="a66866672-b7d4-420c-9b98-bbcaae596313a">
+        <DP Name="LABEL" Guid="a202d6f07-6c31-40b8-87c3-aa4745db64f4a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="336" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a52858db2-9422-4cce-b42f-83a0e0952f04a" BitOffsetWithinDS="8" CodedSet="0=Left_Engine_Channel_A;1=Left_Engine_Channel_B;2=Right_Engine_Channel_A;3=Right_Engine_Channel_B" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Opt_code" Guid="a5db2b32b-597e-4e68-9c1d-49f6d53129e6a" BitOffsetWithinDS="10" CodedSet="0=WACK;1=WNAK;2=Info;3=RData;4=WRQ;5=RRQ;6=DataHeader;7=Word;8=RACK" DataFormatType="COD" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Data" Guid="aaaf6e647-e8eb-494f-9062-ab808572b26ca" BitOffsetWithinDS="12" DataFormatType="UBNR" ParameterSize="16" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="LastLabel" Guid="a4603c0c0-87c4-4b1e-b2ab-9eb1647834b8a" BitOffsetWithinDS="28" DataFormatType="DIS" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="abe8e9395-94f8-4a1e-ab24-d0859be1dbc1a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="ad9e86249-f336-4f4b-ae7b-7a2d14848219a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="po429_IS_OMS_Stat" Guid="aa9acee06-60b5-4a68-9fc1-2594b52f1d3da" ActivityTimeout="1500" Direction="Source" RefreshPeriod="500">
+    <A429Channel Name="OMS_Status_Channel" Guid="ae56ffdf9-043f-4286-b049-e264c683fa15a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="1000">
+      <A429Word Name="L345_GIPC_Fault_Report_1_OMS_Status" Guid="ac5cb6988-f7cf-4b5b-99e1-229f87a65c98a">
+        <DP Name="LABEL" Guid="a7b228aec-c071-4663-92d8-88d244089f49a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="345" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a03108ef4-a74b-43b9-adac-e520dd6fe61ca" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="A664_ES_1_Input_Freshness_Fault" Guid="a056a0190-5cfc-4804-b196-4935aa3e8b27a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_1_Input_Validity_Fault" Guid="ae527f358-5133-417d-b831-df7beab0d031a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_1_Input_Range_Fault" Guid="a2116de25-7ff4-4f67-acaf-8ee92d96aac8a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_2_Input_Freshness_Fault" Guid="a1127bbbe-1806-444b-97c9-c30c40a44bbda" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_2_Input_Validity_Fault" Guid="a2eaf2f5f-a699-45b5-a7bb-a371cb12d095a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_2_Input_Range_Fault" Guid="a86cdfd32-cdab-403d-80a7-eafd4545fb70a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_3_Input_Freshness_Fault" Guid="a07662d22-1293-4b18-a6f6-a8be936b90e2a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_3_Input_Validity_Fault" Guid="ac6d01ec9-b538-42ba-bad4-340e987c5793a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_3_Input_Range_Fault" Guid="aa56f2492-63a7-4e40-a732-8e2d758d0e04a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_4_Input_Freshness_Fault" Guid="a9cc750f2-b3b0-4511-84ed-18da40d2b79ea" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_4_Input_Validity_Fault" Guid="a38b96b6f-2e04-4c1b-a500-004525f1da0ba" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A664_ES_4_Input_Range_Fault" Guid="aaa2891a9-9c4f-4758-941f-196ecb87838aa" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Reserved" Guid="af9c2a308-bd35-45ea-a7d6-82cfa1d8ebcea" BitOffsetWithinDS="22" DataFormatType="RESV" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a2c6a6f9e-1972-48ae-8a8a-aec3397da4fda" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="ae0fd0874-0497-457b-872c-93d0d4fd29a9a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L346_GIPC_Fault_Report_2_OMS_Status" Guid="a41fecf06-b136-4b19-8365-fcfb03da425ea">
+        <DP Name="LABEL" Guid="aee2fe536-f39b-41ec-bf8f-de0f13414a59a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="346" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a90bc8285-f7f9-4a9a-b98a-2260c8870f62a" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="A429_1_Input_Freshness_Fault" Guid="aca1378c0-80df-4682-88ce-b7aeb3d6ce85a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_1_Input_Validity_Fault" Guid="a08768a5d-e604-4a56-bf8b-d65b8d309431a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_1_Input_Range_Fault" Guid="a4f66451a-f85a-490f-9e83-0bd9037824dba" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_2_Input_Freshness_Fault" Guid="aff2a3550-40c8-4dc1-9c01-d65cce945c33a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_2_Input_Validity_Fault" Guid="a2b111b77-0f47-4c87-a0bb-323cd6d278d5a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_2_Input_Range_Fault" Guid="aeb306529-4502-4ddc-8868-7e298a9e8c42a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_3_Input_Freshness_Fault" Guid="a39379faf-b36d-40dd-b447-300c4b5018d2a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_3_Input_Validity_Fault" Guid="a6a43cf97-0bd2-446d-9164-9240cf6e3acba" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_3_Input_Range_Fault" Guid="ab90d6998-3182-4b34-86fd-aca8bbab6f84a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_4_Input_Freshness_Fault" Guid="a4d8d08f3-24ee-4b60-9ca5-5b53d14c8be6a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_4_Input_Validity_Fault" Guid="ab07fe832-b0e6-49f8-bfd9-c1ca18eb7bd9a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_4_Input_Range_Fault" Guid="a2c91e27a-5845-4f13-b68d-0cb402d0ea53a" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_5_Input_Freshness_Fault" Guid="aca53e010-c697-4a47-851f-788da67ce679a" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_5_Input_Validity_Fault" Guid="a81bd2426-6d74-418d-bf67-5ffc0185f884a" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_5_Input_Range_Fault" Guid="af0243aa7-6509-43f8-bec0-57309dff83d1a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_6_Input_Freshness_Fault" Guid="afc4dc575-b48c-4a5b-9bf4-a68334df1a3ba" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_6_Input_Validity_Fault" Guid="a396848c9-5bef-404d-984a-66162599cc2ea" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_6_Input_Range_Fault" Guid="a7d2343e7-4c31-492e-9c79-85cc6a468ba6a" BitOffsetWithinDS="27" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Reserved" Guid="a149763e8-ca85-4a92-b6c0-fcc08f2a7c75a" BitOffsetWithinDS="28" DataFormatType="RESV" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a30f521b3-500e-464a-9283-bedc9f5b7040a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a6d8855d4-e150-4a64-b3dc-728e1c9c9f8aa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L347_GIPC_Fault_Report_3_OMS_Status" Guid="abb718a1e-46ac-4513-8ac8-1ab57b019dffa">
+        <DP Name="LABEL" Guid="a5bc7dd13-6727-45ad-a737-949b1c8b61b8a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="347" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a4d69ab1c-914c-4f8c-b5bf-7d211a111848a" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="A429_7_Input_Freshness_Fault" Guid="adfd872be-c9ba-4ece-bf63-31d69df1d1b3a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_7_Input_Validity_Fault" Guid="a6d621c92-3fd8-4921-bd41-b738caf13ef3a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_7_Input_Range_Fault" Guid="a7895be00-9666-4418-90d9-526b1a624deca" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_8_Input_Freshness_Fault" Guid="a140bdbf3-dd2c-4f64-942f-e927a2f68796a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_8_Input_Validity_Fault" Guid="a49927598-80c7-4d94-9ec3-a8f5c05e4f0aa" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_8_Input_Range_Fault" Guid="a8a0589ed-230c-436b-a705-73a5ccc9e0f0a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_1_Output_Freshness_Fault" Guid="ab79b0d2a-d4aa-49fe-9e54-8c36b295c2f4a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_1_Output_Validity_Fault" Guid="a568e3b93-9f68-4306-a622-dc6579748b68a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_2_Output_Freshness_Fault" Guid="acefaab07-f36f-4090-81fa-57fbbd681c00a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_2_Output_Validity_Fault" Guid="ae9ca1bba-a691-4b14-8310-0d5b8da96dcea" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_3_Output_Freshness_Fault" Guid="a1fea860d-745b-4f24-a894-9bf64667f87ea" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_3_Output_Validity_Fault" Guid="a16e85823-8dbe-4fa8-887a-502a1f82f0d3a" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_4_Output_Freshness_Fault" Guid="a20590571-ae88-4c23-b824-fdd2dc4a8477a" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="A429_4_Output_Validity_Fault" Guid="aff6a1753-dca2-44de-9497-5fb21b9cba6da" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Reserved" Guid="ac1604776-9650-479b-bc3d-8079657ace8ba" BitOffsetWithinDS="24" DataFormatType="RESV" ParameterSize="5" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="aee485d71-1778-4488-98a1-2a1d859e6fcaa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a244a9b05-2c38-42a6-9765-6ddd0c36f20ba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L340_GIPC_Fault_Report_4_OMS_Status" Guid="ac4383499-a0b9-4d9a-81fa-adc43a403c0fa">
+        <DP Name="LABEL" Guid="a4f4f3ac5-5f32-496a-bbdf-9c2e6bf77601a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="340" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a033dc21c-957e-4d84-a0ef-2ebc01135d11a" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="ISIM_ETH_1_Input_Freshness_Fault" Guid="a46d0534f-2733-4357-b391-c610c73f6b8fa" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISIM_ETH_1_Input_Validity_Fault" Guid="a8003c91b-c3bd-4679-b540-1c9a55022b0ba" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISIM_ETH_1_Input_Range_Fault" Guid="a8c1afa3b-b1e2-4d32-b183-c104e089f7aea" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISIM_ETH_1_Output_Validity_Fault" Guid="af834cd70-c76c-4ba8-b2f0-32b58d7ab7dba" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISIM_ETH_1_Output_Range_Fault" Guid="a13a423ad-0343-4d15-9d00-89c760e8bc34a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="SRM_ETH_1_Input_Freshness_Fault" Guid="a9616e768-fb1c-448d-a8f4-8bc6902ef05aa" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="SRM_ETH_1_Input_Validity_Fault" Guid="a4a3ce97a-0a36-4b18-9d2b-682e86c69dbfa" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="SRM_ETH_1_Input_Range_Fault" Guid="aa0f14b29-2793-4e0f-821a-b756e5f45683a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="SRM_ETH_1_Output_Validity_Fault" Guid="a894918af-24ff-48be-b2ea-a12515bd0953a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="SRM_ETH_1_Output_Range_Fault" Guid="a13a40f6e-e57c-4a6a-bf11-fb2d75db34d9a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Network_Connection_and_Management_Function_Failure" Guid="a2a7a5769-04b7-4c4c-8ce1-36a2ef5f9c2ba" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Security_Function_Failure" Guid="a45b8153a-d260-4f52-9063-9594df7d9c70a" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="General_calculation_server_function" Guid="a74022fcb-fbf5-4b0a-8b42-50c352f7c0c0a" BitOffsetWithinDS="22" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Aircraft_Parameters_Service_Function_Failure" Guid="a776477b8-7dd7-4731-965e-ae03bc9e8a61a" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="GIPC_File_Import_Export_Function_Failure" Guid="a83831454-eaf9-439f-9fa6-738f3979ff94a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Dataloading_function_Failure" Guid="a19dbfb0e-e95f-44fd-856f-159bca0e574fa" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="User_identification_server_function_Failure" Guid="a6d0ee9f1-683b-49c3-a7e4-87d081258c59a" BitOffsetWithinDS="26" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Integration_Maintenance_Manage_Function_Failure" Guid="ad67fca17-b215-48ba-9b74-8f0b8711b647a" BitOffsetWithinDS="27" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Reserved" Guid="a4e464163-c0cf-48fb-be87-c6cde10bd1dfa" BitOffsetWithinDS="28" DataFormatType="RESV" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="afab8987b-2978-4951-8875-7e1abcafa111a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a5244913f-9200-499d-b862-2720fbb05aeda" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L351_GIPC_Fault_Report_5_OMS_Status" Guid="ac1f13594-4f7d-4f58-940c-f26266a46563a">
+        <DP Name="LABEL" Guid="a5c4ebc4d-64f8-4735-be29-f76ae365467fa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="351" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="af37fc956-3f5e-4ca9-9e2c-db658e53e045a" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="GIPC_cabinet_Hardware_Fault" Guid="aee3c774b-3dc1-4282-abe9-21e19e9caa48a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="PSM_Hardware_Fault" Guid="a8249e0ea-74bb-4edd-a175-2cde6abad8eaa" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ASIM_Hardware_Fault" Guid="a05d3c7e0-4b32-4016-a14c-32c3fd1c7433a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ASIM_Software_Fault" Guid="a44ee93cf-4ccc-41b1-ba15-fb80acdc8dd1a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISIM_Hardware_Fault" Guid="ac75bc53e-7b9b-4402-b6a6-659b38d880dba" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISIM_Software_Fault" Guid="add149899-3b8b-434c-8736-f8d349aa41ffa" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="SRM_Hardware_Fault" Guid="ab72a739f-32b1-4983-89dd-70572b735375a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="SRM_Software_Fault" Guid="a390039f2-9db8-4b17-b8e1-ad3c7933073ba" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="FSM1_Hardware_Fault" Guid="ab8575c0e-f916-47dc-98df-91ab50c65a84a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="FSM1_Software_Fault" Guid="af5826b76-4c19-4a9f-9448-36ee84923748a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="FSM2_Hardware_Fault" Guid="aabc4f003-a3c6-4ae1-bf2e-31741b800e72a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="FSM2_Software_Fault" Guid="acacb185a-8f08-4cb5-9075-732bff2e4cf2a" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Reserved" Guid="a20e33766-12ab-4afa-9077-db0bfce3afc3a" BitOffsetWithinDS="22" DataFormatType="RESV" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="aad81da5b-1eed-4f25-a7eb-4048b0c4c547a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a3f973276-96c7-4bb9-abe6-bd7346707215a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L352_CPPT_Fault_Report_OMS_Status" Guid="ae65bfa83-5ee2-4ffe-8d2c-49fa67bcd3c9a">
+        <DP Name="LABEL" Guid="a60458fda-45b5-48c3-b61e-8652f013d26fa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="352" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="aee4d915e-6ba0-4363-bd91-cfebe1e7b56ba" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="Internal_failure" Guid="a8d014c43-15bb-4cd9-9708-2c95369e8384a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=Fail " ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Accomplish" />
+        <DP Name="communication_failure" Guid="aba368d9a-6048-40ff-9b3a-acfadb3c5113a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=Busy" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Ready" />
+        <DP Name="temperature_over" Guid="a2b74e626-ea9d-45f9-9798-5dc6f6431b88a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=Paper Out" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=Paper In" />
+        <DP Name="SSM" Guid="a6b456e5a-48a9-4c08-958c-466646537e17a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a23b66aa8-f983-4fb3-8302-4ffaa351dbbca" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L353_AWCU_Fault_Report_OMS_Status" Guid="aaea3c640-fd84-40a5-8e11-cc810822763ea">
+        <DP Name="LABEL" Guid="ada2559bd-8717-4094-96ba-fb55b1a8bfcda" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="353" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="ae102730b-ada2-4189-bc1d-4b10162665eaa" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="RF_transceiver_Status" Guid="a02a2e3f9-4cb6-4b71-b056-2ddc25af1f0ea" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="AWCU_Hard_Status" Guid="aebb7ea80-ae52-48e0-8d66-329aeb832e11a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="AWCU_Software_Status" Guid="a268257b7-8e57-4dd0-a832-a352150bf559a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Reserved" Guid="af6005052-4c8c-497d-8e26-5905d7f78565a" BitOffsetWithinDS="13" DataFormatType="RESV" ParameterSize="16" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="a54da8f51-981b-45c5-b910-bb07ca2c10a2a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="ac09a22a8-0151-45c1-be1e-2b265a7a0889a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L354_ISDT_Fault_Report_OMS_Status" Guid="a1c3c6a69-e264-407a-b9a0-f17483e432dba">
+        <DP Name="LABEL" Guid="a5c66d23b-52c5-407e-befd-24aec44a1802a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="354" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a620c37d4-716d-4c7e-ba6f-dfcabe53a59aa" BitOffsetWithinDS="8" CodedSet="0=ISDT_L;1=Invalid;2=Invalid;3=ISDT_R" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="ISDT_CPU_status" Guid="a7388acdd-232c-4d99-bd39-6cf2cb054c03a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISDT_memory_status" Guid="a9137f6d3-3a02-44d2-84e4-45e1853131a8a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISDT_storage_status" Guid="a86cd0b64-997e-4e19-bfe0-cf5e73575e1aa" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISDT_Ethernet_interface_status" Guid="a2c9da101-2f1b-44e1-944f-bc4f8dc61650a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISDT_Power_status" Guid="a0ccb8bfc-d39f-4409-9e1f-62f7f068f225a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISDT_Tem_status" Guid="a7cb5f33b-6fc9-4e17-8042-0eaab5e2a1b8a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISDT_Display_Status" Guid="aa60345cb-6b99-4c11-a991-53e7d7045fb9a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="ISDT_EFB_Application_Status" Guid="a24d0f344-7081-43e3-8f19-f6665ee1b5aea" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Reserved" Guid="a4b9aa77e-8c27-43ec-b210-f6a18f519751a" BitOffsetWithinDS="18" DataFormatType="RESV" ParameterSize="11" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="adac4cdb3-87c5-42b0-be40-9d09d3be0e5ea" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a8e762650-c7ab-4864-a693-0d62421e9996a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L355_VSU_Fault_Report_OMS_Status" Guid="a38486e43-42d4-48af-8ae7-974158c7da80a">
+        <DP Name="LABEL" Guid="a83b5eb34-4b71-4738-8874-49b344eadbb2a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="355" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SDI" Guid="a101da3a6-1454-44f0-a75c-d39f4ce618c3a" BitOffsetWithinDS="8" CodedSet="0=VSU1;1=Invalid;2=Invalid;3=VSU2" DataFormatType="A429SDI" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="VSU_status" Guid="a0fd8f2da-60e9-41b5-b91b-452bf35439e5a" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_interface_status" Guid="acbff36e4-ff22-47ae-bdcd-8b471c2769d7a" BitOffsetWithinDS="11" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera1_status" Guid="acec3e93e-a606-4ec8-b158-911106afc4e2a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera2_status" Guid="af266d146-fe7b-4a88-b8e6-529f177c9235a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera3_status" Guid="ab9359572-bb8f-469a-985d-5109c8090be9a" BitOffsetWithinDS="14" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera4_status" Guid="a92445710-b011-4854-8aef-2425613eb593a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera5_status" Guid="a5bfd5131-4073-4644-9072-f5034a061339a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera6_status" Guid="a8a5f0605-7bb6-4d76-9f5f-9a09f7c50685a" BitOffsetWithinDS="17" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera7_status" Guid="aa9820925-2d48-4dd2-ab52-36491b53bd23a" BitOffsetWithinDS="18" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera8_status" Guid="af69a8515-31e9-4b1b-8f52-12413f8d8c23a" BitOffsetWithinDS="19" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera9_status" Guid="a0e42294b-f87a-495b-8013-682092b7b4b2a" BitOffsetWithinDS="20" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="VSU_Camera10_status" Guid="a3da33d7c-e6e7-4a27-bde7-2f685f933cd5a" BitOffsetWithinDS="21" DataFormatType="DIS" OneState="1=Fault" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" ZeroState="0=No Fault" />
+        <DP Name="Reserved" Guid="a52dd50b7-b7f5-4f2e-8e08-4f18280bdcfba" BitOffsetWithinDS="22" DataFormatType="RESV" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="SSM" Guid="ad54c395e-e2f5-498b-a83e-06a2c4e8a499a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="aa8edc1bf-4803-4cbe-a2e2-181de131a508a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="po429_IS_OMS_Resp" Guid="a80dc025b-c0ee-4c9a-b003-2f0321f98831a" ActivityTimeout="1500" Direction="Source" RefreshPeriod="500">
+    <A429Channel Name="OMS_Response_Channel" Guid="a50b71adc-a5a6-4e4a-8f94-7c1f29801aeea" A429ProtocolType="Block-Oriented" TransmissionIntervalMinimum="1000">
+      <A429Word Name="L356_IS_Equipment_Power_Cycle_OMS_Response" Guid="a2f1111bc-9eec-433c-ac5f-be37cbd86bd1a">
+        <DP Name="LABEL" Guid="accd2e0c0-013f-4a6c-956d-a1897ee06840a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="356" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="DATA" Guid="ab638bad8-8a69-48ab-a7c8-4ec5e5b4e665a" BitOffsetWithinDS="8" DataFormatType="BNR" LsbRes="1" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="CODE" Guid="ada1b6492-cf78-4573-8bcb-d5766e6b766ba" BitOffsetWithinDS="24" DataFormatType="ISO-5" ParameterSize="7" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a26ffa54f-4249-490d-83f9-56dbd4f821ffa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+      <A429Word Name="L361_IS_IBIT_Response" Guid="a383f3424-135b-4866-a0b1-956f4bd29f5aa">
+        <DP Name="LABEL" Guid="a734ccb23-e538-4a50-81dd-9e458a6947aca" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="361" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="DATA" Guid="a52ec4e91-d8b5-4417-9b29-3ef8f38f3acea" BitOffsetWithinDS="8" DataFormatType="BNR" LsbRes="1" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="a32420255-b4c1-4b8c-905a-4d41b0d63beba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="po429_IS_OMS_Cnfg" Guid="abf7debb7-d13e-41b9-b770-7ed41fc91959a" ActivityTimeout="1500" Direction="Source" RefreshPeriod="500">
+    <A429Channel Name="OMS_Config_Channel" Guid="acd1bd646-1aba-4844-a26f-93aeb4f03c32a" A429ProtocolType="Block-Oriented" TransmissionIntervalMinimum="1000">
+      <A429Word Name="L357_IS_OMS_Config" Guid="ac287cd40-d993-4f82-8ab7-3711b5f93f53a">
+        <DP Name="LABEL" Guid="a7fee9681-11d4-42c4-bb54-a6afe4e16ecaa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="357" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="DATA" Guid="a472e0150-1eb7-4f8c-a52f-037f6fc648f0a" BitOffsetWithinDS="8" DataFormatType="BNR" LsbRes="1" ParameterSize="8" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+        <DP Name="PARITY" Guid="ab8d4b5d3-c038-45c2-8ac7-8eb9160cb625a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="200" TransmissionIntervalMinimum="1000" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="po429_Printer_Status" Guid="a410f0b21-93de-4f58-83a6-eb2fefd31fb0a" ActivityTimeout="1500" Direction="Source" RefreshPeriod="500">
+    <A429Channel Name="po429_Printer_Status_Msg" Guid="aeb8a3bd5-0f5e-44be-873e-d67a48b688a3a" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="500">
+      <A429Word Name="L377_Printer_Identifier" Guid="a9c61f67a-a3da-4e59-9db3-8a3c51974829a">
+        <DP Name="LABEL" Guid="a540b1960-5ea9-49ff-99a7-5ff1e04d62aea" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="377" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="SDI" Guid="a3a2d9041-3d9b-4eaf-9bf5-a787cb5321d6a" BitOffsetWithinDS="8" CodedSet="0=Valid;1=Invalid;2=Invalid;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="PRINTER_ID" Guid="a513bf986-81cb-4f81-8060-342094d5a931a" BitOffsetWithinDS="10" DataFormatType="CHAR" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="Zero" Guid="aef2dc841-969d-4941-b284-7504abc8f77ca" BitOffsetWithinDS="18" DataFormatType="UBNR" ParameterSize="11" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="SSM" Guid="aae2c4824-6172-4307-bf75-b8ac9091b96fa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="PARITY" Guid="a4e1ca601-9531-41b1-a540-c022a670b989a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+      </A429Word>
+      <A429Word Name="L350_Printer_Status" Guid="a948a4cf1-4550-4e75-80b9-aee0ec3beeffa">
+        <DP Name="LABEL" Guid="a14cc2031-6203-486f-8f2b-4edb6b9b3e55a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="350" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="SDI" Guid="ae2e9ead0-86cb-46d8-a534-1b7d0de8fd4ba" BitOffsetWithinDS="8" CodedSet="1=Open;2=Closed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="STATUS_CODE" Guid="a700eefef-1332-4c79-8153-4da226ed8736a" BitOffsetWithinDS="10" DataFormatType="UBNR" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="Printer_Failure" Guid="ac88d4de2-27ad-45f3-8617-138c77503c75a" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="0=False;1=True " ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Reserved" Guid="a9dae222b-9c56-4645-8e9f-f4aac51f7c4ea" BitOffsetWithinDS="14" DataFormatType="RESV" OneState="0" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="A429_Input_Bus_1" Guid="a25c7e055-3228-4c44-add7-c1c500a4ec13a" BitOffsetWithinDS="15" DataFormatType="DIS" OneState="1=Fail " ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="A429_Input_Bus_2" Guid="a67f6a740-d785-4726-9966-4d66c7a083d8a" BitOffsetWithinDS="16" DataFormatType="DIS" OneState="1=Fail " ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare1" Guid="a1d6a6761-4780-4af0-bbaa-e85eb449c71ca" BitOffsetWithinDS="17" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare2" Guid="a74ffa53c-ab3e-485f-b0ad-cbaec7f441bba" BitOffsetWithinDS="18" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare3" Guid="a520602b7-27e5-4c80-8979-1c56b9bc6637a" BitOffsetWithinDS="19" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare4" Guid="a20119ac4-0704-4f63-b6fd-ddb20df20e77a" BitOffsetWithinDS="20" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare5" Guid="a956da0e4-c552-4f9b-a6f6-8810f3f4d14ea" BitOffsetWithinDS="21" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare6" Guid="a11304de2-2b23-4b7a-856a-5ab3866fc8cea" BitOffsetWithinDS="22" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Ethernet_Input_Bus_1" Guid="a28508c44-48bf-4865-8587-b95cbe200e4da" BitOffsetWithinDS="23" DataFormatType="DIS" OneState="1=Inactive;0=Active" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare7" Guid="a785f2453-a64c-467b-ade1-837711735d46a" BitOffsetWithinDS="24" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare8" Guid="a92f19404-38ec-4907-8cef-68e1d5439f52a" BitOffsetWithinDS="25" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Spare9" Guid="a808a060e-f6c9-4ef7-9819-7640116ba1e1a" BitOffsetWithinDS="26" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="BITE_Inhibit" Guid="a53ad7401-ecf1-4fff-89b5-8d04df8d3465a" BitOffsetWithinDS="27" DataFormatType="DIS" OneState="1 " ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="Cmd_Wd_ACK" Guid="ab93070f5-017e-451b-b7f8-af2cda3ad3cfa" BitOffsetWithinDS="28" DataFormatType="DIS" OneState="1" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" ZeroState="0=Accomplish" />
+        <DP Name="SSM" Guid="ae42b187c-348c-4c79-8b5c-d84c045909a4a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="PARITY" Guid="afa905ce0-8592-4db2-a01f-9f53a3aa57dfa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="po429_Print_BLK" Guid="afeaef96d-96ee-4672-9827-22daad3bf534a" ActivityTimeout="1500" Direction="Source" RefreshPeriod="500">
+    <A429Channel Name="po429_Print_BLK_Msg" Guid="a5dbc6784-b174-4e80-a262-0b20477b479fa" A429ProtocolType="Block-Oriented" TransmissionIntervalMinimum="500">
+      <A429Word Name="L300_GIPC_to_FMS_CORE_1" Guid="a3b0d8e73-9b56-4f36-bade-d2b03b2a6ae3a">
+        <DP Name="LABEL" Guid="a9795a05f-4e85-45db-814b-50c7209fbf6ea" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="300" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="DATA" Guid="ae180a6b9-b0f3-4784-b34e-46845f833225a" BitOffsetWithinDS="8" DataFormatType="BLK" ParameterSize="23" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="PARITY" Guid="a560b5eae-a73e-4d81-ad38-6218dd62ebfea" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+      </A429Word>
+      <A429Word Name="L301_GIPC_to_FMS_CORE_2" Guid="a64c73f84-2936-4316-9be2-dda1c1e818d7a">
+        <DP Name="LABEL" Guid="aac11a0a0-4fe1-495d-829f-15030a2ac618a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="301" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="DATA" Guid="ac3824307-4063-4ef0-a0e3-d30c1e7a48efa" BitOffsetWithinDS="8" DataFormatType="BLK" ParameterSize="23" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="PARITY" Guid="a9fe3114b-d526-4609-82c9-0d664b73012fa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+      </A429Word>
+      <A429Word Name="L303_GIPC_to_OMS" Guid="a40f18c68-a632-4d7a-bc88-1655866be251a">
+        <DP Name="LABEL" Guid="a1346fb50-ab0f-4924-910e-722eae3a1ffba" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="303" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="DATA" Guid="ac0ed3e85-7fb9-4600-9bb1-0dd5e2b576c0a" BitOffsetWithinDS="8" DataFormatType="BLK" ParameterSize="23" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="PARITY" Guid="aceacef91-ed72-4107-b8b3-f2c7ba46ad04a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+  <A429Port Name="po429_IS_ACARS" Guid="a4272988c-5461-4bd3-ae19-9b326fed716fa" ActivityTimeout="1500" Direction="Source" RefreshPeriod="500">
+    <A429Channel Name="po429_IS_ACARS_Msg" Guid="ad994df44-88f9-4a28-a460-2f865790a2eca" A429ProtocolType="Standard Compliant" TransmissionIntervalMinimum="500">
+      <A429Word Name="L304_IS_ACARS" Guid="afb92cd5c-4c1a-4f59-aa17-80127af57ef0a">
+        <DP Name="LABEL" Guid="a2d221426-3744-45cf-8932-1f14e9be2ebba" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="304" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="SDI" Guid="af40beeda-b71f-4dc8-b635-c05cb9387179a" BitOffsetWithinDS="8" CodedSet="0=PHM;1=Invalid;2=Invalid;3=Weather_Request" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="DATA" Guid="ad1d887c9-01ce-4988-9361-b3f3c79ec432a" BitOffsetWithinDS="10" DataFormatType="CHAR" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="Reserved" Guid="a20193c3d-1296-4151-b19d-13be49ac870fa" BitOffsetWithinDS="18" DataFormatType="RESV" ParameterSize="11" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="SSM" Guid="a42151d69-14cb-4248-8dd9-97bce3d55dffa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="PARITY" Guid="a1b28ede4-196d-4b70-9cc0-4a3d57385348a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+      </A429Word>
+      <A429Word Name="L172_IS_ID" Guid="a0171b186-d62e-47ed-b4b7-f47f50ada135a">
+        <DP Name="LABEL" Guid="a57010a83-573d-485c-b13b-866e90736b58a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="172" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="SDI" Guid="a329e0613-0f2f-4f56-8371-3a8a63f15979a" BitOffsetWithinDS="8" CodedSet="0=PHM;1=Invalid;2=Invalid;3=Weather_Request" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="IS_ID" Guid="aba40af45-b5e2-451b-abbe-1dae477b7d63a" BitOffsetWithinDS="10" DataFormatType="CHAR" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="Reserved" Guid="ad1631dd9-b648-4dcd-b32d-4a852d9f81e9a" BitOffsetWithinDS="18" DataFormatType="RESV" ParameterSize="11" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="SSM" Guid="ab360eb8c-beae-4517-bd98-59ff0dfdf8d0a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+        <DP Name="PARITY" Guid="a32449386-aebf-4a2a-8d7c-e234889ecba8a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="500" />
+      </A429Word>
+    </A429Channel>
+  </A429Port>
+</HostedFunctionClass>

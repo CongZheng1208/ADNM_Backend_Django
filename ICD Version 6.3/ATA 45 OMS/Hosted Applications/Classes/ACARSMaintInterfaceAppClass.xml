@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponentClass Name="ACARSMaintInterfaceAppClass" Guid="a53182B88-573C-408e-8BCD-C7DAD077A522a" XsdVersion="8.8" ATA="45xxxx" ComputeTime="5" Criticality="D" MemoryBssSize="622592" MemoryDataSize="32768" MemoryPersistentBssSize="4096" MemoryPersistentDataSize="4096" MemoryRoDataSize="319488" MemoryTextSize="409600" PartitionId="84" PartitionType="APP_PARTITION" Period="50" RequiredMemorySize="8388608" SchedulePriority="0" TotalTime="5">
+  <A653QueuingPort Name="A653_OUT_DL_OUTPUT_APERIODIC" Guid="a82da6c93-604f-42f5-9773-e863303a6ad4a" Direction="Source" MessageSize="324" Networks="Both" QueueLength="3" RefreshPeriod="50">
+    <A664Message Name="ARINC429_MSG_BOP_DATALINK_APERIODIC" Guid="a9d2c19f0-d9df-4d5b-bea7-dc6f98edff40a" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="324" MsgDataProtocolType="A429 Block" TransmissionIntervalMinimum="50">
+      <DS Name="FSS1_BOP" Guid="aae24c636-27de-417f-b4ae-e5d4066767d2a" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1_BOP" Guid="a5ce7906d-0576-4c17-b74b-de3e85f0e163a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+      </DS>
+      <DS Name="DS1_BOP" Guid="ab20b4686-8a22-49db-bacc-5bc8dea0a5a9a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="316" DsDataProtocolType="Parametric data">
+        <DP Name="PAD" Guid="adc0ec8a4-902f-4dd8-a8b5-b02e4004dabca" BitOffsetWithinDS="0" DataFormatType="PAD" ParameterSize="16" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+        <DP Name="LENGTH" Guid="afa49b436-86ea-4d13-8ee7-9bbdd68d1c72a" BitOffsetWithinDS="16" DataFormatType="UINT" ParameterSize="16" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+        <A429Word Name="L304_ACARS_Data" Guid="ac52285b7-1119-4252-abc5-52e8c700b35da" BitOffsetWithinDS="32">
+          <DP Name="LABEL" Guid="a08c58947-e6cc-4628-87e0-3d282cbc6b80a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="304" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+          <DP Name="Data" Guid="a61bc3a69-a08b-4751-ac9c-50bec04e0e85a" BitOffsetWithinDS="8" DataFormatType="OPAQUE" ParameterSize="23" PublishedLatency="0" TransmissionIntervalMinimum="50" Units="NOT APPLICABLE" />
+          <DP Name="PARITY" Guid="adee1c10d-d373-4be0-b224-8e7626d63cf7a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+        </A429Word>
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_DL_REQUEST_RIU_1" Guid="a177ab25d-0c07-4c3a-8c60-ce87b3b3e5b8a" Direction="Destination" MessageSize="496" Networks="Both" QueueLength="4" SamplePeriod="50">
+    <RP Name="DL_REQUEST_RIU_1" Guid="a13ca0a6d-3d3b-41e8-87dd-dd9e63eb944fa" DataFormatType="BLK" ParameterSize="3648" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_AMIF_Status_AHMU" Guid="adda6522f-7f76-4bc8-90f4-a2b2c32c75e9a" Direction="Source" MessageSize="4090" Networks="Both" QueueLength="2" RefreshPeriod="500">
+    <A664Message Name="AMIF_Status_to_AHMU" Guid="ac41aa221-8160-49f1-89a7-8bba3c980942a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="4090" MsgDataProtocolType="Other" TransmissionIntervalMinimum="500">
+      <DS Name="DS_1" Guid="a8a1f2e55-b233-42ec-a9df-e1cb60240b61a" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="4090" DsDataProtocolType="Parametric data">
+        <DP Name="AMIF_Status_message" Guid="a007216c7-2f07-40e8-9753-4bfd8c18849ea" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="32720" PublishedLatency="0" TransmissionIntervalMinimum="500" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_AHMU_Status_AMIF" Guid="afa508533-e4a9-418c-9478-1547b59513dda" Direction="Destination" MessageSize="4122" Networks="Both" QueueLength="2" SamplePeriod="500">
+    <RP Name="AHMU_Status_To_AMIF" Guid="a2fe0f736-2e38-4e58-ae0c-a846b816b544a" BitOffsetWithinMsg="0" DataFormatType="OPAQUE" ParameterSize="32720" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_OMS_TFTP_SESSION_AMIF" Guid="a46778125-1721-4b02-b735-e9033b75f1dea" Direction="Destination" MessageSize="8212" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="TFTP_Server_Session_IN_AMIF" Guid="a27c78a47-b0f3-4dde-9b62-37dabd668c66a" DataFormatType="BLK" ParameterSize="65440" SysLatencyWCLimit="0" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_TFTP_SESSION_OMS_AMIF" Guid="a48ece837-4145-4bd0-992c-19831e49af6ca" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="1" RefreshPeriod="50">
+    <A664Message Name="MSG_TFTP_Client_Session_Out_AMIF" Guid="aeaa226b8-93e1-4108-9c81-f1dc01cdeb03a" EdeEnable="False" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="FTS Unicast" TransmissionIntervalMinimum="50">
+      <DS Name="DS_TFTP_Client" Guid="a19bcc602-785c-43f9-b027-b93bbc3be96ea" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="TFTP_Client_Session_OUT_AMIF" Guid="a3ca1f2a1-3cfd-4dfd-a4eb-90af8d7b9ef9a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_OUT_DL_CMU" Guid="aac24d351-4901-45f7-8f68-2eaf68b78cdaa" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="1000">
+    <A664Message Name="A653_OUT_DL_CMU_MSG" Guid="ac7a1721b-4869-4863-8f8b-c74652f9e245a" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="12" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="1000">
+      <DS Name="FSS1" Guid="a24ed4272-46e8-4ad2-a23f-baf3d9a5002ea" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="aaa334855-9ca8-4ade-9fea-939253a81e7ba" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+      </DS>
+      <DS Name="DS1" Guid="a9d459e4f-bfaa-4254-964c-40009a126ee7a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <A429Word Name="L172_Subsystem_ID_OMS" Guid="adb42ef26-7e8d-47fa-89b1-a9e153102c57a" BitOffsetWithinDS="0">
+          <DP Name="LABEL" Guid="a609ea5b5-3c1d-4215-a895-f5ec32a42307a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="172" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="Peripheral_Subsys_ID_OMS" Guid="af339b671-4883-441b-9e98-659405956dfba" BitOffsetWithinDS="8" CodedSet="195=OMS" DataFormatType="COD" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="SPARE" Guid="a5110adbd-a6e7-4764-8574-b16509ad1a92a" BitOffsetWithinDS="16" DataFormatType="SPAR" ParameterSize="13" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="SSM" Guid="a360fef9f-72e6-4db5-a990-73191a8dbf51a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="PARITY" Guid="afdb467bc-1f19-427a-a1a7-6e29ad73b974a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+        </A429Word>
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+</A653ApplicationComponentClass>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_C919_IOS018_RDIU_04_DATA_LOAD_REPORTING_SERVICE" Guid="abeb42bcc-9ba7-4df4-970c-c8eb82a2867ba" XsdVersion="8.8" DiagramFile="C:\Program Files\GE Aviation\Embedded Function Editor Toolset\ApplicationResource\Layout Files\a79c01e83-672e-466c-8fdc-21543533fc9da.efl" DiagramMD5="NUIwRjNCRDlCNDc0QzlFMEU3QThFODhFRTVEOTJDMTc=" Hardware="RDIU_04" UpdatePeriod="320">
+  <DesignConstant Name="DIS1_ONE_NO" Guid="a83c52ce7-9496-4383-b7f0-91cd8d74e88ba" DataFormatType="DIS" ParameterSize="1" />
+  <DataInPort Name="RDIU_Maint_Switch_Dataload_Enable" Guid="a1e3e6447-e567-468c-8a3d-e462d2dcdf5ba" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="EF_C919_IOS028_RDIU_04_MAINTENANCE_SWITCH_SERVICE.RDIU_Maint_Switch_Dataload_Enable" SrcGuid="a84e2a1f8-150d-49c4-934e-54e5a87cdc8da" />
+  </DataInPort>
+  <DataInPort Name="UNRESTRICTED_STATE" Guid="ab5d052ec-38ee-4b50-9bf7-f926cc25f38ea" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="EF_C919_IOS003_RDIU_04_RESTRICTED_STATE_MANAGEMENT_SERVICE.RDIU_UNRESTRICTED_STATE" SrcGuid="a8112fd1c-57bd-49bb-9608-df0a15f22138a" />
+  </DataInPort>
+  <DataInPort Name="OUTPUTS_ENABLE" Guid="a89cdf4f3-8ce1-4af2-bb2b-76a57c5b621aa" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="RDIU_04_APP.OUTPUTS_ENABLE" SrcGuid="a9f7be8b8-0167-4943-b971-dbda593ac9a8a" />
+  </DataInPort>
+  <DataOutPort Name="DATA_LOAD_ENABLE" Guid="abfbd317d-91ec-4b4d-8e65-c1682aefbdfea" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_C919_IOS018_RDIU_04_DATA_LOAD_REPORTING_SERVICE.ENSURE_OUTPUT_HAS_NO_VALIDITY.Output" SrcGuid="a3dcd26d7-f951-4b33-9303-4443b3b52c82a" />
+  </DataOutPort>
+  <TransFcn Name="ENSURE_OUTPUT_HAS_NO_VALIDITY" Guid="a0455653a-d8ae-46b6-b7cf-ac3c21db0134a" RIUTemplate="41043" SequenceNumber="2" TemplateInstance="41043_T01" UDC="False Method=2;True Method=1;">
+    <DataInPort Name="Data" Guid="aa8976647-b96b-459f-8fd2-eb7026724979a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS018_RDIU_04_DATA_LOAD_REPORTING_SERVICE.COMPUTE_DATA_LOAD_ENABLE.Output" SrcGuid="a1822ed65-8aef-4182-a538-ca8c54040d51a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="ae1fb4969-127e-48ac-b86c-0504a2dbcde2a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS018_RDIU_04_DATA_LOAD_REPORTING_SERVICE.DIS1_ONE_NO" SrcGuid="a83c52ce7-9496-4383-b7f0-91cd8d74e88ba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a3dcd26d7-f951-4b33-9303-4443b3b52c82a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="COMPUTE_DATA_LOAD_ENABLE" Guid="ac547fdca-a3ac-4c8a-acc4-f8ab5ad3cc68a" RIUTemplate="41000" SequenceNumber="1" TemplateInstance="41000_T01" UDC="Logic criteria=0xAF00h;Acknowledge time=0;Hold time=0;">
+    <DataInPort Name="Input_1" Guid="a79016221-39f3-4943-9e88-80bc3847f745a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS018_RDIU_04_DATA_LOAD_REPORTING_SERVICE.UNRESTRICTED_STATE" SrcGuid="ab5d052ec-38ee-4b50-9bf7-f926cc25f38ea" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="ac1ea8d00-424c-4d0d-b23c-3bd48c717654a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS018_RDIU_04_DATA_LOAD_REPORTING_SERVICE.DIS1_ONE_NO" SrcGuid="a83c52ce7-9496-4383-b7f0-91cd8d74e88ba" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a3ad3249a-b1fd-45ba-b744-9abb50f71b95a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS018_RDIU_04_DATA_LOAD_REPORTING_SERVICE.OUTPUTS_ENABLE" SrcGuid="a89cdf4f3-8ce1-4af2-bb2b-76a57c5b621aa" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a42c50c54-57f6-4dd6-8274-2ecc0ebf12aaa" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_C919_IOS018_RDIU_04_DATA_LOAD_REPORTING_SERVICE.RDIU_Maint_Switch_Dataload_Enable" SrcGuid="a1e3e6447-e567-468c-8a3d-e462d2dcdf5ba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a1822ed65-8aef-4182-a538-ca8c54040d51a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+</EmbFcn>

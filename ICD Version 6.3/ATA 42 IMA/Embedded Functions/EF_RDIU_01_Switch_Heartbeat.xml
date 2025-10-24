@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_RDIU_01_Switch_Heartbeat" Guid="a11e1e8b8-26c5-4114-9fd0-eaf6f4b31d3da" XsdVersion="8.8" Hardware="RDIU_01" UpdatePeriod="1280">
+  <DataInPort Name="Switch_Heartbeat_10M_A" Guid="a3230eaf7-ee25-4f13-8e2f-10be89d944c6a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="ACS_LA_APP.Switch_Heartbeat_10M.Switch_Heartbeat_Dataset.DS1_Heartbeat_Data" SrcGuid="a2741980a-9e51-4003-835f-3a4a95e5a563a" />
+  </DataInPort>
+  <DataInPort Name="Switch_Heartbeat_10M_B" Guid="a5b95f5cc-0fd7-4637-bd18-bf37b2f350c0a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="ARS_1B_APP.Switch_Heartbeat_10M.Switch_Heartbeat_Dataset.DS1_Heartbeat_Data" SrcGuid="a29155788-a2ef-4795-9640-a042c90be3a3a" />
+  </DataInPort>
+  <DataOutPort Name="Switch_Heartbeat_Output" Guid="a704956bd-5195-4661-815c-81c4d0ec0dfda" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_RDIU_01_Switch_Heartbeat.Transition_41063.Output" SrcGuid="a217d23d6-d3fa-4425-9525-5093b962dc21a" />
+  </DataOutPort>
+  <TransFcn Name="Transition_41063" Guid="a39701376-1dd8-4a5a-a4d3-3e8fbf4f6652a" RIUTemplate="41063" SequenceNumber="1" TemplateInstance="41063_T01" UDC="Hold Time=0;Acknowledge Time=0;">
+    <DataInPort Name="Input_1" Guid="aa1ec7389-33fc-436e-83aa-1277a89a33e2a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_RDIU_01_Switch_Heartbeat.Switch_Heartbeat_10M_A" SrcGuid="a3230eaf7-ee25-4f13-8e2f-10be89d944c6a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a70555010-692b-4c56-94dd-03fd4ceeae36a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="b">
+      <Trans_Ref SrcName="EF_RDIU_01_Switch_Heartbeat.Switch_Heartbeat_10M_B" SrcGuid="a5b95f5cc-0fd7-4637-bd18-bf37b2f350c0a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a217d23d6-d3fa-4425-9525-5093b962dc21a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+</EmbFcn>

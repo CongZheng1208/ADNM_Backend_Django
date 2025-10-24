@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponentClass Name="APP_ATS_CLASS" Guid="ad99dbd61-192b-42c5-a756-f17f5059b695a" XsdVersion="8.8" ATA="23XXXX" ComputeTime="8" Criticality="C" MemoryBssSize="24576" MemoryDataSize="12288" MemoryPersistentBssSize="524288" MemoryPersistentDataSize="524288" MemoryRoDataSize="143360" MemoryTextSize="1769472" PartitionId="95" PartitionType="APP_PARTITION" Period="50" RequiredMemorySize="25165824" SchedulePriority="0">
+  <A653SamplingPort Name="A653SAMP_O_ATS_STATUS" Guid="a0b573440-e0fe-4499-acd5-382df6f10360a" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="1000">
+    <A664Message Name="ATS_STATUS_LABEL_270" Guid="acfd12c45-d085-45f8-ab41-a4257dec7463a" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="12" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="1000">
+      <DS Name="FSS1_L270" Guid="ad8614aff-9df9-478c-bbf0-f0465aa90ab0a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1_L270" Guid="ae7e307d0-dd9b-45f2-8ed1-f888f4985092a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+      </DS>
+      <DS Name="DS1_L270" Guid="a306c6f16-64f3-44a2-9cf1-845a5c5bd6bea" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <A429Word Name="L270_STATUS_WORD" Guid="a25101569-5e6b-47be-a291-5553b4ac17f8a" BitOffsetWithinDS="0">
+          <DP Name="LABEL" Guid="a80742807-85cd-499e-bba9-25dd8564d738a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="270" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="SDI" Guid="a4a1a8e83-5be9-4eac-8821-45b42f8faf6ba" BitOffsetWithinDS="8" CodedSet="0=Single;1=NotUsed;2=NotUsed;3=NotUsed" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="MED_LEVEL_MSG" Guid="aa11e7beb-93f3-4af9-a0bf-be07d88f52f9a" BitOffsetWithinDS="10" DataFormatType="DIS" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="LOW_LEVEL_MSG" Guid="a983228a4-6aa8-49b7-a59e-4d17be4d0a10a" BitOffsetWithinDS="11" DataFormatType="DIS" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="MED_LEVEL_EVENT" Guid="a3e2d93aa-09d5-4e9d-a46e-0fb3b5731377a" BitOffsetWithinDS="12" DataFormatType="DIS" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="LOW_LEVEL_EVENT" Guid="a2890b83f-4d07-4e1d-a208-45a5c206acaaa" BitOffsetWithinDS="13" DataFormatType="DIS" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="ACTIVE_STANDBY" Guid="a667dac9c-03e4-4be4-8476-79afdfd7b958a" BitOffsetWithinDS="14" DataFormatType="DIS" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="APP_FAIL" Guid="a61ff5ec0-ff65-4a25-a8a0-a6c68a63e3f8a" BitOffsetWithinDS="15" DataFormatType="DIS" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="RESERVED" Guid="a6e6de38d-18f2-478e-8a8c-ec917160095ca" BitOffsetWithinDS="16" DataFormatType="RESV" ParameterSize="13" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="SSM" Guid="a0c52a78a-11d7-4464-9b80-34cd3a72bcfda" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+          <DP Name="PARITY" Guid="a3ffc6eae-bbdc-4f19-b7d4-938340f65f92a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="0" TransmissionIntervalMinimum="1000" />
+        </A429Word>
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653QUE_O_ATS_CMF_FILE_BOP" Guid="a17c3f321-2255-4e5b-8fb7-cda09118d53aa" Direction="Source" MessageSize="520" Networks="Both" QueueLength="2" RefreshPeriod="400">
+    <A664Message Name="ATS_CMF_FILE_BOP" Guid="ad211f21b-f9d3-4a4c-901b-228a8f458cdfa" EdeEnable="True" MessageOverhead="32" MessagePad="16" MessageSize="520" MsgDataProtocolType="A429 Block" TransmissionIntervalMinimum="400">
+      <DS Name="FSS1" Guid="a4d21eeed-d135-474d-b9ec-44e4911771efa" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a92b305e6-6f09-4e46-80ab-d21005d7bec9a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="0" TransmissionIntervalMinimum="400" />
+      </DS>
+      <DS Name="DS1" Guid="a53d0e21c-671f-4018-9075-4fb9e94e3f74a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="512" DsDataProtocolType="Parametric data">
+        <DP Name="PAD" Guid="a2ca0df55-94cd-4e18-8fde-2e9aa61c6863a" BitOffsetWithinDS="0" DataFormatType="PAD" ParameterSize="16" PublishedLatency="0" TransmissionIntervalMinimum="400" />
+        <DP Name="LENGTH" Guid="a561af161-82b4-4b9f-9316-0bb7a4ce4f31a" BitOffsetWithinDS="16" DataFormatType="UINT" ParameterSize="16" PublishedLatency="0" TransmissionIntervalMinimum="400" />
+        <DP Name="BLOCK" Guid="a38b84d56-370a-405d-9957-2eba7eebc02ba" BitOffsetWithinDS="32" DataFormatType="BLK" ParameterSize="4064" PublishedLatency="0" TransmissionIntervalMinimum="400" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653QUE_O_ATS_DU2" Guid="a62b3a414-241e-4adc-914a-f223790ab79ba" Direction="Source" MessageSize="2048" Networks="Both" QueueLength="2" RefreshPeriod="50">
+    <A664Message Name="ATS_A661_BLOCK_DU2" Guid="a7f64795b-f45c-4fdb-80f0-6ea0a03edf8da" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="2048" MsgDataProtocolType="ARINC 661-1 Unicast" TransmissionIntervalMinimum="50">
+      <DS Name="DS1" Guid="a266c6d95-8361-40f9-9479-5b98da06bfc9a" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="2048" DsDataProtocolType="Parametric data">
+        <DP Name="DU2_BLK" Guid="afd888c30-5a04-4190-b029-5f67b7ab24f6a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="16384" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653QUE_O_ATS_DU3" Guid="a6f412a35-d7a3-4fa4-8d34-c31ff3496657a" Direction="Source" MessageSize="2048" Networks="Both" QueueLength="2" RefreshPeriod="50">
+    <A664Message Name="ATS_A661_BLOCK_DU3" Guid="a449f085a-0a72-41af-af3f-a5fb272dd809a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="2048" MsgDataProtocolType="ARINC 661-1 Unicast" TransmissionIntervalMinimum="50">
+      <DS Name="DS1" Guid="a7bd2a1c0-a953-4ee8-9a96-931709861809a" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="2048" DsDataProtocolType="Parametric data">
+        <DP Name="DU3_BLK" Guid="ab40f9f98-aa64-40a0-88c6-52cec54243c6a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="16384" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653QUE_O_ATS_DU5" Guid="a2c289db0-dafe-4084-899f-2a31adc66343a" Direction="Source" MessageSize="2048" Networks="Both" QueueLength="2" RefreshPeriod="50">
+    <A664Message Name="ATS_A661_BLOCK_DU5" Guid="ae16190ae-9228-45d6-83bf-80b8f6d15b62a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="2048" MsgDataProtocolType="ARINC 661-1 Unicast" TransmissionIntervalMinimum="50">
+      <DS Name="DS1" Guid="a2fd2702e-9030-4408-b64d-a98dcc303b0ba" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="2048" DsDataProtocolType="Parametric data">
+        <DP Name="DU5_BLK" Guid="aab3f969b-1f19-44f3-9b06-57dccc4b6792a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="16384" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653SAMP_I_CMF_STATUS" Guid="afc15c733-0b02-44fd-b449-b82e1815a779a" Direction="Destination" MessageSize="68" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L270_CMF_STATUS" Guid="a56e8ecdc-b9dc-40f5-bd69-a01fc23aae26a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="0" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_FMS_CORE_1" Guid="a702ef35d-4adc-4766-99eb-2bc7d48a83e6a" Direction="Destination" MessageSize="196" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L061_Origin_Destination_ID_1" Guid="aa6906fb5-a57a-4afb-bbf3-af6b83d1e4f6a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L062_Origin_Destination_ID_2" Guid="a6a21512a-ced1-4386-80e2-f211d66ff62da" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L063_Origin_Destination_ID_3" Guid="ac42cc36d-ddea-48ac-97f7-8c63d1649441a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L233_Flight_Number_1" Guid="a113c9675-b19b-4284-b018-7c3ea3e0e15aa" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L234_Flight_Number_2" Guid="a91d53482-5923-42a7-8916-58d1ba702daaa" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L235_Flight_Number_3" Guid="a779f3860-761a-42b0-bae0-44b6ffe897f6a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L236_Flight_Number_4" Guid="a04db9e14-f611-431f-8d66-bfd166a9a3e8a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L271_FMC_Discrete_Word_2" Guid="ada3a8360-c5e8-4a31-b2d4-87685ec10770a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_FMS_NAV_1" Guid="a419633be-24fa-4f56-aee7-73b57fc0d528a" Direction="Destination" MessageSize="112" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L150_UTC_Universal_Time_Coordinate" Guid="ae911b285-1ae5-44c4-8556-934e07f8d814a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L260_Date" Guid="a7fb01d8a-6ab3-42e4-afab-7db57f342392a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_LANDING_GEAR_STATUS" Guid="a251b9bf6-a82e-417e-8532-156b00ea9e25a" Direction="Destination" MessageSize="48" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L275_Consolidated_WOW_Data" Guid="a8d125006-d552-4755-abb1-a3ca5cfe17d9a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_Parking_Brake_State" Guid="a7fc6455c-fc2e-47f9-863d-23c81419f81ea" Direction="Destination" MessageSize="44" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L351_Parking_Brake_State" Guid="a8cc25caa-ad3d-4f6c-8747-1f0ff68a4820a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_DOORs_STATUS" Guid="adbc1078c-568c-4717-b085-03b5faff77bba" Direction="Destination" MessageSize="44" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L302_Doors_Status" Guid="aa933d37b-09b3-480e-9c16-c6afec5ab756a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="0" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_Printer_Status" Guid="acdea1187-f383-4091-8159-b67f44554fb7a" Direction="Destination" MessageSize="44" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L350_Printer_Status" Guid="a2cff1a8a-f44c-494a-aa83-6da1f2e03ebea" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653QUE_I_ATS_DU2" Guid="aa413a2c5-4bb4-452d-b56f-c6b00bef6b5aa" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="50">
+    <RP Name="Rx_ATS_DU2_BLK" Guid="a0e61bd84-4523-4f52-95ce-23abd0ca855fa" DataFormatType="BLK" ParameterSize="8192" SDIExpected="-1" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653QUE_I_ATS_DU3" Guid="a61359995-1ae3-4359-82f8-6927e2bf3cf2a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="50">
+    <RP Name="Rx_ATS_DU3_BLK" Guid="a65c78ca6-14df-4068-8ac4-0b26ce630293a" DataFormatType="BLK" ParameterSize="8192" SDIExpected="-1" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653QUE_I_ATS_DU5" Guid="a48e7989b-3de5-4d1e-a5f8-fab832a2f2f5a" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="5" SamplePeriod="50">
+    <RP Name="Rx_ATS_DU5_BLK" Guid="ab80844c3-331d-450e-bdd3-15761736058da" DataFormatType="BLK" ParameterSize="8192" SDIExpected="-1" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653QUE_I_ATS_CMF_FILE" Guid="a4800134b-564b-4351-9730-1ee767dedccca" Direction="Destination" MessageSize="496" Networks="Both" QueueLength="10" SamplePeriod="50">
+    <RP Name="Rx_CMF_FILE" Guid="a5b733c29-5381-4392-afb7-dae218016183a" DataFormatType="BLK" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653SAMP_I_IMA_AOT" Guid="aae083a2c-581b-48bf-a9d6-6c9095b48532a" Direction="Destination" MessageSize="520" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Aircraft_Tail_Number_1_Char_4" Guid="afa91eea6-e2b6-4d76-a802-5aae33be6887a" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Aircraft_Tail_Number_1_Char_3" Guid="a837918ba-bd6a-4ecc-92f4-ed329bffc989a" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Aircraft_Tail_Number_1_Char_2" Guid="a9b0492d6-59a5-41d2-8fd6-cd7ec6e7dd5ca" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Aircraft_Tail_Number_1_Char_1" Guid="a19eb74fb-ba0d-4270-b548-cea3e42c5bb1a" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Aircraft_Tail_Number_1_Char_8" Guid="a905e7c4f-5cb9-4c8c-b1ff-1b37caca9369a" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Aircraft_Tail_Number_1_Char_7" Guid="aaae1c198-32c5-4add-939a-d782bb8b7904a" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Aircraft_Tail_Number_1_Char_6" Guid="a7e3a5269-5cd3-419c-87ce-97b7abaf3728a" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Aircraft_Tail_Number_1_Char_5" Guid="a9e9d8c32-5208-4530-a04a-8df26014cf89a" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Aircraft_Tail_Number_1_Char_9" Guid="a8e5132ad-86b1-4f27-b94f-3d9f68c8bc59a" DataFormatType="CHAR" ParameterSize="8" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Airframe_Type_Parameter_1" Guid="affcb1e65-cea9-413a-8938-bff6fd0118e4a" DataFormatType="COD" ParameterSize="4" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Airframe_Type_Parameter_2" Guid="a6bb09773-9863-46cf-8dc2-d5c81acea32aa" DataFormatType="COD" ParameterSize="4" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Airframe_Type_Parameter_3" Guid="a441b59be-5fed-4018-ac7d-5e15d87015c6a" DataFormatType="COD" ParameterSize="4" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Airframe_Type_Parameter_4" Guid="ab1ef7ce0-8211-4531-a49f-6fd045c64a85a" DataFormatType="COD" ParameterSize="4" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_FMS_CORE_2" Guid="aa5a674f1-fbd0-4785-bbf5-cafc4db320bfa" Direction="Destination" MessageSize="196" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L061_Origin_Destination_R_ID_1" Guid="aa1ef308a-3662-4af3-9897-68df5b5b7b60a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L062_Origin_Destination_R_ID_2" Guid="adb466617-600e-4ae0-92a7-6938966ebd0aa" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L063_Origin_Destination_R_ID_3" Guid="a51aba015-0582-4f72-a094-ed43da287e75a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L233_Flight_Number_R_1" Guid="aeb8d2c46-7b11-4f0f-b5fb-32045ee36f12a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L234_Flight_Number_R_2" Guid="a8c9bdd90-ac18-469f-bb75-c0f5082521eda" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L235_Flight_Number_R_3" Guid="a46d463a4-7f34-473a-8dcd-e0d5ac5c4e6ea" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L236_Flight_Number_R_4" Guid="ae8e403ed-fbf4-4a28-b99d-6500b9883cbea" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L271_FMC_Discrete_Word_R_2" Guid="a16a48cef-15aa-486f-b7ce-58aa92dd8455a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_FMS_NAV_2" Guid="a28fb2b3c-f702-4962-b8a1-37f9db47ffe9a" Direction="Destination" MessageSize="112" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L150_UTC_Universal_Time_Coordinate_R" Guid="a6331d05a-7647-4c23-8b77-cf5df4dc4ca2a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+    <RP Name="Rx_L260_Date_R" Guid="a34a597ff-74ce-4609-9814-cee183610650a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_FMS_CORE_1_MSG_2" Guid="a6af1c8de-67ec-4810-88f7-1a36e49086c8a" Direction="Destination" MessageSize="84" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L057_EST_Departure_Time" Guid="a9412c34a-9ddf-4be2-b6e0-d82f1d50eebda" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653SAMP_I_FMS_CORE_2_MSG_2" Guid="a71841f8b-fa34-4c5d-bbb2-649cad2eaa1ca" Direction="Destination" MessageSize="84" Networks="Both" RefreshPeriod="1200" SamplePeriod="1000">
+    <RP Name="Rx_L057_EST_Departure_Time_R" Guid="a58976d03-708a-4c49-9447-572e4b9d92d0a" DataFormatType="OPAQUE" ParameterSize="32" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+</A653ApplicationComponentClass>

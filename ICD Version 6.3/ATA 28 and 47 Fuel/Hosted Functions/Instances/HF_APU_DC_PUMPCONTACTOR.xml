@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<HostedFunction Name="HF_APU_DC_PUMPCONTACTOR" Guid="aab27bbd5-5b31-419e-81e2-66c9d3cce0b9a" NameDef="HF_DC_PUMPCONTACTORCLASS" GuidDef="ad8806169-ed09-49f2-9252-d6e6ee56307ea" XsdVersion="8.8" Hardware="APU_DC_PUMPCONTACTOR">
+  <AnalogPort Name="poDISC_DCPumpRelayStatus" Guid="a6d2b7ccc-1760-468b-bff7-1fe711b5f04aa" NameDef="HF_DC_PUMPCONTACTORCLASS.poDISC_DCPumpRelayStatus" GuidDef="a8db522a5-32ae-4440-a501-68c50fee7118a" Physical="APU_DC_PUMPCONTACTOR.poDISC_PumpRelayStatus">
+    <AnalogDiscreteParameter Name="DISC_DCPumpRelayStatus" Guid="a85bb650c-a671-49e1-99f0-68f8a2cfcf79a" NameDef="HF_DC_PUMPCONTACTORCLASS.DISC_DCPumpRelayStatus" GuidDef="ad7c356d7-513c-4aec-a9f6-db483c608734a">
+      <DP Name="Status" Guid="afb680a60-b8d0-46cd-87dc-cba8dfdf61cea" NameDef="HF_DC_PUMPCONTACTORCLASS.DISC_DCPumpRelayStatus.Status" GuidDef="aa8f7001b-4092-4778-9c35-b75440db2483a" />
+    </AnalogDiscreteParameter>
+  </AnalogPort>
+  <AnalogPort Name="piDISC_PUMPCONTACTORCOMMAND" Guid="a039b614d-7901-46c9-a3d2-a2bb31db27a3a" NameDef="HF_DC_PUMPCONTACTORCLASS.piDISC_PUMPCONTACTORCOMMAND" GuidDef="ab3e8f38d-076f-4ec0-9993-9a0d0baea089a" Physical="APU_DC_PUMPCONTACTOR.piDISC_PUMPCONTACTORCOMMAND">
+    <RP Name="DC_PUMPCONTACTORCOMMAND" Guid="a46fcdaca-0297-4a5a-aa9c-88613d4741cca" NameDef="HF_DC_PUMPCONTACTORCLASS.DC_PUMPCONTACTORCOMMAND" GuidDef="afe1714ec-2980-4cbf-8ec2-ee985a072fbda">
+      <Pub_Ref SrcName="HF_APUSOV_CONTACTOR.DISC_APUSOV_CONTACTORStatus.APUSOV_CONTACTORStatus" SrcGuid="a3d32ab51-3805-4edb-9309-eed51d4e1049a" />
+      <Pub_Ref SrcName="HF_FADEC_L_CHA.A664_Msg_FADEC_A429.DS8.Label274_Engine_Running" SrcGuid="a1f785380-a15a-4c0e-9d9c-89a5e3746a02a" />
+      <Pub_Ref SrcName="HF_FADEC_L_CHB.A664_Msg_FADEC_A429.DS8.Label274_Engine_Running" SrcGuid="ade404366-3888-4b5a-adfa-81f270427a8fa" />
+      <Pub_Ref SrcName="HF_FUEL_LRM.po429_A1_Msg.L251_LWingTank_FuelQuantity_KGS" SrcGuid="a096b33bb-4828-4ea5-8b42-9a371efd1bf8a" />
+      <Pub_Ref SrcName="HF_FUEL_LRM.po429_A1_Msg.L255_LWingTank_FuelQuantity_LBS" SrcGuid="a14f605f6-4f02-4c79-b8e9-8ae6504eb8e3a" />
+      <Pub_Ref SrcName="HF_FUEL_LRM.po429_B1_Msg.L251_LWingTank_FuelQuantity_KGS" SrcGuid="a2b4cbba4-3f1a-44d6-8756-a7aaf10588d9a" />
+      <Pub_Ref SrcName="HF_FUEL_LRM.po429_B1_Msg.L255_LWingTank_FuelQuantity_LBS" SrcGuid="a632a123f-4f11-4b96-a8be-0455319b9379a" />
+      <Pub_Ref SrcName="HF_L_AFTPUMPPRESSSW.DISC_PumpStatus.Status" SrcGuid="a9feb0017-efd3-4970-8598-d58f9968a1c2a" />
+      <Pub_Ref SrcName="HF_L_FWDPUMPPRESSSW.DISC_PumpStatus.Status" SrcGuid="ac8d0110e-0394-4a8e-b4f2-c5b9331f7045a" />
+      <Pub_Ref SrcName="HF_L_OVERRIDEPUMPPRESSSW.DISC_PumpStatus.Status" SrcGuid="af0952536-6886-449a-9c4c-7f435503cbbea" />
+      <Pub_Ref SrcName="HF_LGCU1.po429_LGCU_ConCh_Tx1_Ch.L275_Consolidated_WOW_Data.All_Gear_WOW" SrcGuid="abe459065-1d31-4903-ac25-827843257a22a" />
+      <Pub_Ref SrcName="HF_LGCU2.po429_LGCU_ConCh_Tx1_Ch.L275_Consolidated_WOW_Data.All_Gear_WOW" SrcGuid="af961509d-6cbb-4f0c-b95f-fd2398ac07e6a" />
+      <Emb_Ref SrcName="EF_FUEL_Embeddedfunction1.DC_pump_run1" SrcGuid="a2d0626d4-baab-4eed-bbb7-fddd36999efaa" />
+    </RP>
+    <Dataflow_Ref SrcName="RGW11_A664_In.poAnalog_40012_A02_HF_APU_DC_PUMPCONTACTOR" SrcGuid="ac6a3b235-d684-43cf-a723-27a13d843cc0a" />
+  </AnalogPort>
+</HostedFunction>

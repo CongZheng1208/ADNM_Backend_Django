@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_FMS_Embeddedfunction8" Guid="a9b16dd6c-938c-47e3-b343-e4ee14b37940a" XsdVersion="8.8" ChangeAuthority="UnknownOwner" Hardware="RDIU_10" UpdatePeriod="40">
+  <DesignConstant Name="DIS1_ONE_NO" Guid="a1ff27a74-61de-4122-ad21-1eed734bce20a" DataFormatType="DIS" ParameterSize="1" />
+  <DataInPort Name="DME1_Freq_ECL1" Guid="a865ca3b8-2a11-4860-8e5c-08ecaa4322d5a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="ECL_OPS_APP_L.ARINC429_MIX_MSG_ECL_TUNE_2.DS1_ECL_TUNE.L035_DME_Frequency" SrcGuid="a486b25e0-b4b6-4044-9e23-0648e86c7e8ea" />
+  </DataInPort>
+  <DataInPort Name="DME1_Freq_ECL2" Guid="a48de06bb-d0a6-42db-acdd-666818e40ffda" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="ECL_OPS_APP_R.ARINC429_MIX_MSG_ECL_TUNE_2.DS1_ECL_TUNE.L035_DME_Frequency" SrcGuid="ad97c1d9b-756d-4c19-bc81-a892b3043ddba" />
+  </DataInPort>
+  <DataInPort Name="DME1_Freq_FMS1" Guid="adc336a45-8661-4c68-94a1-7463546320c2a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="APP_FMS_TUNE_1.ARINC429_MIX_MSG_TUNE_2.DS1_TUNE.L035_DME_Frequency" SrcGuid="a5a899e83-2581-46ec-905f-5cd1f0c4f9f6a" />
+  </DataInPort>
+  <DataInPort Name="DME1_Freq_FMS2" Guid="adb250070-eef5-4298-aec6-fadee9d72768a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Emb_Ref SrcName="APP_FMS_TUNE_2.ARINC429_MIX_MSG_TUNE_2.DS1_TUNE.L035_DME_Frequency" SrcGuid="a4a86c2e9-00c3-4f93-ba2d-f786b62a1425a" />
+  </DataInPort>
+  <DataOutPort Name="DME_Freq" Guid="a8f4df5cd-1a04-4eb1-a355-07a1501f2be1a" DataFormatType="OPAQUE" ParameterSize="32">
+    <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Source_Selection.Output" SrcGuid="ac96f5119-1641-42af-af56-7a4c7e1d3dd9a" />
+  </DataOutPort>
+  <TransFcn Name="Get_Input_ECL1_A664_Validity" Guid="ad34d9c0d-35e8-4b2c-bea5-31fc69443e0ba" RIUTemplate="41042" SequenceNumber="2" TemplateInstance="41042_T01" UDC="FT Treatment=1;">
+    <DataOutPort Name="Validity_Parameter" Guid="a6e621093-8ee4-4731-b12f-94c5fcca67afa" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a51af6567-4bcb-4ac9-bb9e-0056777cbcb7a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_ECL1" SrcGuid="a865ca3b8-2a11-4860-8e5c-08ecaa4322d5a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Get_Input_ECL2_A664_Validity" Guid="ae0dcc197-481a-45de-b608-3e01259e14b5a" RIUTemplate="41042" SequenceNumber="1" TemplateInstance="41042_T01" UDC="FT Treatment=1;">
+    <DataOutPort Name="Validity_Parameter" Guid="a8107ff7e-3123-4026-a563-a21094954594a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="af58a1a4d-ca1b-4229-98ef-94a19d79222fa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_ECL2" SrcGuid="a48de06bb-d0a6-42db-acdd-666818e40ffda" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Get_Input_FMS1_A664_Validity" Guid="a662e1764-29e2-4a01-a58a-39eec3aa078aa" RIUTemplate="41042" SequenceNumber="3" TemplateInstance="41042_T01" UDC="FT Treatment=0;">
+    <DataOutPort Name="Validity_Parameter" Guid="a75016f9e-efc5-4145-8c78-76b20aa635daa" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a32ebb5b1-b5ac-4ac9-9741-7fe7c578d26aa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_FMS1" SrcGuid="adc336a45-8661-4c68-94a1-7463546320c2a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Get_Input_FMS2_A664_Validity" Guid="ae0cb7cac-659c-4dbe-a44c-30855b739486a" RIUTemplate="41042" SequenceNumber="4" TemplateInstance="41042_T01" UDC="FT Treatment=0;">
+    <DataOutPort Name="Validity_Parameter" Guid="aeb14c30e-d4ed-4ead-805b-7370768c254fa" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="ad17ea903-7e87-4ca7-94b3-40843144f694a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_FMS2" SrcGuid="adb250070-eef5-4298-aec6-fadee9d72768a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Set_NO_Copy_Input_ECL2_32bits" Guid="ab2ea74a7-7d1f-46db-99a5-00542b1ceba0a" RIUTemplate="41046" SequenceNumber="5" TemplateInstance="41046_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Validity_Parameter" Guid="abc8812b3-5947-4498-8cb7-722b185591f1a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DIS1_ONE_NO" SrcGuid="a1ff27a74-61de-4122-ad21-1eed734bce20a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="aa20c1bf8-9703-45d1-b970-db6aa77ee845a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_ECL2" SrcGuid="a48de06bb-d0a6-42db-acdd-666818e40ffda" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ae64b8955-1f9e-4df2-9622-6a634be25786a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Extract_Input_ECL2_bit31_to_bit16" Guid="ab6d02a80-e729-46c3-9377-0968bb913ba3a" RIUTemplate="41056" SequenceNumber="6" TemplateInstance="41056_T01" UDC="Index=1;">
+    <DataInPort Name="Input" Guid="ade965404-6a20-446b-9ee3-e3e2d22430eaa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Set_NO_Copy_Input_ECL2_32bits.Output" SrcGuid="ae64b8955-1f9e-4df2-9622-6a634be25786a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="afe90e134-821f-4684-93e0-f194cc5c652ca" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Extract_Input_ECL2_bit31_to_bit24" Guid="a909698ff-34e5-46a7-807f-19967b1bd9a2a" RIUTemplate="41055" SequenceNumber="7" TemplateInstance="41055_T01" UDC="Index=1;">
+    <DataOutPort Name="Output" Guid="aa2b947dd-48c3-475e-b336-f3ebad8568e8a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a524fefc7-8599-4a5f-bc8f-67cb962058a7a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL2_bit31_to_bit16.Output" SrcGuid="afe90e134-821f-4684-93e0-f194cc5c652ca" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Extract_Input_ECL2_bit29" Guid="a4f4c45f2-56f7-4099-8403-4e76c450f57ca" RIUTemplate="41054" SequenceNumber="8" TemplateInstance="41054_T01" UDC="Index=5;">
+    <DataOutPort Name="Output" Guid="a81430863-5f71-47aa-81ff-b421e3ac224ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a3553089a-b898-489d-8be4-a54f7f733ddaa" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL2_bit31_to_bit24.Output" SrcGuid="aa2b947dd-48c3-475e-b336-f3ebad8568e8a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Extract_Input_ECL2_bit30" Guid="acbfea0ea-1a69-439d-a9c8-917e5b950059a" RIUTemplate="41054" SequenceNumber="9" TemplateInstance="41054_T01" UDC="Index=6;">
+    <DataOutPort Name="Output" Guid="a7891670a-e955-4eef-a2f0-fe4c3a69fc15a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a08576b81-cb66-4a90-b76d-0f176f7d0044a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL2_bit31_to_bit24.Output" SrcGuid="aa2b947dd-48c3-475e-b336-f3ebad8568e8a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Invert_Input_ECL2_bit29" Guid="af15682ba-6731-4f3a-8bf3-5881fb67a771a" RIUTemplate="41004" SequenceNumber="10" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="af897db3c-fadb-4567-a741-9cca3d43bb31a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL2_bit29.Output" SrcGuid="a81430863-5f71-47aa-81ff-b421e3ac224ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aca44337b-6c90-470f-a07b-1c07fef32095a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_Input_ECL2_A429_Validity" Guid="ac4057b48-c3d3-4eb1-8d33-411f532029a9a" RIUTemplate="41065" SequenceNumber="11" TemplateInstance="41065_T01" UDC="Logic=1;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a9abbfb6e-0bf5-449d-a280-d89eaafb1762a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Invert_Input_ECL2_bit29.Output" SrcGuid="aca44337b-6c90-470f-a07b-1c07fef32095a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="ac3d460eb-d9e5-48c5-ad9c-3f953e693a17a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL2_bit30.Output" SrcGuid="a7891670a-e955-4eef-a2f0-fe4c3a69fc15a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a85a3c96f-2d7b-4cf9-b5f8-aaf8b5497f78a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Consolidate_Input_ECL2_A664_and_nested_A429_Validity" Guid="a9671a9e6-ab1f-47b7-843b-13ab2a34b5b1a" RIUTemplate="41065" SequenceNumber="12" TemplateInstance="41065_T01" UDC="Logic=2;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="ad2c93499-e270-4632-b48b-4c4695919ef2a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Get_Input_ECL2_A664_Validity.Validity_Parameter" SrcGuid="a8107ff7e-3123-4026-a563-a21094954594a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a125d47cb-d603-4904-80b8-d50a04f50272a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Get_Input_ECL2_A429_Validity.Output" SrcGuid="a85a3c96f-2d7b-4cf9-b5f8-aaf8b5497f78a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a1b6bf9ca-85a1-48b2-8ea2-0dcf8554ac79a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Set_NO_Copy_Input_ECL1_32bits" Guid="a5fb6930c-6371-4ffd-8084-95cd4bc94d7ea" RIUTemplate="41046" SequenceNumber="13" TemplateInstance="41046_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Validity_Parameter" Guid="aaf753560-4cab-4822-9676-5305bf150133a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DIS1_ONE_NO" SrcGuid="a1ff27a74-61de-4122-ad21-1eed734bce20a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="a400dfcb1-5fd4-4fed-8eb7-c3f15ce4eb15a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_ECL1" SrcGuid="a865ca3b8-2a11-4860-8e5c-08ecaa4322d5a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="afb6b28a6-c963-40b3-85a3-cdc5a0a36928a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Extract_Input_ECL1_bit31_to_bit16" Guid="aba8571a0-cdf1-4343-8412-a6a075f99859a" RIUTemplate="41056" SequenceNumber="14" TemplateInstance="41056_T01" UDC="Index=1;">
+    <DataInPort Name="Input" Guid="a51bb4323-58a2-42b5-a1fe-d117185243bea" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Set_NO_Copy_Input_ECL1_32bits.Output" SrcGuid="afb6b28a6-c963-40b3-85a3-cdc5a0a36928a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a43105a55-cc43-407f-91d7-1f508265818da" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Extract_Input_ECL1_bit31_to_bit24" Guid="a25c11761-f83a-433f-b92a-f55a1bf8c22ba" RIUTemplate="41055" SequenceNumber="15" TemplateInstance="41055_T01" UDC="Index=1;">
+    <DataOutPort Name="Output" Guid="a80d1b7e9-3fef-4270-977d-d74537cab05ba" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="b" />
+    <DataInPort Name="Input" Guid="ac5d95649-fea4-48a3-9256-5046fdd70adca" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL1_bit31_to_bit16.Output" SrcGuid="a43105a55-cc43-407f-91d7-1f508265818da" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Extract_Input_ECL1_bit29" Guid="afe27d231-4354-46de-81cc-19ae08c7a43aa" RIUTemplate="41054" SequenceNumber="16" TemplateInstance="41054_T01" UDC="Index=5;">
+    <DataOutPort Name="Output" Guid="a60f4e1a8-248b-4821-86e4-e9352783ac27a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a0ba14b82-e9e9-4cd2-9341-e2c08051e98ca" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL1_bit31_to_bit24.Output" SrcGuid="a80d1b7e9-3fef-4270-977d-d74537cab05ba" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Extract_Input_ECL1_bit30" Guid="abfbfe861-8950-44bd-8a0d-9c5935757452a" RIUTemplate="41054" SequenceNumber="17" TemplateInstance="41054_T01" UDC="Index=6;">
+    <DataOutPort Name="Output" Guid="ad4b4732e-31d8-4bd3-aaef-f3cf66ec43a5a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a093f1464-78c6-43df-b1e7-71f125ee7428a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL1_bit31_to_bit24.Output" SrcGuid="a80d1b7e9-3fef-4270-977d-d74537cab05ba" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Invert_Input_ECL1_bit29" Guid="ac1370650-d10b-40ea-9f88-54c8ddcc6797a" RIUTemplate="41004" SequenceNumber="18" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="ab6faa4ef-bef8-411a-9ba2-358da21887faa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL1_bit29.Output" SrcGuid="a60f4e1a8-248b-4821-86e4-e9352783ac27a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a9ce23728-152a-48f0-bd86-162e8d29eb24a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_Input_ECL1_A429_Validity" Guid="ae024de40-aa8f-4fc8-82d9-624838ddc528a" RIUTemplate="41065" SequenceNumber="19" TemplateInstance="41065_T01" UDC="Logic=1;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a0f99bede-cf8f-4aa7-a817-13f1c427c7e2a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Invert_Input_ECL1_bit29.Output" SrcGuid="a9ce23728-152a-48f0-bd86-162e8d29eb24a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="acadd3c6b-46d9-45c6-b62d-0b14b080568ba" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_ECL1_bit30.Output" SrcGuid="ad4b4732e-31d8-4bd3-aaef-f3cf66ec43a5a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a28d85d2c-5665-4005-a4c5-8d0df3fb8487a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Consolidate_Input_ECL1_A664_and_nested_A429_Validity" Guid="a070b5ac5-2d57-4d9d-9120-f7dcf8c1a610a" RIUTemplate="41065" SequenceNumber="20" TemplateInstance="41065_T01" UDC="Logic=2;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a507bd495-e200-43a6-be20-78f87611086fa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Get_Input_ECL1_A664_Validity.Validity_Parameter" SrcGuid="a6e621093-8ee4-4731-b12f-94c5fcca67afa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a1f983687-cbaf-4f7d-b515-97710bc40799a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Get_Input_ECL1_A429_Validity.Output" SrcGuid="a28d85d2c-5665-4005-a4c5-8d0df3fb8487a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ad183b80a-9b7a-40b1-8b82-d1384255ce96a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Set_NO_Copy_Input_FMS1_32bits" Guid="adf76d63f-2f7f-4af5-9ff2-60fc61a67ca6a" RIUTemplate="41046" SequenceNumber="21" TemplateInstance="41046_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Validity_Parameter" Guid="a09697fc3-0d34-48da-9de0-70ebbea19d83a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DIS1_ONE_NO" SrcGuid="a1ff27a74-61de-4122-ad21-1eed734bce20a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="a6541432f-8f34-4e42-8a18-962f09625615a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_FMS1" SrcGuid="adc336a45-8661-4c68-94a1-7463546320c2a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a5097ba3a-e2ec-4fab-9ced-83c86bc5dec8a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Extract_Input_FMS1_bit31_to_bit16" Guid="ac1cbe2ea-bef2-4bca-899f-6249c0bf69afa" RIUTemplate="41056" SequenceNumber="22" TemplateInstance="41056_T01" UDC="Index=1;">
+    <DataInPort Name="Input" Guid="af7171dcf-25e5-4ea2-a929-266b0433cba5a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Set_NO_Copy_Input_FMS1_32bits.Output" SrcGuid="a5097ba3a-e2ec-4fab-9ced-83c86bc5dec8a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a51d998fb-f295-4ead-8ac0-1fc28ad22184a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Extract_Input_FMS1_bit31_to_bit24" Guid="a578553e3-e115-47bd-b593-190a93e7c04ca" RIUTemplate="41055" SequenceNumber="23" TemplateInstance="41055_T01" UDC="Index=1;">
+    <DataOutPort Name="Output" Guid="acd33b05e-d8ea-4411-b1af-0d9682662ed1a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="b" />
+    <DataInPort Name="Input" Guid="ab7be1f79-fbc7-41a9-9b0c-ec8938fa4caea" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS1_bit31_to_bit16.Output" SrcGuid="a51d998fb-f295-4ead-8ac0-1fc28ad22184a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Extract_Input_FMS1_bit29" Guid="a82ba7f94-a506-43f7-8cf3-7589ba0e6136a" RIUTemplate="41054" SequenceNumber="24" TemplateInstance="41054_T01" UDC="Index=5;">
+    <DataOutPort Name="Output" Guid="ab5113411-d6fe-4e66-acde-0c03dcd78c3aa" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a01ffcdad-f3f3-4b7b-8e11-a7b2575d3e50a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS1_bit31_to_bit24.Output" SrcGuid="acd33b05e-d8ea-4411-b1af-0d9682662ed1a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Extract_Input_FMS1_bit30" Guid="aee5a7149-748c-4e11-a6f2-57775a7e658da" RIUTemplate="41054" SequenceNumber="25" TemplateInstance="41054_T01" UDC="Index=6;">
+    <DataOutPort Name="Output" Guid="a0997bdc8-b4b0-456e-9042-116011843af6a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="ae21df00f-80d2-4372-8bfc-11d00e93f399a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS1_bit31_to_bit24.Output" SrcGuid="acd33b05e-d8ea-4411-b1af-0d9682662ed1a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Invert_Input_FMS1_bit29" Guid="ae11a8bd9-6d10-4ecd-b0e2-912e96acaf3da" RIUTemplate="41004" SequenceNumber="26" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a95cb464b-e40b-4e20-aebc-a862262db9baa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS1_bit29.Output" SrcGuid="ab5113411-d6fe-4e66-acde-0c03dcd78c3aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ac4b17b4c-a4fb-4b40-9a7a-e7a036549a5ea" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_Input_FMS1_A429_Validity" Guid="ab7429b89-dc2b-44ba-869d-5cbc5f2e1b6ba" RIUTemplate="41065" SequenceNumber="27" TemplateInstance="41065_T01" UDC="Logic=1;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a8a4940fb-5dbe-4fc5-8780-4cb66d8c1375a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Invert_Input_FMS1_bit29.Output" SrcGuid="ac4b17b4c-a4fb-4b40-9a7a-e7a036549a5ea" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a3aebf135-763a-4f1f-975a-a7c9d9760b8da" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS1_bit30.Output" SrcGuid="a0997bdc8-b4b0-456e-9042-116011843af6a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ae6ff4948-dfd4-4e7c-872c-11993713abbfa" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Consolidate_Input_FMS1_A664_and_nested_A429_Validity" Guid="ad9fd2992-861f-4398-a66f-c8163e8caf7aa" RIUTemplate="41065" SequenceNumber="28" TemplateInstance="41065_T01" UDC="Logic=2;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a0fac9e11-f21b-4075-8ed0-e393ecb21747a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Get_Input_FMS1_A664_Validity.Validity_Parameter" SrcGuid="a75016f9e-efc5-4145-8c78-76b20aa635daa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a05b44467-667c-441d-878f-e6013d2a375ea" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Get_Input_FMS1_A429_Validity.Output" SrcGuid="ae6ff4948-dfd4-4e7c-872c-11993713abbfa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a0741b3f9-3784-431a-87a0-6da76d26325aa" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Set_NO_Copy_Input_FMS2_32bits" Guid="aeda45c22-21c9-4351-ae53-7b096f3ea6a3a" RIUTemplate="41046" SequenceNumber="29" TemplateInstance="41046_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Validity_Parameter" Guid="af9dc2837-fb16-4130-b44e-ccb7c228829ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DIS1_ONE_NO" SrcGuid="a1ff27a74-61de-4122-ad21-1eed734bce20a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="a5e44cc6d-0756-49b0-a6d9-1fe3ec7d0482a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_FMS2" SrcGuid="adb250070-eef5-4298-aec6-fadee9d72768a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a8b3c9b75-6127-4ecd-8f03-e89386ea788da" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Extract_Input_FMS2_bit31_to_bit16" Guid="a8e8f1a05-81e3-452a-8a27-143b6a8ea7dda" RIUTemplate="41056" SequenceNumber="30" TemplateInstance="41056_T01" UDC="Index=1;">
+    <DataInPort Name="Input" Guid="adcda195b-0ee7-45c7-8c51-a06b43957e1ba" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Set_NO_Copy_Input_FMS2_32bits.Output" SrcGuid="a8b3c9b75-6127-4ecd-8f03-e89386ea788da" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aa6cdf43d-dc0e-43ae-93af-a79a8b2a0ba5a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Extract_Input_FMS2_bit31_to_bit24" Guid="a345f6e35-1786-4985-b83e-7dfd7aa060e0a" RIUTemplate="41055" SequenceNumber="31" TemplateInstance="41055_T01" UDC="Index=1;">
+    <DataOutPort Name="Output" Guid="a0bef27ff-b80a-4eb3-b358-d79ba0ffd7c6a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a43e0b998-7536-4e47-a5d6-e5caf3a91ae4a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS2_bit31_to_bit16.Output" SrcGuid="aa6cdf43d-dc0e-43ae-93af-a79a8b2a0ba5a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Extract_Input_FMS2_bit29" Guid="af536605f-5391-422b-8f8d-5ac0708aaa77a" RIUTemplate="41054" SequenceNumber="32" TemplateInstance="41054_T01" UDC="Index=5;">
+    <DataOutPort Name="Output" Guid="a50416196-8e0f-433a-b763-8dffa6c36591a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a136eea89-c025-45a1-9bc0-7badbbd04534a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS2_bit31_to_bit24.Output" SrcGuid="a0bef27ff-b80a-4eb3-b358-d79ba0ffd7c6a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Extract_Input_FMS2_bit30" Guid="a57b44fb0-c1d2-4f76-a672-c20ca1971dcea" RIUTemplate="41054" SequenceNumber="33" TemplateInstance="41054_T01" UDC="Index=6;">
+    <DataOutPort Name="Output" Guid="a0620271c-e749-4597-8d6b-c9fb292eef08a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a8f966300-6e12-4a86-b8f9-988c3c35cf0fa" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS2_bit31_to_bit24.Output" SrcGuid="a0bef27ff-b80a-4eb3-b358-d79ba0ffd7c6a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="Invert_Input_FMS2_bit29" Guid="a77fe9fa6-0897-49e8-a1b9-9ced36472167a" RIUTemplate="41004" SequenceNumber="34" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="aab163de6-95db-4204-b1ea-59965b587c5aa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS2_bit29.Output" SrcGuid="a50416196-8e0f-433a-b763-8dffa6c36591a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a22eaf5f3-a088-4dbc-a3db-7dec28f83e33a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="Get_Input_FMS2_A429_Validity" Guid="aec5b3ab8-619a-4301-a33e-7ed9fd7af37da" RIUTemplate="41065" SequenceNumber="35" TemplateInstance="41065_T01" UDC="Logic=1;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="ab1a28926-8af3-4830-931d-41517e2e1222a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Invert_Input_FMS2_bit29.Output" SrcGuid="a22eaf5f3-a088-4dbc-a3db-7dec28f83e33a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a531c7c64-43d5-47d1-bfff-60ffe4738108a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Extract_Input_FMS2_bit30.Output" SrcGuid="a0620271c-e749-4597-8d6b-c9fb292eef08a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="afa6fad4d-ff91-4be4-bfb9-01bd7ac7737ba" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Consolidate_Input_FMS2_A664_and_nested_A429_Validity" Guid="a38ce8cce-058f-48af-a41c-a97d93751db1a" RIUTemplate="41065" SequenceNumber="36" TemplateInstance="41065_T01" UDC="Logic=2;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="ad0f9b452-0901-407e-acd6-019f5193dae9a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Get_Input_FMS2_A664_Validity.Validity_Parameter" SrcGuid="aeb14c30e-d4ed-4ead-805b-7370768c254fa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="af5a1e57a-3f49-4e96-bc63-5ff8cb700afea" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Get_Input_FMS2_A429_Validity.Output" SrcGuid="afa6fad4d-ff91-4be4-bfb9-01bd7ac7737ba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ac1bd2e6b-e782-44fc-a7e9-f26439a75542a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="Source_Selection" Guid="a82ade293-129c-4161-9322-46644ea1ca99a" RIUTemplate="41070" SequenceNumber="37" TemplateInstance="41070_T01" UDC="Selection Mode=1;">
+    <DataInPort Name="Select_1" Guid="aed390bf3-17dd-4186-9497-977215dc53d2a" DataFormatType="DIS" ParameterSize="1" RIULabel="b01">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Consolidate_Input_ECL2_A664_and_nested_A429_Validity.Output" SrcGuid="a1b6bf9ca-85a1-48b2-8ea2-0dcf8554ac79a" />
+    </DataInPort>
+    <DataInPort Name="Select_2" Guid="ae3c12fe8-67c3-43e9-ab48-8f3f9460541da" DataFormatType="DIS" ParameterSize="1" RIULabel="b02">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Consolidate_Input_ECL1_A664_and_nested_A429_Validity.Output" SrcGuid="ad183b80a-9b7a-40b1-8b82-d1384255ce96a" />
+    </DataInPort>
+    <DataInPort Name="Select_3" Guid="a428038aa-0ea4-4ad1-bef1-71a3670341baa" DataFormatType="DIS" ParameterSize="1" RIULabel="b03">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Consolidate_Input_FMS1_A664_and_nested_A429_Validity.Output" SrcGuid="a0741b3f9-3784-431a-87a0-6da76d26325aa" />
+    </DataInPort>
+    <DataInPort Name="Select_4" Guid="a99d23f29-79b1-40e7-ae4e-d64008c30423a" DataFormatType="DIS" ParameterSize="1" RIULabel="b04">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.Consolidate_Input_FMS2_A664_and_nested_A429_Validity.Output" SrcGuid="ac1bd2e6b-e782-44fc-a7e9-f26439a75542a" />
+    </DataInPort>
+    <DataInPort Name="Input_1" Guid="a34855653-9e99-43e2-9329-7ac2d82d4514a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a01">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_ECL2" SrcGuid="a48de06bb-d0a6-42db-acdd-666818e40ffda" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a9f873387-670e-4f55-8720-326661d3dd1da" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a02">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_ECL1" SrcGuid="a865ca3b8-2a11-4860-8e5c-08ecaa4322d5a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a3ec331e7-e69d-439d-83a6-39063b7ea875a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a03">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_FMS1" SrcGuid="adc336a45-8661-4c68-94a1-7463546320c2a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="ab88badd4-94f6-42d7-b1f2-af01ad60f6d2a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a04">
+      <Trans_Ref SrcName="EF_FMS_Embeddedfunction8.DME1_Freq_FMS2" SrcGuid="adb250070-eef5-4298-aec6-fadee9d72768a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ac96f5119-1641-42af-af56-7a4c7e1d3dd9a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="c" />
+  </TransFcn>
+</EmbFcn>

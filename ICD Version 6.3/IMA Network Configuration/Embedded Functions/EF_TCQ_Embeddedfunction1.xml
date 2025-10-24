@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_TCQ_Embeddedfunction1" Guid="a778a8118-9e41-4187-8794-80c599e59a90a" XsdVersion="8.8" ChangeAuthority="UnknownOwner" Hardware="RDIU_04" UpdatePeriod="40">
+  <DesignConstant Name="DIS1_ONE_NO" Guid="a81d7acfc-bb71-460f-9d1e-a3619e7a6a77a" DataFormatType="DIS" ParameterSize="1" />
+  <DesignConstant Name="DIS1_ZERO_NO" Guid="a2760b0d8-a3b3-4b8f-851f-1ed32e30d6dea" DataFormatType="DIS" ParameterSize="1" />
+  <DataInPort Name="FDAS_L1_EFWI_TCQ" Guid="adf074e3a-d214-4d63-958b-96ce281d9f15a" DataFormatType="COD" ParameterSize="2">
+    <Emb_Ref SrcName="FDAS_L1.MSG_FDAS_CPA_LAMP.TCQ.EFWI_Left" SrcGuid="a5f3adb09-1340-45da-9e05-e3f31e185ceba" />
+  </DataInPort>
+  <DataInPort Name="FDAS_L3_EFWI_TCQ" Guid="a8ad4c137-ebbf-48b3-950d-77db4a1337d9a" DataFormatType="COD" ParameterSize="2">
+    <Emb_Ref SrcName="FDAS_L3.MSG_FDAS_CPA_LAMP.TCQ.EFWI_Left" SrcGuid="af8056ff4-4804-4706-adbc-753dca133ca6a" />
+  </DataInPort>
+  <DataInPort Name="FDAS_R3_EFWI_TCQ" Guid="ad9222ec4-7535-4b8c-9ebc-b846a7dda3d7a" DataFormatType="COD" ParameterSize="2">
+    <Emb_Ref SrcName="FDAS_R3.MSG_FDAS_CPA_LAMP.TCQ.EFWI_Left" SrcGuid="a2752847b-24e3-4ca2-be77-a20306c4ab3ea" />
+  </DataInPort>
+  <DataOutPort Name="FDAS_EFWI_TCQ_OUT" Guid="abed80b02-dcf2-4052-b06b-f75a587d6cd6a" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_12.Output" SrcGuid="aba915e33-9ca2-443a-9fb3-03faa89f28e0a" />
+  </DataOutPort>
+  <TransFcn Name="INSTANCE_1" Guid="a46fc7646-1c2e-43f1-97cf-65b3c85e9b3ea" RIUTemplate="41074" SequenceNumber="1" TemplateInstance="41074_T01" UDC="Mode=2;">
+    <DataInPort Name="Input_1" Guid="a7e007e3c-c05e-4c3d-a318-d0197934ace7a" DataFormatType="COD" ParameterSize="2" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.FDAS_L1_EFWI_TCQ" SrcGuid="adf074e3a-d214-4d63-958b-96ce281d9f15a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a8d1d8711-0f3b-4550-a80f-e1fcd0472adea" DataFormatType="COD" ParameterSize="2" RIULabel="b">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.FDAS_L3_EFWI_TCQ" SrcGuid="a8ad4c137-ebbf-48b3-950d-77db4a1337d9a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="a66cdc002-97fc-4cb4-934d-f1093aff1c85a" DataFormatType="COD" ParameterSize="2" RIULabel="c">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.FDAS_R3_EFWI_TCQ" SrcGuid="ad9222ec4-7535-4b8c-9ebc-b846a7dda3d7a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="abc0d7f40-4748-49d6-a1be-05a1e12cad7ea" DataFormatType="COD" ParameterSize="2" RIULabel="d">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.FDAS_R3_EFWI_TCQ" SrcGuid="ad9222ec4-7535-4b8c-9ebc-b846a7dda3d7a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a39ecc480-25b6-45d6-ab8d-b86efcb9814fa" DataFormatType="OPAQUE" ParameterSize="2" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_2" Guid="aa697d94f-7900-4245-b1ec-185b7e96976ca" RIUTemplate="41082" SequenceNumber="2" TemplateInstance="41082_T01" UDC="Offset=0;">
+    <DataInPort Name="Input" Guid="a38c14889-30b7-4f03-8541-06550dd1641ca" DataFormatType="OPAQUE" ParameterSize="2" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_1.Output" SrcGuid="a39ecc480-25b6-45d6-ab8d-b86efcb9814fa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ada4ca962-ffd4-4b6a-85aa-ce253243cf1fa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_3" Guid="a390dd19b-8e50-47dd-ba94-b2798d45d632a" RIUTemplate="41056" SequenceNumber="3" TemplateInstance="41056_T01" UDC="Index=0;">
+    <DataInPort Name="Input" Guid="af00fe241-dbe2-4e4d-8674-74a942d29108a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_2.Output" SrcGuid="ada4ca962-ffd4-4b6a-85aa-ce253243cf1fa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a39207624-e631-457c-9a32-fecbd22ecd45a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_4" Guid="af24ead31-be95-4f61-9e62-993905d0b7aea" RIUTemplate="41055" SequenceNumber="4" TemplateInstance="41055_T01" UDC="Index=0;">
+    <DataInPort Name="Input" Guid="a016414ef-aca9-40f0-a49b-69359f1584f1a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_3.Output" SrcGuid="a39207624-e631-457c-9a32-fecbd22ecd45a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="af67c1dd6-0c82-444e-9225-c901c7798bbea" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_5" Guid="a51deb5f5-36c7-4b69-abe8-9647c1b266b2a" RIUTemplate="41054" SequenceNumber="5" TemplateInstance="41054_T01" UDC="Index=0;">
+    <DataInPort Name="Input" Guid="a213d83ae-3e8c-44b1-86cb-a1efb24ac35ba" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_4.Output" SrcGuid="af67c1dd6-0c82-444e-9225-c901c7798bbea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a81053424-7c01-4da5-b905-013ecd1a707da" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_6" Guid="acd20d9c4-689a-40e0-a44c-bb6dcee05af9a" RIUTemplate="41054" SequenceNumber="6" TemplateInstance="41054_T01" UDC="Index=1;">
+    <DataInPort Name="Input" Guid="a84832322-ad40-4ee2-bff7-014d27b9e310a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_4.Output" SrcGuid="af67c1dd6-0c82-444e-9225-c901c7798bbea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a0ba46fb0-8473-4135-be72-5feceafd1a13a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_7" Guid="a48f6bc7e-3a18-4078-89fc-2aba8a732af9a" RIUTemplate="41004" SequenceNumber="7" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="afbdbccad-6f40-40b1-9e65-5cac5fa8e773a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_6.Output" SrcGuid="a0ba46fb0-8473-4135-be72-5feceafd1a13a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a773afbe7-ea33-4f21-bd67-52001af7950aa" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_8" Guid="a391575e6-420c-40b4-85f1-4a90abcaedc9a" RIUTemplate="41065" SequenceNumber="8" TemplateInstance="41065_T01" UDC="Logic=2;Acknowledge Time=0;Hold Time=0;">
+    <DataInPort Name="Input_1" Guid="a3d04009a-b55b-4067-836f-589e84110f7fa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_5.Output" SrcGuid="a81053424-7c01-4da5-b905-013ecd1a707da" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="ac2e2e731-0998-438c-848a-f317806e8d7aa" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_7.Output" SrcGuid="a773afbe7-ea33-4f21-bd67-52001af7950aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a398cd9d0-0383-451f-8871-c2cbecd17623a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_9" Guid="a8c991f32-d800-4d9d-aa25-76bb903e3962a" RIUTemplate="41039" SequenceNumber="9" TemplateInstance="41039_T01" UDC="FT Treatment=1;">
+    <DataInPort Name="Input" Guid="aa3bc464b-f9b7-4524-bfab-301c31a202bba" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_8.Output" SrcGuid="a398cd9d0-0383-451f-8871-c2cbecd17623a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="aa1e06d2e-96e1-4896-b778-6ad75255a13aa" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_10" Guid="aeaab25aa-0e85-4716-a2dc-a900a9bffc5aa" RIUTemplate="41000" SequenceNumber="10" TemplateInstance="41000_T01" UDC="Logic criteria=0xFFFEh;Acknowledge time=0;Hold time=0;">
+    <DataInPort Name="Input_1" Guid="acc63caa9-f3e6-44be-92ef-179014253fdba" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_9.Validity_Parameter" SrcGuid="aa1e06d2e-96e1-4896-b778-6ad75255a13aa" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a4272f551-3c16-4b40-96f5-1050b5fefeeaa" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_11.Output" SrcGuid="a7c71d8f9-feac-461a-99b5-1c01f340e63aa" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="adba0e855-0967-48d1-9bcc-34299ecfc6a5a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.DIS1_ZERO_NO" SrcGuid="a2760b0d8-a3b3-4b8f-851f-1ed32e30d6dea" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="ac8b641b2-1f20-40ef-81aa-1d3bc35adaf9a" DataFormatType="DIS" ParameterSize="1" RIULabel="d">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.DIS1_ZERO_NO" SrcGuid="a2760b0d8-a3b3-4b8f-851f-1ed32e30d6dea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a8f06f777-33e9-45a1-9896-b7af38bec9a9a" DataFormatType="DIS" ParameterSize="1" RIULabel="e" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_11" Guid="a5594c091-8cde-412b-8c11-c019cb02d172a" RIUTemplate="41043" SequenceNumber="11" TemplateInstance="41043_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Data" Guid="a33f499a8-a43f-4404-83af-b23833f9f4c7a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_10.Output" SrcGuid="a8f06f777-33e9-45a1-9896-b7af38bec9a9a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="a43d32ed3-7bdc-4293-9202-385cd0b432b1a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.DIS1_ONE_NO" SrcGuid="a81d7acfc-bb71-460f-9d1e-a3619e7a6a77a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a7c71d8f9-feac-461a-99b5-1c01f340e63aa" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_12" Guid="affa04326-cb01-45a4-8037-0b1e5e9e1929a" RIUTemplate="41043" SequenceNumber="12" TemplateInstance="41043_T01" UDC="True Method=1;False Method=1;">
+    <DataInPort Name="Data" Guid="a5da62b83-9796-4e9e-8dfb-3b0c6a371ba6a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_8.Output" SrcGuid="a398cd9d0-0383-451f-8871-c2cbecd17623a" />
+    </DataInPort>
+    <DataInPort Name="Validity_Parameter" Guid="a68d75c05-5436-4fdb-b96b-6d7e712e76b9a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_TCQ_Embeddedfunction1.INSTANCE_10.Output" SrcGuid="a8f06f777-33e9-45a1-9896-b7af38bec9a9a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aba915e33-9ca2-443a-9fb3-03faa89f28e0a" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+</EmbFcn>

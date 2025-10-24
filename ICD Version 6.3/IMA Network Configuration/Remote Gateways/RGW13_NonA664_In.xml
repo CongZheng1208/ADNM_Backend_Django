@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<RemoteGateway Name="RGW13_NonA664_In" Guid="ad9e9b74d-ab5a-4ebc-a27e-57803b9f0807a" XsdVersion="8.8" Hardware="RDIU_13">
+  <AnalogPort Name="piAnalog_40022_A01_HF_RFAN1" Guid="a6df90f3b-76be-49a4-ba76-32c68ca7d44ea" Direction="Destination" Physical="RDIU_13.40022_A01" RIUTemplate="40022" SamplePeriod="10" UDC="Confirmation period=1;Status inversion=2">
+    <Dataflow_Ref SrcName="HF_RFAN1.poDISC_Fault" SrcGuid="a70d4ed5a-dc45-467c-bd72-ad00c7de7860a" />
+  </AnalogPort>
+  <HFSamplingPort Name="poHFS_DISPLAY_IDU_Msg1_1" Guid="a29f8be77-47f8-4d78-99be-93ba0c13e493a" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="40">
+    <A664Message Name="A664Msg_DISPLAY_IDU_Msg1_1" Guid="a9c01c032-3f79-444e-8f7b-5176add8b155a" EdeEnable="True" MessageOverhead="32" MessagePad="31" MessageSize="12" MsgDataProtocolType="Parametric data" SubVLID="2" TransmissionIntervalMinimum="40" VLID="33693">
+      <DS Name="FSS1" Guid="acf680817-9374-462d-ad45-6ed84197d1eda" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a5a78d23d-0fc2-493b-a660-e873f2a2bb2ea" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" />
+      </DS>
+      <DS Name="DS1" Guid="ab7e8ba3a-11ab-479a-b2b8-78b6b0218808a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Status" Guid="a9dda1778-880f-4d5f-a681-95bb190cb2a3a" BitOffsetWithinDS="0" DataFormatType="DIS" ParameterSize="1" TransmissionIntervalMinimum="40">
+          <Copy_Ref SrcName="HF_RFAN1.DISC_Fault.Status" SrcGuid="a23dbcc8a-25d4-4b18-8181-dc378f6e4694a" />
+          <Gw_Pub_Ref DestName="HF_IDUCENTER.DISC_Fault_1" DestGuid="a8710b8a7-d8bc-48f1-874c-b8d2eb337e94a" />
+          <Gw_Pub_Ref DestName="HF_IDULEFTINBOARD.DISC_Fault_1" DestGuid="a1e0c445a-6d23-41a0-96b5-67cb674e6854a" />
+          <Gw_Pub_Ref DestName="HF_IDULEFTOUTBOARD.DISC_Fault_1" DestGuid="a988ca39d-14fb-459c-9a2f-04c1642f7365a" />
+          <Gw_Pub_Ref DestName="HF_IDURIGHTINBOARD.DISC_Fault_1" DestGuid="af5d329ce-da17-4b16-a3d2-0217461afba4a" />
+          <Gw_Pub_Ref DestName="HF_IDURIGHTOUTBOARD.DISC_Fault_1" DestGuid="a7cb76ede-f3ed-4e7f-8fc9-7ef3e9255b31a" />
+        </DP>
+      </DS>
+    </A664Message>
+    <Gateway_Ref SrcName="RGW13_NonA664_In.piAnalog_40022_A01_HF_RFAN1" SrcGuid="a6df90f3b-76be-49a4-ba76-32c68ca7d44ea" />
+  </HFSamplingPort>
+  <HFSamplingPort Name="poHFS_IS_Msg2_1" Guid="acaca6d1f-26c5-4a03-98d5-b7e26e4e79b2a" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="40">
+    <A664Message Name="A664Msg_IS_Msg2_1" Guid="ad6d6cac4-65bf-4df9-a369-7afc3f50d661a" EdeEnable="True" MessageOverhead="32" MessagePad="31" MessageSize="12" MsgDataProtocolType="Parametric data" SubVLID="2" TransmissionIntervalMinimum="40" VLID="33125">
+      <DS Name="FSS1" Guid="a1688b66a-e256-4f69-b442-d40eacb1a7cea" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a31244492-76e3-479c-9a8a-db179549788aa" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" />
+      </DS>
+      <DS Name="DS1" Guid="adceb3766-854f-4ec9-919d-59f9cfe21be0a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Status" Guid="ab9f9a013-7aac-495d-9d01-bd92d5c32991a" BitOffsetWithinDS="0" DataFormatType="DIS" ParameterSize="1" TransmissionIntervalMinimum="40">
+          <Copy_Ref SrcName="HF_RFAN1.DISC_Fault.Status" SrcGuid="a23dbcc8a-25d4-4b18-8181-dc378f6e4694a" />
+          <Gw_Pub_Ref DestName="HF_GIPC_A664_CH1.HF_RFAN1_DISC_Fault_Status" DestGuid="ae004f16e-be4a-4569-b3e1-c8cf173b540fa" />
+        </DP>
+      </DS>
+    </A664Message>
+    <Gateway_Ref SrcName="RGW13_NonA664_In.piAnalog_40022_A01_HF_RFAN1" SrcGuid="a6df90f3b-76be-49a4-ba76-32c68ca7d44ea" />
+  </HFSamplingPort>
+  <HFSamplingPort Name="poHFS_RGW_Daisy_Chain_1" Guid="a52ad1d43-ae81-4085-a282-89fd9bb27896a" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="10">
+    <A664Message Name="A664Msg_RGW_Daisy_Chain_1" Guid="a591ae4d7-a7e2-4fab-b8e2-8f73491cf96fa" EdeEnable="True" MessageOverhead="32" MessagePad="31" MessageSize="12" MsgDataProtocolType="Parametric data" SubVLID="2" TransmissionIntervalMinimum="10" VLID="33464">
+      <DS Name="FSS1" Guid="a7354af3c-db60-4d2f-a481-ab1ddeba25e4a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1" Guid="a7db46fdb-3854-4852-b83e-de1f70096b35a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" />
+      </DS>
+      <DS Name="DS1" Guid="ade263943-f69c-43e1-ad80-7f93c6f4f834a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Status" Guid="a596139a6-71b7-4dca-a161-7d84a7d7e019a" BitOffsetWithinDS="0" DataFormatType="DIS" ParameterSize="1" TransmissionIntervalMinimum="10">
+          <Copy_Ref SrcName="HF_RFAN1.DISC_Fault.Status" SrcGuid="a23dbcc8a-25d4-4b18-8181-dc378f6e4694a" />
+        </DP>
+      </DS>
+    </A664Message>
+    <Gateway_Ref SrcName="RGW13_NonA664_In.piAnalog_40022_A01_HF_RFAN1" SrcGuid="a6df90f3b-76be-49a4-ba76-32c68ca7d44ea" />
+  </HFSamplingPort>
+</RemoteGateway>

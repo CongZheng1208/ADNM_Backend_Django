@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_INFO_Embeddedfunction2" Guid="a18c703e6-1147-4c4d-a251-2cf16a5c248da" XsdVersion="8.8" ChangeAuthority="UnknownOwner" Hardware="RDIU_05" UpdatePeriod="20">
+  <DesignConstant Name="DIS1_ZERO_ND" Guid="a5619582d-1958-42b4-8757-b022e129b0c6a" DataFormatType="DIS" ParameterSize="1" />
+  <DataInPort Name="FCM1_LASC_LOC_ANT_Switch1" Guid="afc7dbdba-20c2-4a78-9fb0-fcb48efdcb62a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="HF_FCM_1.FCS_Output_Data_AF20.DS14.Antenna_Switch_1_Command" SrcGuid="a4c013761-5c0d-4479-8594-015091bc8387a" />
+  </DataInPort>
+  <DataInPort Name="FCM2_LASC_LOC_ANT_Switch1" Guid="a954000e5-b167-429f-9cf8-3cb2bbba70f3a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="HF_FCM_2.FCS_Output_Data_AF20.DS14.Antenna_Switch_1_Command" SrcGuid="ae0f83fca-03ab-41c7-b43a-8a628c439767a" />
+  </DataInPort>
+  <DataInPort Name="FCM3_LASC_LOC_ANT_Switch1" Guid="a390c40e0-d2eb-4d94-b7d6-8563bb352890a" DataFormatType="DIS" ParameterSize="1">
+    <Emb_Ref SrcName="HF_FCM_3.FCS_Output_Data_AF20.DS14.Antenna_Switch_1_Command" SrcGuid="aeb4b543c-cfc9-4b4d-99ed-7d51bdd8e1f1a" />
+  </DataInPort>
+  <DataOutPort Name="INFOAPP_R_LocSwitchControl_L_OUT" Guid="a7ea8d3b3-fec3-4833-b8d8-90f03eee6208a" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.INSTANCE_1.Output" SrcGuid="a04cfda4b-f95b-45a7-8d09-a6cca5b901cca" />
+  </DataOutPort>
+  <DataOutPort Name="INFOAPP_L_LocSwitchControl_L_OUT" Guid="a4116f00a-fe2b-4139-8aff-9b5c15f74174a" DataFormatType="DIS" ParameterSize="1">
+    <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.INSTANCE_7.Output" SrcGuid="ad9d5f75d-a2a3-4648-ae00-755b22ceb221a" />
+  </DataOutPort>
+  <TransFcn Name="INSTANCE_1" Guid="a506d4ad0-219e-47bd-b1c6-4f1fa30ced8ea" RIUTemplate="41068" SequenceNumber="4" TemplateInstance="41068_T01" UDC="Selection Mode=1;">
+    <DataInPort Name="Input_1" Guid="ae34eb8f0-fb14-4d9f-abe9-eb0ef1f486efa" DataFormatType="DIS" ParameterSize="1" RIULabel="a01">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.FCM1_LASC_LOC_ANT_Switch1" SrcGuid="afc7dbdba-20c2-4a78-9fb0-fcb48efdcb62a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a41151648-a806-4cfe-9049-beafcb817f5ea" DataFormatType="DIS" ParameterSize="1" RIULabel="a02">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.FCM2_LASC_LOC_ANT_Switch1" SrcGuid="a954000e5-b167-429f-9cf8-3cb2bbba70f3a" />
+    </DataInPort>
+    <DataInPort Name="Input_3" Guid="ad86b4f6e-8a82-4011-a2d2-8c7e6012e608a" DataFormatType="DIS" ParameterSize="1" RIULabel="a03">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.FCM3_LASC_LOC_ANT_Switch1" SrcGuid="a390c40e0-d2eb-4d94-b7d6-8563bb352890a" />
+    </DataInPort>
+    <DataInPort Name="Input_4" Guid="a6108e7c8-5481-48d7-ac1a-a0c720c2adc5a" DataFormatType="DIS" ParameterSize="1" RIULabel="a04">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.DIS1_ZERO_ND" SrcGuid="a5619582d-1958-42b4-8757-b022e129b0c6a" />
+    </DataInPort>
+    <DataInPort Name="Select_1" Guid="acd4e56f5-9b27-4e91-921a-cd5c8060d9a1a" DataFormatType="DIS" ParameterSize="1" RIULabel="b01">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.INSTANCE_2.Validity_Parameter" SrcGuid="aef71b542-9d01-4b41-b3f1-e0d4fcb335caa" />
+    </DataInPort>
+    <DataInPort Name="Select_2" Guid="a8952749b-a020-4463-bf16-75a6dfe9f146a" DataFormatType="DIS" ParameterSize="1" RIULabel="b02">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.INSTANCE_3.Validity_Parameter" SrcGuid="a840190ed-17a1-4215-84d5-b68a39011d80a" />
+    </DataInPort>
+    <DataInPort Name="Select_3" Guid="a99329a60-1016-4b04-ba2d-f0c19f13e4daa" DataFormatType="DIS" ParameterSize="1" RIULabel="b03">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.INSTANCE_4.Validity_Parameter" SrcGuid="aa40cff54-b5c9-4855-b0df-ca2c3081e330a" />
+    </DataInPort>
+    <DataInPort Name="Select_4" Guid="a29c4c0a3-0aa0-4783-97ce-8803889e673aa" DataFormatType="DIS" ParameterSize="1" RIULabel="b04">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.DIS1_ZERO_ND" SrcGuid="a5619582d-1958-42b4-8757-b022e129b0c6a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a04cfda4b-f95b-45a7-8d09-a6cca5b901cca" DataFormatType="DIS" ParameterSize="1" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_2" Guid="a6665c289-4e7e-421a-9dec-f100e2c72b95a" RIUTemplate="41039" SequenceNumber="1" TemplateInstance="41039_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="aa39cb6da-ef49-4de2-bb8e-86eadf4930dda" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.FCM1_LASC_LOC_ANT_Switch1" SrcGuid="afc7dbdba-20c2-4a78-9fb0-fcb48efdcb62a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="aef71b542-9d01-4b41-b3f1-e0d4fcb335caa" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_3" Guid="a0ad81f97-f2c4-4c33-b70b-56e0e89e7b1ea" RIUTemplate="41039" SequenceNumber="2" TemplateInstance="41039_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="ae48362ed-d973-4a12-b6da-128f3b1d5b16a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.FCM2_LASC_LOC_ANT_Switch1" SrcGuid="a954000e5-b167-429f-9cf8-3cb2bbba70f3a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="a840190ed-17a1-4215-84d5-b68a39011d80a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_4" Guid="aa78e1b5e-2675-4a25-9bc9-72606baa2b03a" RIUTemplate="41039" SequenceNumber="3" TemplateInstance="41039_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="a24d45f43-f1e4-4d15-bdc9-d020cebdc574a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.FCM3_LASC_LOC_ANT_Switch1" SrcGuid="a390c40e0-d2eb-4d94-b7d6-8563bb352890a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="aa40cff54-b5c9-4855-b0df-ca2c3081e330a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="INSTANCE_7" Guid="ae4b1329f-26c3-45eb-8a4c-bab9a69234bda" RIUTemplate="41004" SequenceNumber="5" TemplateInstance="41004_T01" UDC="Output Inversion=1;">
+    <DataInPort Name="Input" Guid="aa313a4e1-a68d-4dbe-adac-b143947ede70a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_INFO_Embeddedfunction2.INSTANCE_1.Output" SrcGuid="a04cfda4b-f95b-45a7-8d09-a6cca5b901cca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ad9d5f75d-a2a3-4648-ae00-755b22ceb221a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+</EmbFcn>

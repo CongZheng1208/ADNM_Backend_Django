@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<EmbFcn Name="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE" Guid="a7bd10afa-d75d-45df-a8c0-c3d5b1080258a" XsdVersion="8.8" Hardware="RDIU_15" UpdatePeriod="1280">
+  <DesignConstant Name="DIS1_ONE_NO" Guid="a8cb52025-9cd4-417b-a1c5-1e26d7e734b3a" DataFormatType="DIS" ParameterSize="1" />
+  <DesignConstant Name="BYTE8_ZERO_NO" Guid="a82000859-5977-4af0-9893-632aee9d16e7a" DataFormatType="OPAQUE" ParameterSize="8" />
+  <DataInPort Name="TIME_SECONDS_INPUT" Guid="a7b08d609-567b-4d9e-a0bf-4f06a2c8d79ea" DataFormatType="UBNR" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_3.UTC_Seconds" SrcGuid="a24555414-c416-4dc9-ab8c-5d455839136fa" />
+  </DataInPort>
+  <DataInPort Name="TIME_MINUTES_INPUT" Guid="a79b22eb4-0e77-496d-bac4-1c4566e4db9ea" DataFormatType="UBNR" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_3.UTC_Minutes" SrcGuid="a9a59106f-503e-4977-868d-8e7644d48221a" />
+  </DataInPort>
+  <DataInPort Name="TIME_HOURS_INPUT" Guid="abb87e3d0-99f4-4ff2-8eab-e091caa66d1fa" DataFormatType="UBNR" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_3.UTC_Hours" SrcGuid="a3d98037e-937a-4c75-83fd-732a0a5aa29da" />
+  </DataInPort>
+  <DataInPort Name="UTC_DAYS_INPUT" Guid="aa5ba3ef6-469a-4e50-9776-0d8ee75341e4a" DataFormatType="UBNR" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_3.UTC_Days" SrcGuid="a0319e51b-e646-41ff-a6d7-a2b086c7ac8fa" />
+  </DataInPort>
+  <DataInPort Name="UTC_MONTHS_INPUT" Guid="a24d3a0e2-4a33-4205-baaa-f458faedd448a" DataFormatType="UBNR" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_3.UTC_Months" SrcGuid="acb34dd10-4845-43ec-a190-cf6a83683b9da" />
+  </DataInPort>
+  <DataInPort Name="UTC_YEARS_INPUT" Guid="a0edbb988-4f0b-4b6f-b900-e60602b20de4a" DataFormatType="UBNR" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_3.UTC_Years" SrcGuid="a5ace6dc0-2a7b-43d4-aa06-9197a63c662fa" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_1_INPUT" Guid="a0bfb30ab-979f-44a9-be1e-67616a5a2ffea" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_1" SrcGuid="a9c7e37b6-7880-43b1-81dd-9b685c7e5508a" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_2_INPUT" Guid="a46cf5f28-337e-4599-bc16-e3aac164ae2ca" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_2" SrcGuid="a5b51d846-c357-48be-84b6-a541d66184b4a" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_3_INPUT" Guid="aea3f67f6-4847-4908-b15d-b73df2dd31f7a" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_3" SrcGuid="a5a0206f2-e4b3-4395-a9d1-4f9b287c814ca" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_4_INPUT" Guid="a19c6971d-c4f1-470c-a744-7e9708761e4ea" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_4" SrcGuid="aeb26cad1-2297-4176-b228-7dbdb4c16c5ea" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_5_INPUT" Guid="ae65132cb-7079-4712-aa73-726b336f5108a" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_5" SrcGuid="a30908877-f71c-425e-86ac-359645c1010aa" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_6_INPUT" Guid="a210e7d7c-34b9-461b-a8eb-57ed922dc9f9a" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_6" SrcGuid="aea0f1676-13f0-4f16-b61d-fd208561159ba" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_7_INPUT" Guid="ab0c363a8-a4d6-45bb-ac56-a73b5b5cd92ea" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_7" SrcGuid="ad40aae6a-884f-4513-9913-a05fe4cf0df2a" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_8_INPUT" Guid="a9fde1b3d-26d6-4765-b4b4-04359a3bc604a" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_8" SrcGuid="a110d0fd7-9278-4cf5-b7cc-663323341ccda" />
+  </DataInPort>
+  <DataInPort Name="AC_REG_CHAR_9_INPUT" Guid="a4c02aa03-026b-41dd-b3fa-140ddf431791a" DataFormatType="ISO-5" ParameterSize="8">
+    <Emb_Ref SrcName="HF_AHMUINSTANCE.Aircraft_Status_Msg.DS_5.Reg_Num_Char_9" SrcGuid="ae793a0d8-d5f6-43ee-b4f4-27fcebfdf7dda" />
+  </DataInPort>
+  <DataOutPort Name="TIME_SECONDS" Guid="a1755eb8d-cfc2-4a24-b3d1-b3940858ce7ca" DataFormatType="OPAQUE" ParameterSize="8">
+    <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.SET_TIME_SECONDS_VALIDITY.Output" SrcGuid="aef1c434c-8db5-4343-8cad-b729e4551448a" />
+  </DataOutPort>
+  <DataOutPort Name="TIME_MINUTES" Guid="a54d25dda-5644-45a7-8dc3-efe6a4e71927a" DataFormatType="OPAQUE" ParameterSize="8">
+    <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.SET_TIME_MINUTES_VALIDITY.Output" SrcGuid="a1f2cb757-44ba-4f7f-b5a8-3d0030cd6e1aa" />
+  </DataOutPort>
+  <DataOutPort Name="TIME_HOURS" Guid="a6975abb2-2b93-4f62-a814-9376dcdddbd5a" DataFormatType="OPAQUE" ParameterSize="8">
+    <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.SET_TIME_HOURS_VALIDITY.Output" SrcGuid="ac26651f9-7f72-4ca0-a8cf-bdd104a965e8a" />
+  </DataOutPort>
+  <DataOutPort Name="DATE_DAY" Guid="ae0d776a8-345a-4c15-8663-5994771b2aeda" DataFormatType="OPAQUE" ParameterSize="8">
+    <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.SET_DATE_DAY_VALIDITY.Output" SrcGuid="a17c55f7e-fa55-4731-b0a2-f5f7e7ecbd68a" />
+  </DataOutPort>
+  <DataOutPort Name="DATE_MONTH" Guid="aaaa3b470-fac5-4488-8a23-cb73d7667b4ea" DataFormatType="OPAQUE" ParameterSize="8">
+    <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.SET_DATE_MONTH_VALIDITY.Output" SrcGuid="a50de105a-2dcc-430e-b4b1-5d72623d9acea" />
+  </DataOutPort>
+  <DataOutPort Name="DATE_YEAR" Guid="a7f562a19-6539-4088-874c-d89e0396e4eba" DataFormatType="OPAQUE" ParameterSize="8">
+    <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.SET_DATE_YEAR_VALIDITY.Output" SrcGuid="af470aede-6d75-4c52-a734-5fed92c00fbba" />
+  </DataOutPort>
+  <DataOutPort Name="AC_REGISTRATION" Guid="a0f4ae571-5fd7-4760-baa1-a59557ac401ba" DataFormatType="OPAQUE" ParameterSize="72">
+    <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.SET_AC_REGISTRATION_VALIDITY.Output" SrcGuid="a531017ca-6c57-45d1-acc8-3a7074e9a9e1a" />
+  </DataOutPort>
+  <TransFcn Name="GET_TIME_SECONDS_VALIDITY" Guid="ab12a6d9b-d54d-4fd3-97dd-2d89ef7ea1dba" RIUTemplate="41040" SequenceNumber="1" TemplateInstance="41040_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="a0a6fe366-aa40-49f4-bdae-d44b694f5fd6a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_SECONDS_INPUT" SrcGuid="a7b08d609-567b-4d9e-a0bf-4f06a2c8d79ea" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="a452324db-68c3-4ef1-af1f-473aeabf763ba" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_TIME_SECONDS_VALIDITY" Guid="a3747075e-e27a-4212-918f-227570eda420a" RIUTemplate="41044" SequenceNumber="4" TemplateInstance="41044_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="a983084df-bb55-42b6-b046-497a272cc326a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_SECONDS_FRESHNESS_TIMEOUT_INVERTED.Output" SrcGuid="ab7eecf3b-ff35-4488-8bd0-85fad4ab51c7a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="a541fd293-eeff-4841-b541-a7b10a2f882aa" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_SECONDS_INPUT" SrcGuid="a7b08d609-567b-4d9e-a0bf-4f06a2c8d79ea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aef1c434c-8db5-4343-8cad-b729e4551448a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="GET_TIME_MINUTES_VALIDITY" Guid="a6f49a3bb-d02d-4990-8a3c-e5f2e09064a5a" RIUTemplate="41040" SequenceNumber="5" TemplateInstance="41040_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="aff94ac77-67a1-4449-bbd8-7dcccdd989fca" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_MINUTES_INPUT" SrcGuid="a79b22eb4-0e77-496d-bac4-1c4566e4db9ea" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="a2eea6cb2-89a0-4424-8a7b-047e747fd922a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_TIME_MINUTES_VALIDITY" Guid="ac5ddbb23-67cc-474f-8626-8159b1cbdb55a" RIUTemplate="41044" SequenceNumber="8" TemplateInstance="41044_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="aad79c8d5-eed3-4032-8d43-b025aa4fe10aa" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_MINUTES_FRESHNESS_TIMEOUT_INVERTED.Output" SrcGuid="a2f9f3056-9efc-4ca8-b4c8-01b88d54b19ca" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="ade458f1a-8ea8-4519-b713-7ed1e8989f3fa" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_MINUTES_INPUT" SrcGuid="a79b22eb4-0e77-496d-bac4-1c4566e4db9ea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a1f2cb757-44ba-4f7f-b5a8-3d0030cd6e1aa" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="GET_TIME_HOURS_VALIDITY" Guid="afcfd7690-417a-446c-9804-bdbd1ec2da52a" RIUTemplate="41040" SequenceNumber="9" TemplateInstance="41040_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="a8eacf605-7462-4e9c-8952-3c32236a2843a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_HOURS_INPUT" SrcGuid="abb87e3d0-99f4-4ff2-8eab-e091caa66d1fa" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="ae309372b-c18d-486e-98e7-c80a993eaffea" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_TIME_HOURS_VALIDITY" Guid="afda967d7-2dbb-4a8d-af54-8035cc3c97b0a" RIUTemplate="41044" SequenceNumber="12" TemplateInstance="41044_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="aa3983fa3-b9f1-4481-90f8-c2948d0ca12ea" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_HOURS_FRESHNESS_TIMEOUT_INVERTED.Output" SrcGuid="a02fa3684-fd0f-457a-80d0-28a2a68af919a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="ad3171f8c-5bcb-4383-969c-f8af1086a715a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_HOURS_INPUT" SrcGuid="abb87e3d0-99f4-4ff2-8eab-e091caa66d1fa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ac26651f9-7f72-4ca0-a8cf-bdd104a965e8a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="GET_DATE_DAYS_VALIDITY" Guid="a03f2ca7b-0012-443f-8fcf-87e00d0e9192a" RIUTemplate="41040" SequenceNumber="13" TemplateInstance="41040_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="a3ad4e200-e4ba-4f8a-a66b-a455b4328a31a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.UTC_DAYS_INPUT" SrcGuid="aa5ba3ef6-469a-4e50-9776-0d8ee75341e4a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="aa30bfdd6-3dc9-42c3-8fa1-832b14400be4a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_DATE_DAY_VALIDITY" Guid="a9b9db1a8-2adf-478e-be3d-7db24b5c40afa" RIUTemplate="41044" SequenceNumber="16" TemplateInstance="41044_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="a373b8ee4-2006-46bf-bb30-d01133e0487ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DATE_DAYS_FRESHNESS_TIMEOUT_INVERTED.Output" SrcGuid="a46a66c0e-8864-4a9f-994e-a4203b2bb10ca" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="ac6075e2d-7d84-4fa5-b081-ddedb29592b1a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.UTC_DAYS_INPUT" SrcGuid="aa5ba3ef6-469a-4e50-9776-0d8ee75341e4a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a17c55f7e-fa55-4731-b0a2-f5f7e7ecbd68a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="GET_DATE_MONTHS_VALIDITY" Guid="a55eca193-3c92-47e0-b992-48a4c8b212efa" RIUTemplate="41040" SequenceNumber="17" TemplateInstance="41040_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="ab010de01-1160-457c-9c13-51f148c9e0a8a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.UTC_MONTHS_INPUT" SrcGuid="a24d3a0e2-4a33-4205-baaa-f458faedd448a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="aa1ff8075-3d30-4f14-938f-9d7bf17030f2a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_DATE_MONTH_VALIDITY" Guid="a61ec4ae4-66ef-413d-a53e-c98bc4487d52a" RIUTemplate="41044" SequenceNumber="20" TemplateInstance="41044_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="ae2859151-e374-4b55-8a1c-607921df8d8aa" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DATE_MONTHS_FRESHNESS_TIMEOUT_INVERTED.Output" SrcGuid="aeb401646-941f-41bf-9dc8-750aa7e46db2a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="a84c15d30-ae19-4d66-88b0-ca0f76acf2c1a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.UTC_MONTHS_INPUT" SrcGuid="a24d3a0e2-4a33-4205-baaa-f458faedd448a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a50de105a-2dcc-430e-b4b1-5d72623d9acea" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="GET_DATE_YEARS_VALIDITY" Guid="a49aa7569-8470-470b-8a40-044cf73b1e66a" RIUTemplate="41040" SequenceNumber="21" TemplateInstance="41040_T01" UDC="FT Treatment=0;">
+    <DataInPort Name="Input" Guid="a5d747ba0-3072-4b93-9ee1-082c899e9053a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.UTC_YEARS_INPUT" SrcGuid="a0edbb988-4f0b-4b6f-b900-e60602b20de4a" />
+    </DataInPort>
+    <DataOutPort Name="Validity_Parameter" Guid="ae8ccb0bc-2b52-4ea7-8b6e-90602248974ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="SET_DATE_YEAR_VALIDITY" Guid="a377874ed-f073-418a-a38f-9f18f2791d97a" RIUTemplate="41044" SequenceNumber="24" TemplateInstance="41044_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="a8cf24eed-00d3-49a6-a1cf-97c0207b297fa" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DATE_YEARS_FRESHNESS_TIMEOUT_INVERTED.Output" SrcGuid="a0cc116e8-ad32-4bc8-8d77-8ff12b013ad1a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="af345a6e7-0eb4-4927-9118-ad1ab0672994a" DataFormatType="UBNR" ParameterSize="8" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.UTC_YEARS_INPUT" SrcGuid="a0edbb988-4f0b-4b6f-b900-e60602b20de4a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="af470aede-6d75-4c52-a734-5fed92c00fbba" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_ZERO_AND_CHAR_1" Guid="a5b1f587a-f31c-4e62-8c22-c0e31695bb52a" RIUTemplate="41052" SequenceNumber="25" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="a1111524e-5137-4c01-8ae4-f2942451d184a" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_1_INPUT" SrcGuid="a0bfb30ab-979f-44a9-be1e-67616a5a2ffea" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="adb94a51a-fb04-4533-8ac4-61904204dbd0a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.BYTE8_ZERO_NO" SrcGuid="a82000859-5977-4af0-9893-632aee9d16e7a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a17d4f260-a350-4e47-957a-21863e0291c4a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_CHAR_2_CHAR_3" Guid="aade9db7b-f3ac-4f53-a077-ac040583006da" RIUTemplate="41052" SequenceNumber="26" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="a3ba23631-6342-46df-957f-cdd0901a769ca" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_3_INPUT" SrcGuid="aea3f67f6-4847-4908-b15d-b73df2dd31f7a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a53b2aac8-1e04-455b-a5f1-22d8f11cc482a" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_2_INPUT" SrcGuid="a46cf5f28-337e-4599-bc16-e3aac164ae2ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a9695402d-ed2d-45ba-80e8-14974af4bc0da" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_ZERO_AND_CHAR_4" Guid="af0327a96-edbd-4029-bd1f-3f0bfa41247ea" RIUTemplate="41052" SequenceNumber="27" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="af62ad692-d6a9-4423-ab11-7134088ab4dea" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_4_INPUT" SrcGuid="a19c6971d-c4f1-470c-a744-7e9708761e4ea" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="ae0a75a17-6908-4154-be54-0ae7f6d31f58a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.BYTE8_ZERO_NO" SrcGuid="a82000859-5977-4af0-9893-632aee9d16e7a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a0f7ca171-d3ca-44f9-a3d8-079664823c3da" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_CHAR_5_CHAR_6" Guid="ac585d98c-e0df-400f-962a-310b25b0f4e9a" RIUTemplate="41052" SequenceNumber="28" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="aae3d4b81-31f7-49c8-9d4e-7a7185c111c4a" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_6_INPUT" SrcGuid="a210e7d7c-34b9-461b-a8eb-57ed922dc9f9a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a133d9996-3395-4d94-9193-35b125a69d8ea" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_5_INPUT" SrcGuid="ae65132cb-7079-4712-aa73-726b336f5108a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aff4a6e85-1314-4370-b661-cd58ae9002c5a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_ZERO_AND_CHAR_7" Guid="a9a7343b1-ac24-4ee9-96b7-e3b6f744a3cea" RIUTemplate="41052" SequenceNumber="29" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="a7e3dbea3-015e-4a40-ad48-d59a5c0825dba" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_7_INPUT" SrcGuid="ab0c363a8-a4d6-45bb-ac56-a73b5b5cd92ea" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a7924f1c6-165c-48a1-9c9e-058034eec458a" DataFormatType="OPAQUE" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.BYTE8_ZERO_NO" SrcGuid="a82000859-5977-4af0-9893-632aee9d16e7a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a6185f85d-28d5-483f-99fc-9e622d8e148ba" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_CHAR_8_CHAR_9" Guid="ad9e9930f-3313-47a1-ae35-0e4ddf262646a" RIUTemplate="41052" SequenceNumber="30" TemplateInstance="41052_T01">
+    <DataInPort Name="Input_1" Guid="a7a4bbdae-b425-4bae-a832-f6b83882cff0a" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_9_INPUT" SrcGuid="a4c02aa03-026b-41dd-b3fa-140ddf431791a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a1e0f7876-d154-472b-92c4-8596125cefe8a" DataFormatType="ISO-5" ParameterSize="8" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.AC_REG_CHAR_8_INPUT" SrcGuid="a9fde1b3d-26d6-4765-b4b4-04359a3bc604a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="af299f976-d813-41ad-955e-241779d74592a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_ZERO_AND_CHARS_1_TO_3" Guid="a7cef008e-e3d4-4bf9-83f5-f016550bc258a" RIUTemplate="41053" SequenceNumber="31" TemplateInstance="41053_T01">
+    <DataInPort Name="Input_1" Guid="a31684980-4070-427e-9aa2-80e14ffcc638a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_CHAR_2_CHAR_3.Output" SrcGuid="a9695402d-ed2d-45ba-80e8-14974af4bc0da" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a347f20b9-2785-464d-916d-13d839886c52a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_ZERO_AND_CHAR_1.Output" SrcGuid="a17d4f260-a350-4e47-957a-21863e0291c4a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a658cc552-659f-4b25-ab0d-373a86dc919ea" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_ZERO_AND_CHARS_4_TO_6" Guid="a093dcb01-e529-4bbf-b07c-0dae698dd585a" RIUTemplate="41053" SequenceNumber="32" TemplateInstance="41053_T01">
+    <DataInPort Name="Input_1" Guid="a7abd5877-6e56-4e19-b1f3-7dae9d96de02a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_CHAR_5_CHAR_6.Output" SrcGuid="aff4a6e85-1314-4370-b661-cd58ae9002c5a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="aab63c45c-ca9a-4122-8ad0-86cce43bdab8a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_ZERO_AND_CHAR_4.Output" SrcGuid="a0f7ca171-d3ca-44f9-a3d8-079664823c3da" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a81e865f6-1ab3-4ad6-bb14-6018da10344ea" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_ZERO_AND_CHARS_7_TO_9" Guid="ae37efb77-d1c6-48a8-b8fe-bc6eb9768d92a" RIUTemplate="41053" SequenceNumber="33" TemplateInstance="41053_T01">
+    <DataInPort Name="Input_1" Guid="a6b192e08-2f34-4ee3-b73b-98b811f5c4dca" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_CHAR_8_CHAR_9.Output" SrcGuid="af299f976-d813-41ad-955e-241779d74592a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="a69539fe7-c04a-4b5b-8c7c-880294cf8430a" DataFormatType="OPAQUE" ParameterSize="16" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_ZERO_AND_CHAR_7.Output" SrcGuid="a6185f85d-28d5-483f-99fc-9e622d8e148ba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a5fbb8ca0-ebae-4372-a557-5dba7180864aa" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="REMOVE_PREFIXED_ZERO_FROM_CHARS_1_TO_3" Guid="a920a42a2-18a2-463a-8a33-d47a8571c9e3a" RIUTemplate="41083" SequenceNumber="34" TemplateInstance="41083_T01" UDC="Offset=0;">
+    <DataInPort Name="Input" Guid="aab4bbb84-03ad-4595-92be-9c610c43cf13a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_ZERO_AND_CHARS_1_TO_3.Output" SrcGuid="a658cc552-659f-4b25-ab0d-373a86dc919ea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="afc4f09b2-9385-486a-989f-a7e9701da3a9a" DataFormatType="OPAQUE" ParameterSize="24" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="REMOVE_PREFIXED_ZERO_FROM_CHARS_4_TO_6" Guid="afcb89dbd-d100-4c6c-9b07-fd108399365aa" RIUTemplate="41083" SequenceNumber="35" TemplateInstance="41083_T01" UDC="Offset=0;">
+    <DataInPort Name="Input" Guid="ae75fd4d0-b7c1-4e1f-b75a-2d16792a0288a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_ZERO_AND_CHARS_4_TO_6.Output" SrcGuid="a81e865f6-1ab3-4ad6-bb14-6018da10344ea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a030ff200-629e-4113-8081-c3920b58d2b7a" DataFormatType="OPAQUE" ParameterSize="24" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="REMOVE_PREFIXED_ZERO_FROM_CHARS_7_TO_9" Guid="a4c87031d-4c72-49a8-8653-6270da1a837ba" RIUTemplate="41083" SequenceNumber="36" TemplateInstance="41083_T01" UDC="Offset=0;">
+    <DataInPort Name="Input" Guid="a76a90dee-4d50-4d83-ad07-6b2feb9165d4a" DataFormatType="OPAQUE" ParameterSize="32" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_ZERO_AND_CHARS_7_TO_9.Output" SrcGuid="a5fbb8ca0-ebae-4372-a557-5dba7180864aa" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a0bf9567e-396e-4abc-8cea-0f1203be529ba" DataFormatType="OPAQUE" ParameterSize="24" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_CHARS_1_TO_6" Guid="a9f3fb199-ab44-49a2-94e1-7464484c0be9a" RIUTemplate="41088" SequenceNumber="37" TemplateInstance="41088_T01">
+    <DataInPort Name="Input_1" Guid="ad409f711-03b1-4258-af5c-39fd2fa04bbaa" DataFormatType="OPAQUE" ParameterSize="24" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.REMOVE_PREFIXED_ZERO_FROM_CHARS_1_TO_3.Output" SrcGuid="afc4f09b2-9385-486a-989f-a7e9701da3a9a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="ad4e89ac4-801d-4d5e-8608-a065d61ab7d6a" DataFormatType="OPAQUE" ParameterSize="24" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.REMOVE_PREFIXED_ZERO_FROM_CHARS_4_TO_6.Output" SrcGuid="a030ff200-629e-4113-8081-c3920b58d2b7a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a96436d39-5646-47f0-9180-fb8dcf2b5392a" DataFormatType="OPAQUE" ParameterSize="48" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="COMBINE_ALL_CHARS" Guid="a156c4946-12ec-4212-9ffb-7e8c41471b8ca" RIUTemplate="41088" SequenceNumber="38" TemplateInstance="41088_T01">
+    <DataInPort Name="Input_1" Guid="a7c695b52-3d94-4fd3-9ea8-9fb050adc58da" DataFormatType="OPAQUE" ParameterSize="48" RIULabel="a01">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_CHARS_1_TO_6.Output" SrcGuid="a96436d39-5646-47f0-9180-fb8dcf2b5392a" />
+    </DataInPort>
+    <DataInPort Name="Input_2" Guid="aae776516-8ac9-4d36-b508-269262e07882a" DataFormatType="OPAQUE" ParameterSize="24" RIULabel="a02">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.REMOVE_PREFIXED_ZERO_FROM_CHARS_7_TO_9.Output" SrcGuid="a0bf9567e-396e-4abc-8cea-0f1203be529ba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="affb930af-5d36-4592-a962-ee4801d2def0a" DataFormatType="OPAQUE" ParameterSize="72" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="GET_AC_REGISTRATION_VALIDITY" Guid="a2a87f87b-1e99-4730-9ac5-cffaffb740c0a" RIUTemplate="41084" SequenceNumber="39" TemplateInstance="41084_T01" UDC="FT Treatment=0;">
+    <DataOutPort Name="Validity_Parameter" Guid="a25b68a73-da1c-49fa-9639-8f504de3d724a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+    <DataInPort Name="Input" Guid="a05c56311-007e-4ded-aa3c-088ce2df702ca" DataFormatType="OPAQUE" ParameterSize="72" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_ALL_CHARS.Output" SrcGuid="affb930af-5d36-4592-a962-ee4801d2def0a" />
+    </DataInPort>
+  </TransFcn>
+  <TransFcn Name="SET_AC_REGISTRATION_VALIDITY" Guid="a8a2b9def-17b7-42ad-b545-9119dcf022cca" RIUTemplate="41085" SequenceNumber="40" TemplateInstance="41085_T01" UDC="True Method=1;False Method=2;">
+    <DataInPort Name="Validity_Parameter" Guid="a658b03dd-e80d-437c-9454-edbea66aa96ba" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.GET_AC_REGISTRATION_VALIDITY.Validity_Parameter" SrcGuid="a25b68a73-da1c-49fa-9639-8f504de3d724a" />
+    </DataInPort>
+    <DataInPort Name="Data" Guid="a9d2cb107-e641-467c-825b-f468de7512afa" DataFormatType="OPAQUE" ParameterSize="72" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.COMBINE_ALL_CHARS.Output" SrcGuid="affb930af-5d36-4592-a962-ee4801d2def0a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a531017ca-6c57-45d1-acc8-3a7074e9a9e1a" DataFormatType="OPAQUE" ParameterSize="72" RIULabel="c" />
+  </TransFcn>
+  <TransFcn Name="TIME_SECONDS_FRESHNESS_TIMEOUT" Guid="aa857f9ef-37f6-4312-ab39-efeaa508a6c8a" RIUTemplate="41033" SequenceNumber="2" TemplateInstance="41033_T01" UDC="Timeout Value=2;Automatic Reset=1;">
+    <DataInPort Name="Run" Guid="a77f564b5-9510-4886-8b7c-e8e2c8cad8dca" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DIS1_ONE_NO" SrcGuid="a8cb52025-9cd4-417b-a1c5-1e26d7e734b3a" />
+    </DataInPort>
+    <DataInPort Name="Reset" Guid="af4736b1b-147b-4d5c-b6ba-90681f92074da" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.GET_TIME_SECONDS_VALIDITY.Validity_Parameter" SrcGuid="a452324db-68c3-4ef1-af1f-473aeabf763ba" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a4676f62d-78e5-4533-86b5-7b2483dacc49a" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="TIME_SECONDS_FRESHNESS_TIMEOUT_INVERTED" Guid="ac7f0d928-6018-4355-a7c4-cdc2629be9b3a" RIUTemplate="41004" SequenceNumber="3" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a5ec492f7-b6cb-4932-a554-b4654f456148a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_SECONDS_FRESHNESS_TIMEOUT.Output" SrcGuid="a4676f62d-78e5-4533-86b5-7b2483dacc49a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ab7eecf3b-ff35-4488-8bd0-85fad4ab51c7a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="TIME_MINUTES_FRESHNESS_TIMEOUT" Guid="a51297786-0026-4448-9d72-dbe9afd9257ea" RIUTemplate="41033" SequenceNumber="6" TemplateInstance="41033_T01" UDC="Timeout Value=2;Automatic Reset=1;">
+    <DataInPort Name="Run" Guid="a34676e09-bd46-4f6f-97e5-5f8c623ed496a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DIS1_ONE_NO" SrcGuid="a8cb52025-9cd4-417b-a1c5-1e26d7e734b3a" />
+    </DataInPort>
+    <DataInPort Name="Reset" Guid="a2eaa33d7-5a64-4955-8019-363b9e77cbc1a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.GET_TIME_MINUTES_VALIDITY.Validity_Parameter" SrcGuid="a2eea6cb2-89a0-4424-8a7b-047e747fd922a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ae5058478-7130-4afe-b0be-f298b061baf5a" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="TIME_MINUTES_FRESHNESS_TIMEOUT_INVERTED" Guid="aa37e3a40-6a6b-444f-bcfc-1cc17f4bab48a" RIUTemplate="41004" SequenceNumber="7" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a3f46eb73-32a5-4896-93cb-f7c47c40416da" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_MINUTES_FRESHNESS_TIMEOUT.Output" SrcGuid="ae5058478-7130-4afe-b0be-f298b061baf5a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a2f9f3056-9efc-4ca8-b4c8-01b88d54b19ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="TIME_HOURS_FRESHNESS_TIMEOUT" Guid="ac052b8be-ed2a-480e-b35c-b53ea81a9f21a" RIUTemplate="41033" SequenceNumber="10" TemplateInstance="41033_T01" UDC="Timeout Value=2;Automatic Reset=1;">
+    <DataInPort Name="Run" Guid="a31219209-4f4c-4db0-92ec-5b2064210c82a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DIS1_ONE_NO" SrcGuid="a8cb52025-9cd4-417b-a1c5-1e26d7e734b3a" />
+    </DataInPort>
+    <DataInPort Name="Reset" Guid="a717c0c6c-269a-4da2-b7f8-c710a0851ccfa" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.GET_TIME_HOURS_VALIDITY.Validity_Parameter" SrcGuid="ae309372b-c18d-486e-98e7-c80a993eaffea" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ae0c8ba7e-f8b6-4fac-9d87-3b40710011f3a" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="TIME_HOURS_FRESHNESS_TIMEOUT_INVERTED" Guid="ac2e2a49b-8794-43d1-b966-887270b37435a" RIUTemplate="41004" SequenceNumber="11" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a17202ff1-756f-4333-a334-7e6935bcfdc9a" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.TIME_HOURS_FRESHNESS_TIMEOUT.Output" SrcGuid="ae0c8ba7e-f8b6-4fac-9d87-3b40710011f3a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a02fa3684-fd0f-457a-80d0-28a2a68af919a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="DATE_DAYS_FRESHNESS_TIMEOUT" Guid="a148e6793-7ced-46b6-a421-89421f710567a" RIUTemplate="41033" SequenceNumber="14" TemplateInstance="41033_T01" UDC="Timeout Value=2;Automatic Reset=1;">
+    <DataInPort Name="Run" Guid="aa819eca6-7d1f-4790-a7ec-0b82d7e1be97a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DIS1_ONE_NO" SrcGuid="a8cb52025-9cd4-417b-a1c5-1e26d7e734b3a" />
+    </DataInPort>
+    <DataInPort Name="Reset" Guid="a45e1ad5f-4a35-4344-981e-e09caaca0310a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.GET_DATE_DAYS_VALIDITY.Validity_Parameter" SrcGuid="aa30bfdd6-3dc9-42c3-8fa1-832b14400be4a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="ac2a43dde-713e-48fb-a016-94f2619701c8a" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="DATE_DAYS_FRESHNESS_TIMEOUT_INVERTED" Guid="a2580b6da-efbf-4ca7-b066-bf71ba973a7ca" RIUTemplate="41004" SequenceNumber="15" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="afce77df2-38e0-4272-9bc1-dfe3c1be58daa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DATE_DAYS_FRESHNESS_TIMEOUT.Output" SrcGuid="ac2a43dde-713e-48fb-a016-94f2619701c8a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a46a66c0e-8864-4a9f-994e-a4203b2bb10ca" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="DATE_MONTHS_FRESHNESS_TIMEOUT" Guid="abe16fc36-c24b-4a00-b2bb-9a2278241154a" RIUTemplate="41033" SequenceNumber="18" TemplateInstance="41033_T01" UDC="Timeout Value=2;Automatic Reset=1;">
+    <DataInPort Name="Run" Guid="a30058399-d75f-4a4b-b0f1-116d44f82a9da" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DIS1_ONE_NO" SrcGuid="a8cb52025-9cd4-417b-a1c5-1e26d7e734b3a" />
+    </DataInPort>
+    <DataInPort Name="Reset" Guid="a55416676-8d69-4c4c-ae3f-50fbc8f9fe95a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.GET_DATE_MONTHS_VALIDITY.Validity_Parameter" SrcGuid="aa1ff8075-3d30-4f14-938f-9d7bf17030f2a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a0245d2b3-1670-4c84-bb2f-9373e6e6d4e4a" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="DATE_MONTHS_FRESHNESS_TIMEOUT_INVERTED" Guid="a8d1002de-c3ae-4c4d-9779-6e318fafc43aa" RIUTemplate="41004" SequenceNumber="19" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="aad88845b-ebaf-4906-82d0-6eadc4b3c38aa" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DATE_MONTHS_FRESHNESS_TIMEOUT.Output" SrcGuid="a0245d2b3-1670-4c84-bb2f-9373e6e6d4e4a" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="aeb401646-941f-41bf-9dc8-750aa7e46db2a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+  <TransFcn Name="DATE_YEARS_FRESHNESS_TIMEOUT" Guid="a6d901be6-d110-4435-9a37-c914a64d986aa" RIUTemplate="41033" SequenceNumber="22" TemplateInstance="41033_T01" UDC="Timeout Value=2;Automatic Reset=1;">
+    <DataInPort Name="Run" Guid="a86c40046-5990-4184-8ec2-be8f2bae5166a" DataFormatType="DIS" ParameterSize="1" RIULabel="b">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DIS1_ONE_NO" SrcGuid="a8cb52025-9cd4-417b-a1c5-1e26d7e734b3a" />
+    </DataInPort>
+    <DataInPort Name="Reset" Guid="aa93eb9de-9901-4829-a964-abb3242056a2a" DataFormatType="DIS" ParameterSize="1" RIULabel="c">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.GET_DATE_YEARS_VALIDITY.Validity_Parameter" SrcGuid="ae8ccb0bc-2b52-4ea7-8b6e-90602248974ca" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a1e96b0d8-52ab-4cc9-8cf6-787f8cf8a6bda" DataFormatType="DIS" ParameterSize="1" RIULabel="a" />
+  </TransFcn>
+  <TransFcn Name="DATE_YEARS_FRESHNESS_TIMEOUT_INVERTED" Guid="a5640264f-3998-4f76-8ab1-ead2932230f0a" RIUTemplate="41004" SequenceNumber="23" TemplateInstance="41004_T01" UDC="Output Inversion=2;">
+    <DataInPort Name="Input" Guid="a03432687-e2da-4be2-b294-1ad4a1838e9ca" DataFormatType="DIS" ParameterSize="1" RIULabel="a">
+      <Trans_Ref SrcName="EF_C919_IOS015_RDIU_15_TIME_AND_AIRCRAFT_REGISTRATION_SERVICE.DATE_YEARS_FRESHNESS_TIMEOUT.Output" SrcGuid="a1e96b0d8-52ab-4cc9-8cf6-787f8cf8a6bda" />
+    </DataInPort>
+    <DataOutPort Name="Output" Guid="a0cc116e8-ad32-4bc8-8d77-8ff12b013ad1a" DataFormatType="DIS" ParameterSize="1" RIULabel="b" />
+  </TransFcn>
+</EmbFcn>

@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponentClass Name="APP_FMS_GUIDANCE" Guid="a58c907e6-a096-484c-b054-3c3d654ba7c0a" XsdVersion="8.8" ATA="34XXXX" ComputeTime="5" Criticality="B" MemoryBssSize="3145728" MemoryDataSize="327680" MemoryPersistentBssSize="16384" MemoryPersistentDataSize="0" MemoryRoDataSize="524288" MemoryTextSize="2621440" PartitionId="103" PartitionType="APP_PARTITION" Period="50" RequiredMemorySize="12058624" SchedulePriority="0">
+  <A653SamplingPort Name="A653_IN_CCR_REDUNDANCY_RPT" Guid="a76a9ae40-a9ca-4404-ba31-63368f70f11fa" Direction="Destination" MessageSize="52" Networks="Both" RefreshPeriod="500" SamplePeriod="100">
+    <RP Name="CCR_Power_Warning_CCR" Guid="a2b47c86a-cc2a-45ac-b822-07b263182736a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="GPM_Cabinet_Position_CCR" Guid="a117f2a06-f128-4820-8445-839566816ddfa" DataFormatType="COD" ParameterSize="8" SysLatencyWCLimit="500" />
+    <RP Name="GPM_Module_Position_CCR" Guid="a54a2157c-c5a9-48c2-8506-8b3f9a5cd27da" DataFormatType="COD" ParameterSize="8" SysLatencyWCLimit="500" />
+    <RP Name="GPM_Current_RU_State" Guid="a80e118bb-5ed8-44ee-abae-fbaa26b481a1a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="CCR_Degraded_Therm_Environment" Guid="a6d20e100-6e4a-4f5e-bbe5-303b4cefbaf3a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="CCR_Degraded_Power_Mode" Guid="a5eab84ae-74b4-4bfd-8db0-f522e3e28224a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="Airframe_Type_Mismatch_Fault" Guid="a330e788d-fbd3-40d7-98b1-9befddacc1e0a" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+    <RP Name="GPM_Config_Fault" Guid="aa89bdb0a-1899-45c3-a3c2-bba81fa5b57ca" DataFormatType="DIS" ParameterSize="1" SysLatencyWCLimit="500" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_IN_FMS_STATUS" Guid="af28ba59a-4a8f-4330-8e5b-75089c888013a" Direction="Destination" MessageSize="544" Networks="Both" QueueLength="3" SamplePeriod="100">
+    <RP Name="FMS_Status" Guid="a5c0d65bd-5786-4c27-b758-cc4a0b574849a" DataFormatType="OPAQUE" ParameterSize="4096" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_LATERAL_COMMANDS" Guid="a54410eeb-6555-4a23-bb7a-424346cb5b3ea" Direction="Destination" MessageSize="1056" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="LATERAL_COMMANDS" Guid="ad590c1a7-f835-44c1-aa4e-459614fb2cd3a" DataFormatType="OPAQUE" ParameterSize="8192" SysLatencyWCLimit="150" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_FMS_MESSAGES_GUIDE" Guid="a60559107-6ba3-43fa-adec-3b18fb62f46da" Direction="Source" MessageSize="300" Networks="Both" QueueLength="2" RefreshPeriod="200">
+    <A664Message Name="MSG_FMS_Messages_GUIDE" Guid="a3f05c7c8-f5d7-4645-a2a0-296279122a1fa" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="300" MsgDataProtocolType="Other" TransmissionIntervalMinimum="200">
+      <DS Name="DS_FMS_Messages_Guid" Guid="a47e13201-a6f4-494d-b1f8-9c24c8d26fc7a" ByteOffsetWithinMsg="0" DataSetSize="300" DsDataProtocolType="Parametric data">
+        <DP Name="FMS_Messages_Guid" Guid="a78fd85fd-dd23-417a-b5ca-2aa750026d9ea" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="2400" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_OUT_GUIDANCE_OUTPUT" Guid="a8f82ec14-8f6c-4b71-93a6-07822519c9e0a" Direction="Source" MessageSize="68" Networks="Both" RefreshPeriod="100">
+    <A664Message Name="ARINC429_MIX_MSG_GUIDANCE" Guid="ac28bbf1f-7105-46ee-8aa7-2b4db3a84f9aa" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="68" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="100">
+      <DS Name="FSS1_GUIDANCE" Guid="abfb940eb-36e9-41fc-b8e9-013d96baf546a" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1_GUIDANCE" Guid="a00c3555a-af20-404d-85d4-34d209d904faa" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="FSB2_GUIDANCE" Guid="adbfbadf2-f7ac-4b7c-ae5f-e2c28d1ac868a" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS1_GUIDANCE" Guid="ab416b0b3-ad48-4f52-b8f0-273d15ad44f0a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="56" DsDataProtocolType="Parametric data">
+        <A429Word Name="L155_Selected_Glide_Path" Guid="a8f7424c7-000b-487b-81f4-d3d931acc8bea" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="0">
+          <DP Name="LABEL" Guid="a60f709cc-f68c-495c-abf3-d6b181e1b299a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="155" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="ac092cafb-f32e-48bf-bfe3-6ea6d3cb3d60a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Glide_Path" Guid="aff1f0246-99db-4de2-921f-e4cc284ad12ca" BitOffsetWithinDS="10" DataFormatType="BNR" FullScaleRngMax="29.9998855" FullScaleRngMin="-30" LsbRes="0.000114441" ParameterSize="19" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="degrees" />
+          <DP Name="SSM" Guid="a704addf1-901c-4d31-b248-ca3e54cabf10a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="a69f53eb2-b036-4240-ba1a-5649112d15dba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L174_Vertical_Angular_Deviation" Guid="ab7887657-6478-48ba-877b-45a5ca57bdb4a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="32">
+          <DP Name="LABEL" Guid="a6f2cfd07-ec4c-4388-8c14-469d5dc1846ca" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="174" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a18e4f784-c944-4ffd-b489-11884625135ca" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a0e29c629-7bf4-4766-b013-fc195fc25167a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="6" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Vertical_Angular_Deviation" Guid="a1bd40b45-d94c-42e5-bf02-6bf67ce74a33a" BitOffsetWithinDS="16" DataFormatType="BNR" FullScaleRngMax="0.799804688" FullScaleRngMin="-0.8" FuncRngMax="0.799804688 " FuncRngMin="-0.8 " LsbRes="0.00019531250" ParameterSize="13" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="DDM" />
+          <DP Name="SSM" Guid="a44e52e3b-0177-42a7-99dd-ee4ecf608e71a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="a226a57c6-ef8d-4a2a-bbbe-7e1dcaf32ad9a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L117_Vertical_Deviation_Rectilinear" Guid="a1f491cac-9548-48d7-a49e-d7054184b1b0a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="64">
+          <DP Name="LABEL" Guid="ad1612a13-5645-49e1-afac-1e5cee63526da" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="117" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="af37a33ba-28a6-47dc-aa6f-7f3fffd0f3f3a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="ae6900e9c-f3f0-4cc6-8ccf-dbd593538aeda" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Vertical_Deviation_Rectilinear" Guid="a6596c2b2-9141-4b18-8f03-13d476c78539a" BitOffsetWithinDS="14" DataFormatType="BNR" FullScaleRngMax="1023.9375" FullScaleRngMin="-1024" FuncRngMax="1023.9375" FuncRngMin="-1024" LsbRes="0.0625" ParameterSize="15" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="ft" />
+          <DP Name="SSM" Guid="a47a51c30-931b-43ec-b01d-095e5c7fbdeba" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="a1d04d9d9-7fc1-4baa-879a-983148228eeca" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L116_Horizontal_Deviation_Rectilinear" Guid="a2f00aa90-f9bb-4896-8777-080f95e13a4ba" BitOffsetWithinDS="96">
+          <DP Name="LABEL" Guid="a865e106e-b0d8-4bb2-8929-efb1aab31864a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="116" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="afb3604c8-37fc-40b5-96d2-93f1653703f5a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Horizontal_Deviation_Rectilinear" Guid="a69e45a47-497d-4226-b6a6-cc19283ff023a" BitOffsetWithinDS="10" DataFormatType="BNR" FullScaleRngMax="23999.908447" FullScaleRngMin="-24000" FuncRngMax="23999.908447 " FuncRngMin="-24000" LsbRes="0.091552734375" ParameterSize="19" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="ft" />
+          <DP Name="SSM" Guid="a6dbc64d5-746a-468b-813d-d736516b8b4ba" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="a953839a6-d82b-45ae-b056-0c0afcf03ab6a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L102_Selected_Altitude" Guid="a7062222e-050e-4c56-8301-1babee9c595aa" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="128">
+          <DP Name="LABEL" Guid="abc652fb5-87a3-4fce-b3c5-9ef0cbdf2c84a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="102" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a0ea49199-b3ae-485d-9449-254683c00501a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="aa7e082af-a07e-4e22-b5ce-0bbbfe7084f5a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Altitude" Guid="a58da71f7-7b28-4389-ae04-31c38850f37da" BitOffsetWithinDS="12" DataFormatType="BNR" FullScaleRngMax="65535" FullScaleRngMin="-65536" FuncRngMax="65535" FuncRngMin="0" LsbRes="1" ParameterSize="17" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="ft" />
+          <DP Name="SSM" Guid="ae5d598b1-7f2c-4600-9970-b97d7605cb80a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="a1a342d0a-fef0-4f24-83f8-291d2958cccaa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L103_Selected_Airspeed" Guid="a0266e7b8-de90-4a8b-95ad-d4dec15195a7a" Notes="Req not yet created for VNAV func. Negative values are encoded as the two complements of positive values and the negative sign is annunciated in the sign/status matrix" BitOffsetWithinDS="160">
+          <DP Name="LABEL" Guid="aff998386-76b5-4422-8720-d007fdccc4e0a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="103" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="ac0ffd0b4-6283-4470-a959-32bc164fa380a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="ae0be5ee0-a055-41a6-8a44-581109c35f74a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Airspeed" Guid="af1307188-4c36-4741-bf36-0a56fb0146dea" BitOffsetWithinDS="17" DataFormatType="BNR" FullScaleRngMax="511.75" FullScaleRngMin="-512" FuncRngMax="511.75" FuncRngMin="0" LsbRes="0.25" ParameterSize="12" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="knots" />
+          <DP Name="SSM" Guid="ac8076573-9caf-4934-9ff8-e4bbf1a43a6aa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="a0f82146a-06e7-4c28-85e3-0f346126e0f1a" Notes="odd" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L106_Selected_Mach" Guid="a58b4d0a0-c0b2-4725-96e6-429786432ec5a" Notes="Req not yet created for VNAV func. Negative values are encoded as the two complements of positive values and the negative sign is annunciated in the sign/status matrix" BitOffsetWithinDS="192">
+          <DP Name="LABEL" Guid="a3c56b25c-c570-4341-9e18-179174601ed9a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="106" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="acf401bba-c8e5-44ea-97a5-882a54f5c2ffa" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a502f4a16-abe3-4627-a10a-37c12e7672c6a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="6" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Mach" Guid="a66b95a2e-89c1-4ab8-92db-2da372289d80a" BitOffsetWithinDS="16" DataFormatType="BNR" FullScaleRngMax="4095" FullScaleRngMin="-4096" FuncRngMax="4095" FuncRngMin="-4095" LsbRes="0.001" ParameterSize="13" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="mach" />
+          <DP Name="SSM" Guid="a15fe56a3-ed45-4105-b837-266d1580fb45a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="a148e9e48-907f-4695-8a38-02409f10a1d7a" Notes="odd" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L104_Vertical_Speed_Command" Guid="abe63172b-943e-4942-9142-ae93960a2e2fa" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="224">
+          <DP Name="LABEL" Guid="a3045a9c5-2218-432b-9745-20556a89efd8a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="104" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a7d26be6a-9bc2-43ee-8e67-4d9cf934e3eaa" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="adb16b5e0-a7cb-40f0-a075-73f9062fef86a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Vertical_Speed_Command" Guid="aa9909145-11a3-4421-b431-e572e83f550da" BitOffsetWithinDS="14" DataFormatType="BNR" FullScaleRngMax="16383" FullScaleRngMin="-16384" FuncRngMax="16383" FuncRngMin="-16384" LsbRes="1" ParameterSize="15" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="ft/min" />
+          <DP Name="SSM" Guid="ad9533878-5851-415a-83cf-9d7ff18f1c0ba" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="ab958f9d4-ccc6-4aa2-b88b-4be8e2fba292a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L214_Selected_Temp" Guid="ac2b6762a-c1de-43e4-91ea-3e5775d7692ba" Notes="No PERF reqs are currently written" BitOffsetWithinDS="256">
+          <DP Name="LABEL" Guid="a10c70c1d-9fa5-4d45-8a3c-cc1ea1070cc5a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="214" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a52ff3bfe-c5bf-4245-aca8-8e2625b27a09a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a476c9aa1-5c51-46cf-9db8-0755912ff494a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Temp" Guid="a9a3fe17d-9859-4058-b33f-da46c19a9442a" BitOffsetWithinDS="17" DataFormatType="BNR" FullScaleRngMax="511.75" FullScaleRngMin="-512" FuncRngMax="511.75" FuncRngMin="-512" LsbRes="0.25" ParameterSize="12" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="degrees C" />
+          <DP Name="SSM" Guid="ad7194470-88f4-4df8-ab88-606ec8cfa675a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="a3ef85d90-af67-4b55-9d56-1b293ef66998a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L173_Angular_Lateral_Deviation" Guid="a5349d206-3855-489a-aeed-7cd015737e6ba" BitOffsetWithinDS="288">
+          <DP Name="LABEL" Guid="ac65dc1cf-73aa-4c23-ac22-dff40bec738ea" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="173" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a05f341b6-fac2-4960-949b-037633222b46a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Reserved" Guid="ab82abdd3-f5ee-4dba-99d5-46b834165d09a" BitOffsetWithinDS="10" DataFormatType="RESV" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a1a62adae-cbd7-4a0f-b87e-8fbcb9074b53a" BitOffsetWithinDS="12" DataFormatType="PAD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Angular_Lateral_Deviation" Guid="ab87fe11a-ea34-4d9e-9852-1b51261ff6b2a" BitOffsetWithinDS="16" DataFormatType="BNR" FullScaleRngMax="0.399902344" FullScaleRngMin="-0.4" FuncRngMax="0.399902344" FuncRngMin="-0.4" LsbRes="0.000097656250" ParameterSize="13" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="DDM" />
+          <DP Name="SSM" Guid="a07ecfee0-cffe-4601-9914-6658308c9400a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="a463e34b9-74cb-4162-a058-25342c6c82eba" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L251_Distance_To_Runway_Threshold" Guid="af0d6c296-fea2-4705-9801-5acebe207578a" BitOffsetWithinDS="320">
+          <DP Name="LABEL" Guid="a0b4834a7-96eb-4731-b5d7-1d2f82c64ccda" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="251" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a33b3c4d9-e7fc-489f-9293-bc8b22db96b2a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a9ef120f8-5fea-4b99-be02-35287b3be255a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Distance_to_Runway_Threshold" Guid="a3db1d111-2ad2-4a40-a267-69539df00d07a" BitOffsetWithinDS="13" DataFormatType="BNR" FullScaleRngMax="4095.875" FullScaleRngMin="-4096" FuncRngMax="4095.875" FuncRngMin="0" LsbRes="0.125" ParameterSize="16" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="nautical miles" />
+          <DP Name="SSM" Guid="a7c5cf979-8587-4717-929b-2fa06e8e26f8a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="a605239ae-f240-4553-9a71-0765eb1c954ca" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L105_Selected_Runway_Heading_BNR" Guid="afbe84a52-a8ea-4c24-9191-4e9482b72502a" Notes="This is the selected course value on the NAV tuning page for the ILS." BitOffsetWithinDS="352">
+          <DP Name="LABEL" Guid="aff4fd74a-1830-4724-a620-c2a18877e583a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="105" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a2ddebb98-aaef-4686-88f5-01e266244f66a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_FCS_Approach_Type" Guid="aabacee4c-8e3a-4db4-ae1e-83b70949bd9ea" Notes="Not per ARINC standard. Custom field for Honeywell FGS." BitOffsetWithinDS="10" CodedSet="0=xLSApproach;1=xLSLand;2=xLSLOC only;3=FLS;4=BC" DataFormatType="COD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_LRN_to_xLS_Capture_Inhibit" Guid="abb6b3cd3-9e41-4662-80cc-98659df54ce1a" Notes="Not per ARINC standard. Custom field for Honeywell FGS." BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Inhibit" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=No_Inhibit" />
+          <DP Name="PAD" Guid="affa7ecd7-7e5a-4fa8-a03f-4299da77c808a" BitOffsetWithinDS="14" DataFormatType="PAD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Runway_Heading" Guid="a90dc5a2b-d1f4-4a70-a2da-8e787619bc70a" BitOffsetWithinDS="17" DataFormatType="BNR" FullScaleRngMax="179.912109" FullScaleRngMin="-180" FuncRngMax="179.912109" FuncRngMin="-180" LsbRes="0.087890625" ParameterSize="12" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="degrees" />
+          <DP Name="SSM" Guid="a44a6033d-3d21-432c-8ae9-1866b2534a56a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="a980d67e6-2b2c-4390-990c-56480b06b3c3a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L121_Horizontal_Command_Signal" Guid="a982e6672-deb3-494c-b5ec-3d593bbde240a" BitOffsetWithinDS="384">
+          <DP Name="LABEL" Guid="a2e9eb848-b40f-42dd-8f77-ed94e36f9200a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="121" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a925cfe62-e304-4751-857e-1c2b94fa985ba" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SPARE" Guid="a9faf96b7-4639-4d0d-a6f9-4773bdb6642ca" BitOffsetWithinDS="10" DataFormatType="SPAR" OneState="1=LFLS_Arm_Enable" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=LFLS_Arm_Not_Enable" />
+          <DP Name="Horizontal_Command_Signal" Guid="acc2cd7a2-423b-48a6-aa0a-8c7eed8939b2a" BitOffsetWithinDS="14" DataFormatType="BNR" FullScaleRngMax="179.9890137" FullScaleRngMin="-180" FuncRngMax="179.9890137" FuncRngMin="-180" LsbRes="0.010986328" ParameterSize="15" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="degrees" />
+          <DP Name="SSM" Guid="a7ecf43c6-3d75-48f5-a072-3a2266d32583a" Notes="NCD = LNAV not valid; NO = LNAV valid." BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="aa549a83d-d790-42a4-92ab-5e3a26a86a82a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L275_Discrete_Word_3" Guid="a6d2d8dad-74fe-40f7-83cb-65034147cde0a" BitOffsetWithinDS="416">
+          <DP Name="LABEL" Guid="a800e2a76-2dcc-4ab3-98d9-1ec3cb2ad703a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="275" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_VNAV_Autothrust_Reduction" Guid="ab1736c1a-3eb5-43b2-8fe4-279410211f0ca" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="8" DataFormatType="DIS" OneState="1=Request" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=No_Request" />
+          <DP Name="SPARE_1" Guid="ab7a77c88-7e3b-4d8f-9e13-2ce502a8d3b7a" BitOffsetWithinDS="9" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_VNAV_Status" Guid="aee1dd2f6-dce7-42e5-ba3c-6b11d73d06d4a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=VNAV_Valid" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=VNAV_Not_Valid" />
+          <DP Name="SPARE_2" Guid="ac490bf17-4678-4325-9517-1f93560d03d8a" BitOffsetWithinDS="11" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SPARE_3" Guid="a2dabdcc1-7154-4966-91c6-e334fc1bf3a7a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=LFLS_Capable" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=LFLS_Not_Capable" />
+          <DP Name="SPARE_4" Guid="ad9cc6058-42cc-4a55-89b2-bb2e68dfd375a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=VFLS_Capable" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=VFLS_Not_Capable" />
+          <DP Name="FMS_Vertical_Mode_Request" Guid="a2e2c1dba-bf07-494f-8514-9f303e870564a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="14" CodedSet="0=NoRequest;1=VFLC;2=Vpath;3=VALT" DataFormatType="COD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="N1_Thrust_Rating_Type" Guid="a72160ae0-04d5-445e-8ac4-ccf950f67492a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="16" CodedSet="0=None;1=NTO;2=FlexTO;3=Bump;4=TO1;5=TO2;6=GA;7=MCT;8=MCL;9=CLB1;10=CLB2;11=MCR" DataFormatType="COD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SPARE_5" Guid="a41813b61-cef1-4ac3-a692-5d53be235366a" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_Thrust_Mode_Request" Guid="a7a02ab92-892d-4fed-b949-1094cf2ff07ea" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="21" CodedSet="0=none;1=VDCL;2=VHT;3=VIDLE;4=VMCT" DataFormatType="COD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="LFLS_Arm_Enable" Guid="ae54d58d0-dbcb-4276-822b-2e2401e4d375a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=LFLS_Arm_Enable" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=LFLS_Arm_Not_Enable" />
+          <DP Name="VFLS_Arm_Enable" Guid="a1e899cc6-e8e1-463a-bc4c-fef56d22ad70a" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=VFLS_Arm_Enable" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=VFLS_Arm_Not_Enable" />
+          <DP Name="SPARE_6" Guid="a6981aa6f-141e-4010-976b-2be15ef1578ea" BitOffsetWithinDS="26" DataFormatType="SPAR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_Selected_Airspeed_Type" Guid="a2dff707a-61a4-414f-8953-6bddcc8609cca" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="28" DataFormatType="DIS" OneState="1=Mach" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=CAS" />
+          <DP Name="SSM" Guid="a69aa61e1-ed9e-43ff-90d8-fbe76452aa59a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="ac1f68705-7725-4373-af73-2d096343688ca" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+      </DS>
+      <DS Name="DS2_GUIDANCE" Guid="a1cd74f98-f0c4-46d5-9048-ef180e2d9157a" ByteOffsetFSF="5" ByteOffsetWithinMsg="64" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Application_CRC" Guid="ae5c8bcb3-cff8-4458-8cf8-999912457845a" BitOffsetWithinDS="0" DataFormatType="CRC" FullScaleRngMax="999999999" FullScaleRngMin="0" FuncRngMax="999999999" FuncRngMin="0" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_OUT_RM_GUIDE" Guid="af69e854b-29e8-4970-925d-6578a6e309f1a" Direction="Source" MessageSize="100" Networks="Both" QueueLength="1" RefreshPeriod="200">
+    <A664Message Name="MSG_RM_GUIDE" Guid="ad5ae9727-7239-43dd-8c51-1ac1c0e51d4ca" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="100" MsgDataProtocolType="Other" TransmissionIntervalMinimum="200">
+      <DS Name="DS_RM_GUIDE" Guid="a3d47e7b9-8aed-4bc3-8481-030b54597c01a" ByteOffsetWithinMsg="0" DataSetSize="100" DsDataProtocolType="Parametric data">
+        <DP Name="RM_GUIDE" Guid="ad679781d-5449-4e3d-8bf6-701469fbef8ea" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="800" PublishedLatency="200" TransmissionIntervalMinimum="200" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_RM_Guide_Xside" Guid="abbdfb496-c58a-475d-a068-81216a315c4ca" Direction="Destination" MessageSize="132" Networks="Both" QueueLength="3" SamplePeriod="200">
+    <RP Name="RM_Guide_Xside" Guid="ae94522e2-f2b8-4469-b7d4-0ee5f25fc9b6a" DataFormatType="OPAQUE" ParameterSize="800" SysLatencyWCLimit="300" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_CROSSLOAD_BLOCK_GUID" Guid="a35b09e8b-229a-4ac4-82ae-331f31b6a9efa" Direction="Source" MessageSize="8172" Networks="Both" QueueLength="4" RefreshPeriod="100">
+    <A664Message Name="MSG_FMS_CROSSLOAD_Block_GUID" Guid="ad3e3efc5-a558-419d-8b53-670f08f5f926a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8172" MsgDataProtocolType="Other" TransmissionIntervalMinimum="100">
+      <DS Name="DS_CROSSLOAD_BLK" Guid="a324de2fa-9526-437d-8118-00795be8ea60a" ByteOffsetWithinMsg="0" DataSetSize="8172" DsDataProtocolType="Parametric data">
+        <DP Name="CROSSLOAD_BLK_GUID" Guid="ab42acbcf-b676-405e-bd62-04b82907bb6ba" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65376" PublishedLatency="5000" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_CROSSLOAD_FMS_GUID" Guid="a8ad8edf9-24fe-4d62-9e00-023f7bea3430a" Direction="Destination" MessageSize="8204" Networks="Both" QueueLength="9" SamplePeriod="100">
+    <RP Name="CROSSLOAD_BLK_GUID_IN" Guid="a7d93ab0c-3efd-445e-84bc-58e470bd89e4a" DataFormatType="BLK" ParameterSize="65376" SysLatencyWCLimit="0" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_OUT_GUIDANCE_OUTPUT_FCS" Guid="acc602f8e-03cd-46f3-955a-5e3b7ad93d1ea" Direction="Source" MessageSize="72" Networks="Both" RefreshPeriod="100">
+    <A664Message Name="ARINC429_MIX_MSG_GUIDANCE_FCS" Guid="a4f0eea9c-2323-4109-9809-94925b57dd70a" EdeEnable="True" MessageOverhead="32" MessagePad="0" MessageSize="72" MsgDataProtocolType="Parametric data" TransmissionIntervalMinimum="100">
+      <DS Name="FSS1_GUIDANCE" Guid="a1e4bcde1-0681-4089-a3c6-c178ee0621cea" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB1_GUIDANCE" Guid="a6f4c8861-ffdb-480b-9e0e-b73d194169a9a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="FSB2_GUIDANCE" Guid="a7b8c5a46-c24c-44d4-a2ed-fe60b54734aba" BitOffsetWithinDS="16" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        <DP Name="FSB3_GUIDANCE" Guid="ae9af1880-7c66-4549-b212-f8cd6d1a3f30a" BitOffsetWithinDS="8" DataFormatType="A664_FSB" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS1_GUIDANCE" Guid="a1154634e-f44d-40b2-b0fa-5cbf703b6ac3a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="56" DsDataProtocolType="Parametric data">
+        <A429Word Name="L155_Selected_Glide_Path" Guid="a7fa3de7c-3f42-4c5a-ba90-30d6d1d7d58fa" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="0">
+          <DP Name="LABEL" Guid="a082b066a-beed-431c-8283-824bb1e173e4a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="155" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a3749a7e6-cdc3-4b8d-8f0e-4a0cc23c6417a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Glide_Path" Guid="ad4501c6f-e774-424a-9298-0b502e1f3a3fa" BitOffsetWithinDS="10" DataFormatType="BNR" FullScaleRngMax="29.9998855" FullScaleRngMin="-30" LsbRes="0.000114441" ParameterSize="19" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="degrees" />
+          <DP Name="SSM" Guid="af1aead20-1cb8-4b99-b3f1-29a06f30cf24a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="a17b0a44d-8ddf-498f-ae08-241e10f965faa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L174_Vertical_Angular_Deviation" Guid="ac8b2de20-5f55-41e3-a452-f32a673e221fa" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="32">
+          <DP Name="LABEL" Guid="a87b2e018-e46c-438f-b456-802767feb76fa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="174" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="aac90acbf-1046-4090-af2d-75a7697e8a39a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a6a25fd36-7136-4f5d-8260-67fb2920408ca" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="6" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Vertical_Angular_Deviation" Guid="a9a72ce90-ea68-4c68-a525-e78539be2fcaa" BitOffsetWithinDS="16" DataFormatType="BNR" FullScaleRngMax="0.799804688" FullScaleRngMin="-0.8" FuncRngMax="0.799804688 " FuncRngMin="-0.8 " LsbRes="0.00019531250" ParameterSize="13" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="DDM" />
+          <DP Name="SSM" Guid="a0f4645e5-e404-468b-a87b-3ce648dd16afa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="aaef5eee8-46c8-4988-ad7a-aff2b38104a4a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L117_Vertical_Deviation_Rectilinear" Guid="a1b7a788c-dc85-4b39-a635-04f42cfad3cda" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="64">
+          <DP Name="LABEL" Guid="af7ba7820-a95e-4212-9816-61ea6bd3d821a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="117" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a4a54cf31-ff48-4a72-9f50-01de39cf0210a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a48b33703-2260-4583-b74c-67d995fb0453a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Vertical_Deviation_Rectilinear" Guid="aa8bdd57a-6bc7-4f74-aa23-55eda792d5e4a" BitOffsetWithinDS="14" DataFormatType="BNR" FullScaleRngMax="1023.9375" FullScaleRngMin="-1024" FuncRngMax="1023.9375" FuncRngMin="-1024" LsbRes="0.0625" ParameterSize="15" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="ft" />
+          <DP Name="SSM" Guid="a73514fa5-2e58-4c6a-bd43-40761764c84ca" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="a31519638-4fb2-4db5-9e70-8e42c7ac3b9aa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L116_Horizontal_Deviation_Rectilinear" Guid="ad98e5103-d85c-4442-b591-5d4f17ba2603a" BitOffsetWithinDS="96">
+          <DP Name="LABEL" Guid="af19d1ebc-4939-41c4-bf12-5711fe7b986da" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="116" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a4912888d-720f-4632-ba6f-d242459c0f32a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Horizontal_Deviation_Rectilinear" Guid="abdadcae5-9a55-45f9-9e18-2d4033f4a1eaa" BitOffsetWithinDS="10" DataFormatType="BNR" FullScaleRngMax="23999.908447" FullScaleRngMin="-24000" FuncRngMax="23999.908447 " FuncRngMin="-24000" LsbRes="0.091552734375" ParameterSize="19" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="ft" />
+          <DP Name="SSM" Guid="a412827dc-3bce-44a2-a85e-4bda86702f19a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="a0a5030b9-c785-400b-9d7d-67b1b69300afa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L102_Selected_Altitude" Guid="adc82cf4a-4a90-46ad-b998-613af13fb722a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="128">
+          <DP Name="LABEL" Guid="a7caf05dc-b332-4874-a773-9a73a140eab3a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="102" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a51e048af-3b18-4ff4-b225-7a073cf1af0fa" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a7a973874-2dfc-4ec5-b7cc-0d6beb7abf90a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Altitude" Guid="af2c43c8c-e3dc-4444-845d-815bb7acac0aa" BitOffsetWithinDS="12" DataFormatType="BNR" FullScaleRngMax="65535" FullScaleRngMin="-65536" FuncRngMax="65535" FuncRngMin="0" LsbRes="1" ParameterSize="17" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="ft" />
+          <DP Name="SSM" Guid="a590e2c77-771b-4b05-9b06-ae57d1edc8fea" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="aa772b133-fac1-4e61-bdd8-12c951172683a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L103_Selected_Airspeed" Guid="adccfd905-1856-46bc-8151-79f80161086ca" Notes="Req not yet created for VNAV func. Negative values are encoded as the two complements of positive values and the negative sign is annunciated in the sign/status matrix" BitOffsetWithinDS="160">
+          <DP Name="LABEL" Guid="a15ce8236-28bb-4bb6-9cab-b868bd2fc7e4a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="103" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a1dca844f-3bc4-465f-9373-8c9d8bee79eda" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a7220b1a1-eb8e-4e97-9e44-d515fa0099d9a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Airspeed" Guid="a8a1db346-bee9-4e24-bdba-80c2b49e857aa" BitOffsetWithinDS="17" DataFormatType="BNR" FullScaleRngMax="511.75" FullScaleRngMin="-512" FuncRngMax="511.75" FuncRngMin="0" LsbRes="0.25" ParameterSize="12" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="knots" />
+          <DP Name="SSM" Guid="a02d90312-75fe-4b2d-bffd-24f1014c672da" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="ac7295988-e5e1-4a63-ac07-ce9f88151a9fa" Notes="odd" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L106_Selected_Mach" Guid="a17c23c89-e48d-469a-9ca3-1d5842268959a" Notes="Req not yet created for VNAV func. Negative values are encoded as the two complements of positive values and the negative sign is annunciated in the sign/status matrix" BitOffsetWithinDS="192">
+          <DP Name="LABEL" Guid="a988d2e48-549d-444f-bd96-b92431ee8137a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="106" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a6bc7d2e0-f40b-44fc-82a9-654e5b924ecda" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="ae217889d-fcfa-4a97-ab5a-05b9bda4eb38a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="6" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Mach" Guid="a9fad6ec9-49da-4033-8ecc-f03a27dddf0ba" BitOffsetWithinDS="16" DataFormatType="BNR" FullScaleRngMax="4095" FullScaleRngMin="-4096" FuncRngMax="4095" FuncRngMin="0" LsbRes="0.001" ParameterSize="13" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="mach" />
+          <DP Name="SSM" Guid="a52b3f977-22d3-4152-87ed-23b8b63d0a23a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="a9a4f0e25-080f-4ca9-a87f-4c3f009f1248a" Notes="odd" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L104_Vertical_Speed_Command" Guid="a35d61c28-ef71-4683-97e8-01b546623e6ba" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="224">
+          <DP Name="LABEL" Guid="ac20931f0-a211-4743-99b0-10cef0fc78efa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="104" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a12cfcfbe-9286-4d80-9d66-7b9eaa06f689a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a4f17da1e-b836-47ff-92b8-96b25dacc7b8a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Vertical_Speed_Command" Guid="a2d3661ad-1d25-4b11-a7f1-2f88d18588efa" BitOffsetWithinDS="14" DataFormatType="BNR" FullScaleRngMax="16383" FullScaleRngMin="-16384" FuncRngMax="16383" FuncRngMin="-16384" LsbRes="1" ParameterSize="15" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="ft/min" />
+          <DP Name="SSM" Guid="af956b573-be8c-4078-a8da-33c032cbd6dfa" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="afde21516-b2e9-4fe8-b211-53f9a8335897a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L214_Selected_Temp" Guid="af9bc6574-7527-432a-b990-0dfde0e731c2a" Notes="No PERF reqs are currently written" BitOffsetWithinDS="256">
+          <DP Name="LABEL" Guid="ab0468240-1c75-4e6d-88a7-adf82812767fa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="214" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a5efb34a8-4856-41a7-8e74-df89b9faf551a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="afc44d029-1073-4b6f-8eda-e7d131dea96aa" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="7" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_Temp" Guid="a6cbd8a02-ce22-4abf-bf7e-34b05fbc7230a" BitOffsetWithinDS="17" DataFormatType="BNR" FullScaleRngMax="511.75" FullScaleRngMin="-512" FuncRngMax="511.75" FuncRngMin="-512" LsbRes="0.25" ParameterSize="12" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="degrees C" />
+          <DP Name="SSM" Guid="adef86ff1-a1a3-4979-b436-e609b7dd2b2ca" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="aed2b0611-184d-4352-9e11-44c8bb0744fda" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L173_Angular_Lateral_Deviation" Guid="a6726753e-dbd2-4298-8f80-1574b5de5827a" BitOffsetWithinDS="288">
+          <DP Name="LABEL" Guid="a450d2f8c-4084-4a91-898b-42cb9cbc358fa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="173" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="a8c9811ce-ada4-424f-8887-d5fc60ff5625a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Reserved" Guid="a312bd948-39ec-44ca-b32c-bbfc49d95d05a" BitOffsetWithinDS="10" DataFormatType="RESV" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a16784da2-d1da-44bc-b296-1f9702d0ca4ea" BitOffsetWithinDS="12" DataFormatType="PAD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Angular_Lateral_Deviation" Guid="a02b019f3-1ee0-4f9f-a413-c81c9f6837a7a" BitOffsetWithinDS="16" DataFormatType="BNR" FullScaleRngMax="0.399902344" FullScaleRngMin="-0.4" FuncRngMax="0.399902344" FuncRngMin="-0.4" LsbRes="0.000097656250" ParameterSize="13" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="DDM" />
+          <DP Name="SSM" Guid="a069a94f4-4ca5-4440-b814-00c779fba4a8a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Parity" Guid="af638601c-4a8c-4e19-a1eb-c37fe5420f0aa" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L251_Distance_To_Runway_Threshold" Guid="a39ae1c91-7aa3-4548-a2cc-a5a5ad3ae9d9a" BitOffsetWithinDS="320">
+          <DP Name="LABEL" Guid="a5e074355-42f3-48bd-b797-2445fe9aca66a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="251" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="aab4065b4-84b5-43b5-9e75-f6793ef1e40da" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="COD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PAD" Guid="a66a31981-35d2-4cbd-92f5-1092c85fcbc2a" BitOffsetWithinDS="10" DataFormatType="PAD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Distance_to_Runway_Threshold" Guid="a99a548c5-fdb3-4511-a0e0-4095c896b66ea" BitOffsetWithinDS="13" DataFormatType="BNR" FullScaleRngMax="4095.875" FullScaleRngMin="-4096" FuncRngMax="4095.875" FuncRngMin="0" LsbRes="0.125" ParameterSize="16" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="nautical miles" />
+          <DP Name="SSM" Guid="a5d4a1d2c-8181-43f4-aa0f-0e638f84342ca" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="aac5e499e-409c-45dd-b481-1913f075d476a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L105_Selected_Runway_Heading_BNR" Guid="a0fd4e385-581c-4e1c-ba41-15a897f4b0d5a" Notes="This is the selected course value on the NAV tuning page for the ILS." BitOffsetWithinDS="352">
+          <DP Name="LABEL" Guid="afe762188-386c-4492-bf07-78d4835f51f3a" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="105" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="aaf20e077-f2d9-4903-9704-80b5a3898052a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Selected_FCS_Approach_Type" Guid="a512df665-8fe8-46e7-9db5-5d90af1fa511a" Notes="Not per ARINC standard. Custom field for Honeywell FGS." BitOffsetWithinDS="10" CodedSet="0=xLSApproach;1=xLSLand;2=xLSLOC only;3=FLS;4=BC" DataFormatType="COD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_LRN_to_xLS_Capture_Inhibit" Guid="a8baf1c8c-2795-4331-b9d0-a3a81f67d75ea" Notes="Not per ARINC standard. Custom field for Honeywell FGS." BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=Inhibit" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=No_Inhibit" />
+          <DP Name="PAD" Guid="a2e5cd09f-ab11-4ce9-aaa8-b896bd14e859a" BitOffsetWithinDS="14" DataFormatType="PAD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="Runway_Heading" Guid="acefc227e-916b-4315-8a14-be6a01a96e43a" BitOffsetWithinDS="17" DataFormatType="BNR" FullScaleRngMax="179.912109" FullScaleRngMin="-180" FuncRngMax="179.912109" FuncRngMin="-180" LsbRes="0.087890625" ParameterSize="12" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="degrees" />
+          <DP Name="SSM" Guid="a06faf87e-9d46-454a-ae75-f6e23128fca2a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="a49c75768-ce8c-4238-bca2-a53e21452916a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L121_Horizontal_Command_Signal" Guid="a299e6423-263f-41e8-9d1b-6fb517f18418a" BitOffsetWithinDS="384">
+          <DP Name="LABEL" Guid="a65783a94-4d82-47f4-ab0f-bc2c5d8084fba" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="121" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SDI" Guid="ac8bd075a-cea6-4f2e-99b1-8aee90d1f0a7a" BitOffsetWithinDS="8" CodedSet="0=Invalid;1=FMS_L;2=FMS_R;3=Invalid" DataFormatType="A429SDI" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SPARE" Guid="a7dee853e-3bbc-4f69-adc9-d9c974b91df1a" BitOffsetWithinDS="10" DataFormatType="SPAR" OneState="1=LFLS_Arm_Enable" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=LFLS_Arm_Not_Enable" />
+          <DP Name="Horizontal_Command_Signal" Guid="a7bdc1182-64b8-4612-8ab8-0590efd09905a" BitOffsetWithinDS="14" DataFormatType="BNR" FullScaleRngMax="179.9890137" FullScaleRngMin="-180" FuncRngMax="179.9890137" FuncRngMin="-180" LsbRes="0.010986328" ParameterSize="15" PublishedLatency="100" TransmissionIntervalMinimum="100" Units="degrees" />
+          <DP Name="SSM" Guid="acfd0fc6e-3cd4-4783-83ba-a2fbd7472cc1a" Notes="NCD = LNAV not valid; NO = LNAV valid." BitOffsetWithinDS="29" DataFormatType="A429_SSM_BNR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="ac8ade80b-cb5b-401e-a937-0c78da6027a3a" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+        <A429Word Name="L275_Discrete_Word_3" Guid="a11e634c5-02a1-42dc-b52c-845346bcb55aa" BitOffsetWithinDS="416">
+          <DP Name="LABEL" Guid="a7475a969-ced4-4393-8e9e-24def290b70aa" BitOffsetWithinDS="0" DataFormatType="A429OCTLBL" Label="275" ParameterSize="8" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_VNAV_Autothrust_Reduction" Guid="a9516aab7-f50c-4dc7-85ba-a4b62281f6e8a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="8" DataFormatType="DIS" OneState="1=Request" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=No_Request" />
+          <DP Name="SPARE_1" Guid="ab62c28f7-9b69-49ad-93c8-8f25c3e4cbe8a" BitOffsetWithinDS="9" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_VNAV_Status" Guid="ae2db6f51-bc43-4ae9-8c0f-69965beb367ea" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="10" DataFormatType="DIS" OneState="1=VNAV_Valid" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=VNAV_Not_Valid" />
+          <DP Name="SPARE_2" Guid="a88f65e07-c40b-435c-82b0-bd73d575f64aa" BitOffsetWithinDS="11" DataFormatType="SPAR" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SPARE_3" Guid="aac665397-f3df-4129-a89b-174a04da2625a" BitOffsetWithinDS="12" DataFormatType="DIS" OneState="1=LFLS_Capable" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=LFLS_Not_Capable" />
+          <DP Name="SPARE_4" Guid="afd686c44-f48c-49f4-82da-6918e8c09caba" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="13" DataFormatType="DIS" OneState="1=VFLS_Capable" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=VFLS_Not_Capable" />
+          <DP Name="FMS_Vertical_Mode_Request" Guid="aa97dc79d-5fdb-4975-b067-9c6397fcc1d6a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="14" CodedSet="0=NoRequest;1=VFLC;2=Vpath;3=VALT" DataFormatType="COD" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="N1_Thrust_Rating_Type" Guid="a0f1ecd6d-de96-49f8-af3f-4f35c64da162a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="16" CodedSet="0=None;1=NTO;2=FlexTO;3=Bump;4=TO1;5=TO2;6=GA;7=MCT;8=MCL;9=CLB1;10=CLB2;11=MCR" DataFormatType="COD" ParameterSize="4" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="SPARE_5" Guid="aa7ca1131-a051-4057-9d7e-085611013bc7a" BitOffsetWithinDS="20" DataFormatType="DIS" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_Thrust_Mode_Request" Guid="ac0eec48e-e53d-441b-85a4-1767fabb0b47a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="21" CodedSet="0=none;1=VDCL;2=VHT;3=VIDLE;4=VMCT" DataFormatType="COD" ParameterSize="3" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="LFLS_Arm_Enable" Guid="af93520c1-367c-4e77-887f-84e293d3f533a" BitOffsetWithinDS="24" DataFormatType="DIS" OneState="1=LFLS_Arm_Enable" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=LFLS_Arm_Not_Enable" />
+          <DP Name="VFLS_Arm_Enable" Guid="a1194b825-565e-487a-8142-8dd733fd772fa" BitOffsetWithinDS="25" DataFormatType="DIS" OneState="1=VFLS_Arm_Enable" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=VFLS_Arm_Not_Enable" />
+          <DP Name="SPARE_6" Guid="a6c1744fb-f4bd-4f9b-9556-d6d57a102fd6a" BitOffsetWithinDS="26" DataFormatType="SPAR" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="FMS_Selected_Airspeed_Type" Guid="acc2e00b5-2685-4ac2-9cea-867b2f6218e4a" Notes="Req not yet created for VNAV func" BitOffsetWithinDS="28" DataFormatType="DIS" OneState="1=Mach" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" ZeroState="0=CAS" />
+          <DP Name="SSM" Guid="a2f71f2ba-a911-4e5d-bcea-40b777a74d65a" BitOffsetWithinDS="29" DataFormatType="A429_SSM_DIS" ParameterSize="2" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+          <DP Name="PARITY" Guid="aa8b18364-45ea-4e95-a51b-236e27880f0ea" BitOffsetWithinDS="31" DataFormatType="A429PARITY" ParameterSize="1" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+        </A429Word>
+      </DS>
+      <DS Name="DS2_GUIDANCE" Guid="afc385e64-ac1e-4d14-894e-39b450b85561a" ByteOffsetFSF="5" ByteOffsetWithinMsg="64" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Freshness_Counter" Guid="a9e2fa4c4-a428-4a72-b6ef-f73e31784db9a" BitOffsetWithinDS="0" DataFormatType="UINT" FullScaleRngMax="999999999" FullScaleRngMin="0" FuncRngMax="65535" FuncRngMin="0" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+      <DS Name="DS3_GUIDANCE" Guid="a012a5670-fbc5-4c85-90af-b24e6d66772ba" ByteOffsetFSF="6" ByteOffsetWithinMsg="68" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Application_CRC" Guid="a234ca61d-a5bd-43fe-940b-7efd7ed90bc1a" BitOffsetWithinDS="0" DataFormatType="CRC" FullScaleRngMax="999999999" FullScaleRngMin="0" FuncRngMax="999999999" FuncRngMin="0" ParameterSize="32" PublishedLatency="100" TransmissionIntervalMinimum="100" />
+      </DS>
+    </A664Message>
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_IN_ADA_ADA20_1" Guid="ad391df51-9097-4736-9a67-09fcdbff40b5a" Direction="Destination" MessageSize="316" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Voted_Pressure_Altitude_ADS1" Guid="a1f3cdea6-1463-45f1-b5ce-bce22a23140ba" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Altitude_Rate_ADS1" Guid="af73565c2-6943-4e92-bb63-2a30b919555fa" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Baro_Corrected_Altitude_1_ADS1" Guid="a6e24404d-8976-4e95-832c-086d57770712a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Baro_Corrected_Altitude_2_ADS1" Guid="ad429a624-a85e-4375-96b0-69ce9b6b1e89a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Calibrated_Airspeed_ADS1" Guid="ad3fa8514-87e8-44b4-b2aa-36d99e751778a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Mach_ADS1" Guid="a3310e1d1-017f-4040-83da-f0ac6f390ee7a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_True_Airspeed_ADS1" Guid="abc33c552-4efa-442a-96ca-b8d0c11ede06a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Total_Air_Temperature_ADS1" Guid="ad539553e-a1c6-468b-9648-08e95bb923cda" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Static_Air_Temperature_ADS1" Guid="ae38af3f5-dfde-461d-b79f-45fbed7f63fea" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_ADA20_ADS1" Guid="a88fc07de-a7f8-4d68-80bb-70152272730da" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_ADA20_ADS1" Guid="a5b975171-2021-42d2-a7a4-a253a4e23f9aa" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_IN_ADS_SP80_1" Guid="ad0fd8cd8-8c58-469b-85ea-1f0aef677919a" Direction="Destination" MessageSize="116" Networks="Both" RefreshPeriod="100" SamplePeriod="50">
+    <RP Name="Voted_IRS_Inertial_Vertical_Speed_ADS1" Guid="a5c5fefb3-30b2-4b4a-a492-0241b4378fc6a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Voted_IRS_Pitch_Angle_ADS1" Guid="a68640a28-e789-4cca-93b0-ffe3312c30c5a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Voted_IRS_Roll_Angle_ADS1" Guid="a81f4e3c6-e614-49fc-a297-ea4ebd128139a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Freshness_Counter_SP80_ADS1" Guid="a71448aa1-ddec-4cf8-9669-f7929533db52a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Application_CRC_SP80_ADS1" Guid="a1d977294-6cb2-4916-99d4-448257a962faa" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="100" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_IN_ADS_SP20_1" Guid="a6bce3699-5c13-40f2-bab1-59ba20211c9ba" Direction="Destination" MessageSize="196" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Voted_IRS_Inertial_Altitude_ADS1" Guid="a4e9d2245-77e8-4db4-9f8c-e6506e8e5427a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_SP20_ADS1" Guid="acd749ce4-4237-45d6-9a9f-14b5ef5f2328a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_SP20_ADS1" Guid="a55bc6df7-a4ce-4582-935c-336c3b26af28a" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_ADS_AF20_1" Guid="aa6aca408-afc5-4853-b92d-762e31b3fe3aa" Direction="Destination" MessageSize="156" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Flight_Director_Active_Vertical_Mode_ADS1" Guid="a6b9e4a20-7a4f-4a44-b977-cc83548ae090a" DataFormatType="COD" ParameterSize="6" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Armed_Vertical_Mode_1_ADS1" Guid="ac83bb771-cb72-4d41-8665-7b1f1c53ba07a" DataFormatType="COD" ParameterSize="6" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Active_Lateral_Mode_ADS1" Guid="a14490648-e5c5-41bd-9e72-88935456f4d0a" DataFormatType="COD" ParameterSize="7" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Armed_Lateral_Mode_ADS1" Guid="abd24847b-b3e6-48ba-b0dc-614f717de0cca" DataFormatType="COD" ParameterSize="7" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_AF20_ADS1" Guid="ae81e4e0d-ff06-4299-813d-7f61111a5b0ea" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_AF20_ADS1" Guid="a32d0ca8b-dfd1-4ef3-a732-b20fd4975cb0a" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Coupled_Side_ADS1" Guid="a97d8ed52-778e-4bb8-81fc-385fe7a56ba6a" DataFormatType="COD" ParameterSize="2" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_ADA_ADA20_2" Guid="a131ef85e-a2c6-4fc2-9153-11e1b30f0f56a" Direction="Destination" MessageSize="316" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Voted_Pressure_Altitude_ADS2" Guid="aae4b22be-2c3c-443e-8bb7-89119e6d5714a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Altitude_Rate_ADS2" Guid="a9fe0615a-0069-4c50-b9e8-3bd94fd2f098a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Baro_Corrected_Altitude_1_ADS2" Guid="aeed1eb48-6e1b-4168-8e33-a37d7f2aad7fa" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Baro_Corrected_Altitude_2_ADS2" Guid="a25e61a62-d086-4cff-a3fa-10a904a65322a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Calibrated_Airspeed_ADS2" Guid="aad4ee272-4a9a-4bbe-a69b-8f22c93bffaba" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Mach_ADS2" Guid="a04b2aa20-a7b8-4087-a1ec-630ad737adb7a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_True_Airspeed_ADS2" Guid="ab34286ff-a2a7-4524-a36e-df87a2653eaaa" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Total_Air_Temperature_ADS2" Guid="a1a7417e3-2efe-4863-942b-fab881c727ada" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Static_Air_Temperature_ADS2" Guid="a9c71277e-a0a7-48f5-8d20-8d3cb2f9767ca" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_ADA20_ADS2" Guid="abc66ef20-330b-45c1-9a78-7bf93173dbf1a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_ADA20_ADS2" Guid="a171dd5ff-7e09-4900-ad1c-14bfc51aeea0a" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_IN_ADS_SP80_2" Guid="a888db7c6-a1d7-4455-8a10-358a230b4b21a" Direction="Destination" MessageSize="116" Networks="Both" RefreshPeriod="100" SamplePeriod="50">
+    <RP Name="Voted_IRS_Inertial_Vertical_Speed_ADS2" Guid="ad5722982-c14b-4702-acaf-2bec3001e190a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Voted_IRS_Pitch_Angle_ADS2" Guid="a62875963-2d7f-4d0a-a478-ff5adbef95a7a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Voted_IRS_Roll_Angle_ADS2" Guid="a0ab8e59c-9dff-45cf-8618-12484d62f7e9a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Freshness_Counter_SP80_ADS2" Guid="adbc1ee32-b572-4802-937e-b3241a26815ea" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Application_CRC_SP80_ADS2" Guid="ac02d1bec-3eda-43c4-b099-13b52b16147da" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="100" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_IN_ADS_SP20_2" Guid="a17b605f7-b015-4424-8463-dcf97131ee0fa" Direction="Destination" MessageSize="196" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Voted_IRS_Inertial_Altitude_ADS2" Guid="a53fcd29a-65ed-4689-9948-8c5978a6dc9ca" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_SP20_ADS2" Guid="a1c4a322d-8e0d-4ec2-be5d-e9e2a15529d0a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_SP20_ADS2" Guid="ac57a55a9-91d6-4503-97bd-ddcceb51228fa" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_ADS_AF20_2" Guid="aa2c3be16-18e9-4feb-9313-4243f92a27d5a" Direction="Destination" MessageSize="156" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Flight_Director_Active_Vertical_Mode_ADS2" Guid="ac334f78e-2fd0-4e8f-9923-40236b1f9936a" DataFormatType="COD" ParameterSize="6" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Armed_Vertical_Mode_1_ADS2" Guid="a76ea0c5e-a475-44bf-a367-3b1ee7b06d52a" DataFormatType="COD" ParameterSize="6" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Active_Lateral_Mode_ADS2" Guid="a9f95a866-a6e7-434e-8824-02cc4970f606a" DataFormatType="COD" ParameterSize="7" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Armed_Lateral_Mode_ADS2" Guid="a7dd26949-b86c-485c-9741-14a7de187fe4a" DataFormatType="COD" ParameterSize="7" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_AF20_ADS2" Guid="a81b7f446-455c-4f48-b570-ff11cd30940aa" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_AF20_ADS2" Guid="aa2cf247a-8a55-4f73-8c2e-81c9b61dac8da" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Coupled_Side_ADS2" Guid="acd0d8976-7922-46ea-ac4c-12f156710237a" DataFormatType="COD" ParameterSize="2" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_ADA_ADA20_3" Guid="afe42b427-5bd1-4a8e-9658-d8394f8179c6a" Direction="Destination" MessageSize="316" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Voted_Pressure_Altitude_ADS3" Guid="a30b52bbd-68b4-4273-84ba-63bc18406bbda" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Altitude_Rate_ADS3" Guid="afaf174e5-acab-492b-95a4-72de530c7277a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Baro_Corrected_Altitude_1_ADS3" Guid="a1fd0b3d8-2f4e-4d20-8ed4-af525f618b78a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Baro_Corrected_Altitude_2_ADS3" Guid="ad6a77485-cff1-47b8-9691-a1ca18af22f4a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Calibrated_Airspeed_ADS3" Guid="ae780f1d4-eeb4-4834-ba0d-de6970464e4ca" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Mach_ADS3" Guid="a238f0ce1-5efc-4a7f-8699-971089654f91a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_True_Airspeed_ADS3" Guid="a065fd108-b6d1-497f-9435-21a0dc1fab56a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Total_Air_Temperature_ADS3" Guid="a30df28d8-7bc0-4930-951c-08787a785520a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Voted_Static_Air_Temperature_ADS3" Guid="a62e4f9e7-ae2d-48ac-8017-fbc897026965a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_ADA20_ADS3" Guid="aa39910d3-9e59-46f6-8c54-90cadac6667fa" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_ADA20_ADS3" Guid="a80690819-f7de-4e7f-acde-eb36643802c9a" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_IN_ADS_SP80_3" Guid="af67664d7-1d66-46fc-a4c4-21d928105521a" Direction="Destination" MessageSize="116" Networks="Both" RefreshPeriod="100" SamplePeriod="50">
+    <RP Name="Voted_IRS_Inertial_Vertical_Speed_ADS3" Guid="a5de608fe-7a92-4632-9490-6fa52625426fa" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Voted_IRS_Pitch_Angle_ADS3" Guid="ad30ae18e-dce9-42f4-90f6-46671af739b9a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Voted_IRS_Roll_Angle_ADS3" Guid="add1bd393-117c-47af-a4ed-166c11398f11a" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Freshness_Counter_SP80_ADS3" Guid="abc4cbcf9-5868-4af7-af52-31a74ac68a0fa" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="100" />
+    <RP Name="Application_CRC_SP80_ADS3" Guid="a720cb964-6cef-4350-8abf-2dc3df837cfea" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="100" />
+  </A653SamplingPort>
+  <A653QueuingPort Name="A653_IN_ADS_SP20_3" Guid="a6b511332-1648-4d74-a138-504c4b9fce23a" Direction="Destination" MessageSize="196" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Voted_IRS_Inertial_Altitude_ADS3" Guid="aa9e35242-5f63-4e6c-8d52-c6c885896d0da" DataFormatType="FLOAT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_SP20_ADS3" Guid="acbe0a96f-934c-4fbd-ae1e-bf5d4da5916fa" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_SP20_ADS3" Guid="a35e55f66-b93e-48b5-93d1-0391507675d3a" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_ADS_AF20_3" Guid="a6cba3f97-79cc-4820-9477-89843c54f306a" Direction="Destination" MessageSize="156" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="Flight_Director_Active_Vertical_Mode_ADS3" Guid="a6b412617-bff7-4b45-bb65-de1da320085aa" DataFormatType="COD" ParameterSize="6" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Armed_Vertical_Mode_1_ADS3" Guid="a18431ccb-e0ef-4320-ae1b-cf261f06f9a8a" DataFormatType="COD" ParameterSize="6" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Active_Lateral_Mode_ADS3" Guid="af9ff8774-fbb8-4a85-be2a-d2d52e68cc3ea" DataFormatType="COD" ParameterSize="7" SysLatencyWCLimit="200" />
+    <RP Name="Flight_Director_Armed_Lateral_Mode_ADS3" Guid="a9a0ca548-3ded-414b-b54c-d8202a8a200aa" DataFormatType="COD" ParameterSize="7" SysLatencyWCLimit="200" />
+    <RP Name="Freshness_Counter_AF20_ADS3" Guid="aa7489986-c36a-475a-8562-e28f7ed64258a" DataFormatType="UINT" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Application_CRC_AF20_ADS3" Guid="ac095578f-5539-482a-93a4-b39116438f93a" DataFormatType="CRC" ParameterSize="32" SysLatencyWCLimit="200" />
+    <RP Name="Coupled_Side_ADS3" Guid="a3d779998-fcc1-478b-8fe1-0c24be50672ca" DataFormatType="COD" ParameterSize="2" SysLatencyWCLimit="200" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_GUIDANCE_STATE" Guid="af1265de4-2d93-4ccc-a9ae-21d9a623cd90a" Direction="Source" MessageSize="1024" Networks="Both" QueueLength="2" RefreshPeriod="50">
+    <A664Message Name="MSG_Guidance_State" Guid="aa35c2147-761b-404c-b1bc-2308ed90e392a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="1024" MsgDataProtocolType="Other" TransmissionIntervalMinimum="50">
+      <DS Name="DS_Guidance_State" Guid="af38e5f4c-1174-4a09-a88f-5adb34ed7c11a" ByteOffsetWithinMsg="0" DataSetSize="1024" DsDataProtocolType="Parametric data">
+        <DP Name="Guidance_State" Guid="af9890c5d-ada5-4834-87ca-29daadd8a729a" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="8192" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_NAV_STATE" Guid="abd28a047-7a86-4f75-be91-2cde774a5bdca" Direction="Destination" MessageSize="2080" Networks="Both" QueueLength="7" RefreshPeriod="150" SamplePeriod="100">
+    <RP Name="Nav_State" Guid="ac2e1082e-1b51-45b7-8a5c-eb946e959526a" DataFormatType="OPAQUE" ParameterSize="16384" SysLatencyWCLimit="400" />
+  </A653QueuingPort>
+  <A653SamplingPort Name="A653_IN_LGS_A" Guid="a26862ed9-4466-417c-93d4-3161070ca728a" Direction="Destination" MessageSize="296" Networks="Both" RefreshPeriod="1150" SamplePeriod="200">
+    <RP Name="L275_Consolidated_WOW_Data_LGS_A" Guid="aef8ce1ca-d020-4c3f-8a9c-646b5d8bd8c8a" DataFormatType="OPAQUE" Label="275" ParameterSize="32" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+  <A653SamplingPort Name="A653_IN_LGS_B" Guid="a64e00e32-f2a5-40f7-8201-0c242874ff98a" Direction="Destination" MessageSize="164" Networks="Both" RefreshPeriod="1150" SamplePeriod="200">
+    <RP Name="L275_Consolidated_WOW_Data_LGS_B" Guid="a974fcce9-a969-4509-9024-1e0bf41e6b15a" DataFormatType="OPAQUE" Label="275" ParameterSize="32" SysLatencyWCLimit="1000" />
+  </A653SamplingPort>
+</A653ApplicationComponentClass>

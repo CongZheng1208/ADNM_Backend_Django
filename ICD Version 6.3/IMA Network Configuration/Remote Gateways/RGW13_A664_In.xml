@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<RemoteGateway Name="RGW13_A664_In" Guid="a8dbe6d2a-307f-49cb-bd53-0973ac8ef074a" XsdVersion="8.8" Hardware="RDIU_13">
+  <HFQueuingPort Name="piHFQ_ARS_1A_APP_1" Guid="a2f0f08b4-f475-4906-bc8f-36fbe7d87df3a" ActivityTimeout="30" Direction="Destination" MessageSize="12" Networks="A" PathName="VLPath4" QueueLength="5" SamplePeriod="5">
+    <Dataflow_Ref SrcName="ARS_1A_APP.HEARTBEAT_10M_TX" SrcGuid="a0fe28e76-2f9f-4d70-aae6-9415727b533aa" />
+  </HFQueuingPort>
+  <HFQueuingPort Name="piHFQ_ARS_1B_APP_1" Guid="adba1f431-b857-45a1-88d5-4931e9a41a51a" ActivityTimeout="30" Direction="Destination" MessageSize="12" Networks="B" PathName="VLPath1" QueueLength="5" SamplePeriod="5">
+    <Dataflow_Ref SrcName="ARS_1B_APP.HEARTBEAT_10M_TX" SrcGuid="ae763fec6-e226-46f5-90a6-30d8ad6847f9a" />
+  </HFQueuingPort>
+  <HFSamplingPort Name="poHFS_IMA_Msg2_HB" Guid="af4cef43b-a14e-45c6-81c8-21a4951140cba" Direction="Source" MessageSize="12" Networks="Both" RefreshPeriod="1280">
+    <A664Message Name="A664Msg_IMA_Msg2_HB" Guid="ac7d1568f-ff46-47d9-9d3e-c4f56f86d57ba" EdeEnable="True" MessageOverhead="32" MessagePad="31" MessageSize="12" MsgDataProtocolType="Parametric data" SubVLID="2" TransmissionIntervalMinimum="1280" VLID="33486">
+      <DS Name="FSS_1" Guid="afb99ea69-e01c-413d-b6aa-e8aa6aab869aa" ByteOffsetFSF="0" ByteOffsetWithinMsg="4" DataSetSize="4" DsDataProtocolType="A664_FSS">
+        <DP Name="FSB_1" Guid="a39f64e17-990a-40f6-8b2e-5bf3d1f0bf34a" BitOffsetWithinDS="24" DataFormatType="A664_FSB" ParameterSize="8" TransmissionIntervalMinimum="1280" />
+      </DS>
+      <DS Name="DS_1" Guid="a21f8a129-c465-4d71-9892-2409753c8e34a" ByteOffsetFSF="4" ByteOffsetWithinMsg="8" DataSetSize="4" DsDataProtocolType="Parametric data">
+        <DP Name="Switch_Heartbeat_Output" Guid="aa3562115-5d38-4bba-b3b1-05c797a55538a" BitOffsetWithinDS="0" DataFormatType="DIS" ParameterSize="1" TransmissionIntervalMinimum="1280">
+          <Copy_Ref SrcName="EF_RDIU_13_Switch_Heartbeat.Switch_Heartbeat_Output" SrcGuid="a85953e70-ba7e-4cc0-a5c3-3e20502ed3faa" />
+          <Gw_Pub_Ref DestName="ARS_1B_APP.Heartbeat_Data_2" DestGuid="a169c90ce-3fa2-42db-b17c-38d8c4d2fd12a" />
+        </DP>
+        <DP Name="Pad" Guid="a65637754-df28-464f-93ac-8ca1e64f7187a" BitOffsetWithinDS="1" DataFormatType="PAD" ParameterSize="31" TransmissionIntervalMinimum="1280" />
+      </DS>
+    </A664Message>
+    <Gateway_Ref SrcName="RGW13_A664_In.piHFQ_ARS_1A_APP_1" SrcGuid="a2f0f08b4-f475-4906-bc8f-36fbe7d87df3a" />
+    <Gateway_Ref SrcName="RGW13_A664_In.piHFQ_ARS_1B_APP_1" SrcGuid="adba1f431-b857-45a1-88d5-4931e9a41a51a" />
+  </HFSamplingPort>
+</RemoteGateway>

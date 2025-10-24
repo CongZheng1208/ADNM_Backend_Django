@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--The information in this document is GE AVIC Civil Avionics Systems Company 
+Limited ('AVIAGE SYSTEMS') proprietary information and is disclosed in 
+confidence. It is the property of AVIAGE SYSTEMS (and/or third parties) and 
+must not be used, disclosed to others or reproduced without the express written 
+consent of AVIAGE SYSTEMS. If consent is given for reproduction in whole or in 
+part, this notice must appear in any such reproduction in whole or in part. 
+
+This document contains China and/or US origin technical data under applicable 
+export control laws and regulations. This technical data can be used for civil 
+only end-use and must not be transferred to Syria, Iran, North Korea, Cuba or 
+Sudan or other US denied party listed entities. 
+
+ - - - - - - - - - - - - - - - - - - - - - - - -
+
+MODEL IDENTIFIER: MBD-->
+<A653ApplicationComponentClass Name="OMSCockpitDisplayAppClass" Guid="a0D2E8E0D-2F58-42c3-B9A6-2B92DEF57616a" XsdVersion="8.8" ATA="45xxxx" ComputeTime="5" Criticality="D" MemoryBssSize="53477376" MemoryDataSize="40960" MemoryPersistentBssSize="0" MemoryPersistentDataSize="0" MemoryRoDataSize="262144" MemoryTextSize="983040" PartitionId="83" PartitionType="APP_PARTITION" Period="50" RequiredMemorySize="61341696" SchedulePriority="0">
+  <A653QueuingPort Name="IP_QP_OMS_A661_BLOCK" Guid="afd6fc609-8694-42d9-acc2-baf0e8c14324a" Notes="OMS CDA connection to DU5 Lower aka Center display" Direction="Destination" MessageSize="8196" Networks="Both" QueueLength="10" SamplePeriod="50">
+    <RP Name="OMS_A661_BLOCK" Guid="a2f19391f-67cd-40f1-a01d-696fc1a01e08a" BitOffsetWithinMsg="0" DataFormatType="BLK" ParameterSize="65312" SDIExpected="-1" SysLatencyWCLimit="350" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_OMS_A661_BLOCK" Guid="ace229605-5fbb-483c-b060-2d55a2e70f47a" Notes="OMS CDA connection to DU5 Lower aka Center display" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="1" RefreshPeriod="50">
+    <A664Message Name="MSG_HDD_DU5_A661_BLOCK" Guid="a65f5ff26-1307-4b50-ae9b-a2d6247f6608a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS1" Guid="a7c1a375a-9568-44d5-9801-47bc00cb446da" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="MSG_OMS_HDD_DU5_A661_BLOCK" Guid="a2da43c5c-0a21-41c7-aa62-64c285fc3b1aa" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_CDA_Status_AHMU" Guid="a449438c1-ebb2-41d5-9a09-cad2373048cca" Direction="Source" MessageSize="4090" Networks="Both" QueueLength="1" RefreshPeriod="500">
+    <A664Message Name="CDA_Status_to_AHMU" Guid="ab1f0b15f-f53d-478a-a20e-ab83d0ffce6ca" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="4090" MsgDataProtocolType="Other" TransmissionIntervalMinimum="500">
+      <DS Name="DS_1" Guid="a50a3168b-6101-471d-a01e-130be003f381a" ByteOffsetFSF="0" ByteOffsetWithinMsg="0" DataSetSize="4090" DsDataProtocolType="Parametric data">
+        <DP Name="CDA_Status_message" Guid="a72eb2786-abce-4642-856c-a6124744c04ba" BitOffsetWithinDS="0" DataFormatType="OPAQUE" ParameterSize="32720" PublishedLatency="0" TransmissionIntervalMinimum="500" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_AHMU_Status_CDA" Guid="adea89a44-5e41-4b19-b0c3-e2e3500cf1b6a" Direction="Destination" MessageSize="4122" Networks="Both" QueueLength="2" SamplePeriod="500">
+    <RP Name="AHMU_Status_To_CDA" Guid="af4531513-cf87-4d33-b24c-60087be5af0ba" BitOffsetWithinMsg="0" DataFormatType="OPAQUE" ParameterSize="32720" SDIExpected="-1" SysLatencyWCLimit="1000" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_OMS_TFTP_SESSION_CDA" Guid="abbb59d9e-73b4-4eb9-be87-a1a06aeb03f3a" Direction="Destination" MessageSize="8212" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="TFTP_Server_Session_IN_CDA" Guid="abbdfa1d6-9a82-45b5-9aee-b98cfbb85d9ba" DataFormatType="BLK" ParameterSize="65440" SysLatencyWCLimit="0" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_TFTP_SESSION_OMS_CDA" Guid="a73b3f0dc-83c0-40f0-95c5-5cc3b73059f3a" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="1" RefreshPeriod="50">
+    <A664Message Name="MSG_TFTP_Client_Session_Out_CDA" Guid="a12499a36-6f7b-4a15-b6ac-aa5822cb7b03a" EdeEnable="False" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="FTS Unicast" TransmissionIntervalMinimum="50">
+      <DS Name="DS_TFTP_Client" Guid="a5e09f4a4-fd95-42dd-b386-0952c79968e7a" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="TFTP_Client_Session_OUT_CDA" Guid="ab6ad4ec6-8a3d-424c-8fc8-0993746e103ba" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_OMS_A661_BLOCK_LIB" Guid="a9fa1b0d1-51ed-49f5-bef6-e15e1711f0a7a" Direction="Destination" MessageSize="8196" Networks="Both" QueueLength="10" SamplePeriod="50">
+    <RP Name="OMS_A661_BLOCK_LIB" Guid="a8939ec1a-650b-48b6-aea8-816df4dfdcaba" BitOffsetWithinMsg="0" DataFormatType="BLK" ParameterSize="65312" SDIExpected="-1" SysLatencyWCLimit="350" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_OMS_A661_BLOCK_LIB" Guid="a7b15da1f-d2d2-424b-a885-0367d2da70eba" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="1" RefreshPeriod="50">
+    <A664Message Name="MSG_A661_BLOCK_LIB" Guid="ac5d97eb6-5b91-4bae-a5fb-340d5940edd6a" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS1" Guid="a13b4cd6f-f32b-420f-9492-6b586e25d88da" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="MSG_OMS_A661_BLOCK_LIB" Guid="acacdcd4b-7ae5-444a-876a-ed97a04effada" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="IP_QP_OMS_A661_BLOCK_RIB" Guid="a9000f10f-1704-41c5-ad8d-870922774a31a" Direction="Destination" MessageSize="8196" Networks="Both" QueueLength="10" SamplePeriod="50">
+    <RP Name="OMS_A661_BLOCK_RIB" Guid="a3922fa73-8fa2-44f3-b716-35655c70ae6ca" BitOffsetWithinMsg="0" DataFormatType="BLK" ParameterSize="65312" SDIExpected="-1" SysLatencyWCLimit="350" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="OP_QP_OMS_A661_BLOCK_RIB" Guid="a8da9221d-d785-4824-a371-4167259f0afda" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="1" RefreshPeriod="50">
+    <A664Message Name="MSG_A661_BLOCK_RIB" Guid="a8299debc-9099-4099-acd2-2a2436273d1aa" EdeEnable="True" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="ARINC 661-1" TransmissionIntervalMinimum="50">
+      <DS Name="DS1" Guid="ac4b283bd-4bc1-4383-8278-d6ffd124418ca" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="MSG_OMS_A661_BLOCK_RIB" Guid="aa42e3761-7b1c-4d5f-8add-0f09c04b1496a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="0" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_IN_TFTP_SESSION_2" Guid="aca84f163-003c-49cc-a9e2-ea12f3d4b24ca" Direction="Destination" MessageSize="8212" Networks="Both" QueueLength="3" SamplePeriod="50">
+    <RP Name="TFTP_Server_Session_IN_CDA_2" Guid="a3e32d8f0-ff2e-4882-8736-d8828b44cd37a" DataFormatType="BLK" ParameterSize="65440" SysLatencyWCLimit="0" />
+  </A653QueuingPort>
+  <A653QueuingPort Name="A653_OUT_TFTP_SESSION_2" Guid="a6164a360-13a8-4ddb-bb90-6fff32b6785da" Direction="Source" MessageSize="8180" Networks="Both" QueueLength="1" RefreshPeriod="50">
+    <A664Message Name="MSG_TFTP_Client_Session_Out_CDA_2" Guid="a654f3b06-f145-42cb-8dd8-6de1d1e3f2b9a" EdeEnable="False" MessageOverhead="0" MessagePad="0" MessageSize="8180" MsgDataProtocolType="FTS Unicast" TransmissionIntervalMinimum="50">
+      <DS Name="DS1" Guid="ae2f1e625-3607-41fd-8f73-7f605c920d47a" ByteOffsetWithinMsg="0" DataSetSize="8180" DsDataProtocolType="Parametric data">
+        <DP Name="TFTP_Client_Session_OUT_CDA_2" Guid="af680fb14-20c9-40f1-bfcf-e1f9beb9e660a" BitOffsetWithinDS="0" DataFormatType="BLK" ParameterSize="65440" PublishedLatency="50" TransmissionIntervalMinimum="50" />
+      </DS>
+    </A664Message>
+  </A653QueuingPort>
+</A653ApplicationComponentClass>
